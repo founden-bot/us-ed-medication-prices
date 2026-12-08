@@ -55,7 +55,7 @@ A price is a seller's published cash price on the day read. It is not a quote, a
 
 ## API and MCP server
 
-The live table is also a free, keyless JSON API and a remote MCP server for AI assistants: `GET https://edmedprices.com/api/v1/prices`, `/api/v1/sellers`, `/api/v1/medications`, the [OpenAPI 3.1 schema](https://edmedprices.com/openapi.json), and the MCP endpoint `https://edmedprices.com/api/mcp`. Setup for ChatGPT, Claude and other clients: [edmedprices.com/assistants](https://edmedprices.com/assistants). How prices are read and compared: [methodology](https://edmedprices.com/methodology).
+The live table is also a free, keyless JSON API and a remote MCP server for AI assistants: `GET https://edmedprices.com/api/v1/prices`, `/api/v1/sellers`, `/api/v1/medications`, the [OpenAPI 3.1 schema](https://edmedprices.com/openapi.json), and the MCP endpoint `https://edmedprices.com/api/mcp`. Setup for ChatGPT, Claude and other clients: [edmedprices.com/assistants](https://edmedprices.com/assistants). Interactive monthly and annual estimator: [ED pill monthly cost calculator](https://edmedprices.com/prices/calculator). How prices are read and compared: [methodology](https://edmedprices.com/methodology).
 
 ## License
 
