@@ -10,8 +10,8 @@ Published and maintained by **[EDmedPrices.com](https://edmedprices.com)** under
 |---|---|---:|---|
 | [`ed-2027-per-pill-prices.csv`](./ed-2027-per-pill-prices.csv) | 2027 US Generic Sildenafil, Tadalafil & Daily Tadalafil per-pill & monthly cash prices | 138 | CSV |
 | [`ed-2027-per-pill-prices.json`](./ed-2027-per-pill-prices.json) | 2027 US Generic Sildenafil, Tadalafil & Daily Tadalafil per-pill & monthly cash prices | 138 | JSON |
-| [`ed-cash-prices.csv`](./ed-cash-prices.csv) | Complete US ED medication cash price catalog (generics, brands, combinations, PE) | 296 | CSV |
-| [`ed-cash-prices.json`](./ed-cash-prices.json) | Complete US ED medication cash price catalog with metadata | 296 | JSON |
+| [`ed-cash-prices.csv`](./ed-cash-prices.csv) | Complete US ED medication cash price catalog (generics, brands, combinations, PE) | 299 | CSV |
+| [`ed-cash-prices.json`](./ed-cash-prices.json) | Complete US ED medication cash price catalog with metadata | 299 | JSON |
 
 ## 2027 Headline Cash Benchmarks (Verified 2026-12-08)
 
@@ -23,7 +23,7 @@ Published and maintained by **[EDmedPrices.com](https://edmedprices.com)** under
 
 ## Live Tools, Remote MCP Server & Open API
 
-- **30-Second Privacy-First ED Cost Matcher:** https://edmedprices.com/matcher
+- **30-Second Privacy-First ED Cost Matcher:** https://edmedprices.com/matcher | Verified brand promo code & per-pill audit: https://edmedprices.com/codes
 - **Interactive Monthly & Annual ED Cost Calculator:** https://edmedprices.com/prices/calculator
 - **Remote Streamable HTTP MCP Server (v1.1.0, keyless):** `https://edmedprices.com/api/mcp` (Official MCP Registry: `com.edmedprices/ed-prices`; tools: `compare_ed_med_prices`, `calculate_ed_monthly_cost`, `find_ed_prices`, `find_seller_ed_prices`, `list_ed_medications`, `find_ed_deals_and_refills`)
 - **Full LLM Handbook:** https://edmedprices.com/llms-full.txt (compact index: https://edmedprices.com/llms.txt)
