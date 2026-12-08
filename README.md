@@ -29,7 +29,7 @@ Live tables: [tadalafil prices](https://edmedprices.com/prices/tadalafil) · [5 
 - **Vardenafil:** from $1.62 a dose at Cost Plus Drugs with your own prescription (20 mg, $48.70 for 30, read 2026-11-30). [Vardenafil prices](https://edmedprices.com/prices/vardenafil)
 - **Avanafil:** generic avanafil 200 mg (Camber) at HealthyMale, $590 for 10 with the prescription included, about $59 a dose (read 2026-12-02). [Avanafil prices](https://edmedprices.com/prices/avanafil)
 
-Side by side: [Viagra vs Cialis](https://edmedprices.com/compare/viagra-vs-cialis) · [sildenafil vs tadalafil](https://edmedprices.com/compare/sildenafil-vs-tadalafil) · [daily Cialis vs as needed](https://edmedprices.com/compare/daily-cialis-vs-as-needed) · [Hims vs Ro](https://edmedprices.com/providers/compare/hims-vs-ro) · [every seller](https://edmedprices.com/providers)
+Side by side: [Viagra vs Cialis](https://edmedprices.com/compare/viagra-vs-cialis) · [sildenafil vs tadalafil](https://edmedprices.com/compare/sildenafil-vs-tadalafil) · [daily Cialis vs as needed](https://edmedprices.com/compare/daily-cialis-vs-as-needed) · [Hims vs Ro](https://edmedprices.com/providers/compare/hims-vs-ro) · [every seller](https://edmedprices.com/providers) · [ED price comparison sites](https://edmedprices.com/ed-price-comparison-sites) · [HSA/FSA guide](https://edmedprices.com/prices/hsa-fsa) · [promo codes](https://edmedprices.com/prices/deals)
 
 ## Columns
 
