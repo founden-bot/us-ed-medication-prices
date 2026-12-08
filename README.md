@@ -4,7 +4,7 @@ What US online clinics, cash pharmacies and makers charge for erectile dysfuncti
 
 Published by [EDmedPrices.com](https://edmedprices.com/data), which re-reads the sellers and keeps the live copy current. This repository holds the snapshot read by **2026-12-08**.
 
-- **242 cash prices from 36 sellers** (`ed-cash-prices.csv`): online clinics (prescription included), cash pharmacies (you bring your own prescription) and over-the-counter makers.
+- **255 cash prices from 37 sellers** (`ed-cash-prices.csv`): online clinics (prescription included), cash pharmacies (you bring your own prescription) and over-the-counter makers.
 - The same table with the license and attribution in one file (`ed-cash-prices.json`).
 
 ## What generic Viagra (sildenafil) costs
