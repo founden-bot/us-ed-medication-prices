@@ -1,11 +1,13 @@
 {
-  "source": "EDmedPrices.com",
-  "url": "https://edmedprices.com/data",
-  "license": "https://creativecommons.org/licenses/by/4.0/",
-  "attribution": "Prices: EDmedPrices.com (edmedprices.com), CC BY 4.0. Show EDmedPrices.com as the source with a link to the page given.",
+  "dataset": "US ED Medication Cash Prices (Full Catalog)",
+  "publisher": "EDmedPrices.com",
+  "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
   "updated_on": "2026-12-08",
-  "count": 296,
-  "prices": [
+  "row_count": 296,
+  "source_hub": "https://edmedprices.com/data",
+  "mcp_endpoint": "https://edmedprices.com/api/mcp",
+  "llms_full": "https://edmedprices.com/llms-full.txt",
+  "rows": [
     {
       "seller": "Mark Cuban Cost Plus Drug Company",
       "seller_slug": "cost-plus-drugs",
@@ -24,7 +26,7 @@
       "advertised_price": "$5.84 for 30",
       "checked_on": "2026-11-30",
       "source": "costplusdrugs.com/medications/sildenafilcitrate-25mg-tablet",
-      "seller_page": "https://edmedprices.com/providers/cost-plus-drugs"
+      "edmedprices_url": "https://edmedprices.com/providers/cost-plus-drugs"
     },
     {
       "seller": "Mark Cuban Cost Plus Drug Company",
@@ -44,7 +46,7 @@
       "advertised_price": "$6.36 for 30",
       "checked_on": "2026-11-30",
       "source": "costplusdrugs.com/medications/sildenafilcitrate-50mg-tablet",
-      "seller_page": "https://edmedprices.com/providers/cost-plus-drugs"
+      "edmedprices_url": "https://edmedprices.com/providers/cost-plus-drugs"
     },
     {
       "seller": "Mark Cuban Cost Plus Drug Company",
@@ -64,7 +66,7 @@
       "advertised_price": "$6.72 for 30",
       "checked_on": "2026-11-30",
       "source": "costplusdrugs.com/medications/sildenafilcitrate-20mg-tablet",
-      "seller_page": "https://edmedprices.com/providers/cost-plus-drugs"
+      "edmedprices_url": "https://edmedprices.com/providers/cost-plus-drugs"
     },
     {
       "seller": "Mark Cuban Cost Plus Drug Company",
@@ -84,7 +86,7 @@
       "advertised_price": "$6.69 for 30",
       "checked_on": "2026-11-30",
       "source": "costplusdrugs.com/medications/sildenafilcitrate-100mg-tablet",
-      "seller_page": "https://edmedprices.com/providers/cost-plus-drugs"
+      "edmedprices_url": "https://edmedprices.com/providers/cost-plus-drugs"
     },
     {
       "seller": "Mark Cuban Cost Plus Drug Company",
@@ -104,7 +106,7 @@
       "advertised_price": "$6.69 for 30",
       "checked_on": "2026-11-30",
       "source": "costplusdrugs.com/medications/tadalafil-20mg-tablet",
-      "seller_page": "https://edmedprices.com/providers/cost-plus-drugs"
+      "edmedprices_url": "https://edmedprices.com/providers/cost-plus-drugs"
     },
     {
       "seller": "Mark Cuban Cost Plus Drug Company",
@@ -124,7 +126,7 @@
       "advertised_price": "$6.86 for 30",
       "checked_on": "2026-11-30",
       "source": "costplusdrugs.com/medications/tadalafil-10mg-tablet",
-      "seller_page": "https://edmedprices.com/providers/cost-plus-drugs"
+      "edmedprices_url": "https://edmedprices.com/providers/cost-plus-drugs"
     },
     {
       "seller": "Pill Pals",
@@ -144,7 +146,7 @@
       "advertised_price": "$13.98 for 60",
       "checked_on": "2026-12-02",
       "source": "pillpals.co/pharmacy-products/sildenafil-100-mg-tablets-17",
-      "seller_page": "https://edmedprices.com/providers/pill-pals"
+      "edmedprices_url": "https://edmedprices.com/providers/pill-pals"
     },
     {
       "seller": "Pill Pals",
@@ -164,7 +166,7 @@
       "advertised_price": "$13.98 for 60",
       "checked_on": "2026-12-02",
       "source": "pillpals.co/pharmacy-products/sildenafil-50-mg-tablets-20",
-      "seller_page": "https://edmedprices.com/providers/pill-pals"
+      "edmedprices_url": "https://edmedprices.com/providers/pill-pals"
     },
     {
       "seller": "Pill Pals",
@@ -184,7 +186,7 @@
       "advertised_price": "$20.97 for 90",
       "checked_on": "2026-12-02",
       "source": "pillpals.co/pharmacy-products/tadalafil-10-mg-tablets-9",
-      "seller_page": "https://edmedprices.com/providers/pill-pals"
+      "edmedprices_url": "https://edmedprices.com/providers/pill-pals"
     },
     {
       "seller": "Pill Pals",
@@ -204,7 +206,7 @@
       "advertised_price": "$20.97 for 90",
       "checked_on": "2026-12-02",
       "source": "pillpals.co/pharmacy-products/tadalafil-20-mg-tablets-13",
-      "seller_page": "https://edmedprices.com/providers/pill-pals"
+      "edmedprices_url": "https://edmedprices.com/providers/pill-pals"
     },
     {
       "seller": "Costco Pharmacy (Member Value Pricing)",
@@ -224,7 +226,7 @@
       "advertised_price": "$9.99 for 30",
       "checked_on": "2026-12-08",
       "source": "rx.costco.com/cmvps",
-      "seller_page": "https://edmedprices.com/providers/costco-pharmacy"
+      "edmedprices_url": "https://edmedprices.com/providers/costco-pharmacy"
     },
     {
       "seller": "Costco Pharmacy (Member Value Pricing)",
@@ -244,7 +246,7 @@
       "advertised_price": "$10.99 for 30",
       "checked_on": "2026-12-08",
       "source": "rx.costco.com/cmvps",
-      "seller_page": "https://edmedprices.com/providers/costco-pharmacy"
+      "edmedprices_url": "https://edmedprices.com/providers/costco-pharmacy"
     },
     {
       "seller": "Costco Pharmacy (Member Value Pricing)",
@@ -264,7 +266,7 @@
       "advertised_price": "$10.99 for 30",
       "checked_on": "2026-12-08",
       "source": "rx.costco.com/cmvps",
-      "seller_page": "https://edmedprices.com/providers/costco-pharmacy"
+      "edmedprices_url": "https://edmedprices.com/providers/costco-pharmacy"
     },
     {
       "seller": "Costco Pharmacy (Member Value Pricing)",
@@ -284,7 +286,7 @@
       "advertised_price": "$13.99 for 30",
       "checked_on": "2026-12-08",
       "source": "rx.costco.com/cmvps",
-      "seller_page": "https://edmedprices.com/providers/costco-pharmacy"
+      "edmedprices_url": "https://edmedprices.com/providers/costco-pharmacy"
     },
     {
       "seller": "Costco Pharmacy (Member Value Pricing)",
@@ -304,7 +306,7 @@
       "advertised_price": "$18.99 for 30",
       "checked_on": "2026-12-08",
       "source": "rx.costco.com/cmvps",
-      "seller_page": "https://edmedprices.com/providers/costco-pharmacy"
+      "edmedprices_url": "https://edmedprices.com/providers/costco-pharmacy"
     },
     {
       "seller": "Costco Pharmacy (Member Value Pricing)",
@@ -324,7 +326,7 @@
       "advertised_price": "$20.99 for 30",
       "checked_on": "2026-12-08",
       "source": "rx.costco.com/cmvps",
-      "seller_page": "https://edmedprices.com/providers/costco-pharmacy"
+      "edmedprices_url": "https://edmedprices.com/providers/costco-pharmacy"
     },
     {
       "seller": "Costco Pharmacy (Member Value Pricing)",
@@ -344,7 +346,7 @@
       "advertised_price": "$8.79 for 10",
       "checked_on": "2026-12-08",
       "source": "rx.costco.com/cmvps",
-      "seller_page": "https://edmedprices.com/providers/costco-pharmacy"
+      "edmedprices_url": "https://edmedprices.com/providers/costco-pharmacy"
     },
     {
       "seller": "Costco Pharmacy (Member Value Pricing)",
@@ -364,7 +366,7 @@
       "advertised_price": "$8.79 for 10",
       "checked_on": "2026-12-08",
       "source": "rx.costco.com/cmvps",
-      "seller_page": "https://edmedprices.com/providers/costco-pharmacy"
+      "edmedprices_url": "https://edmedprices.com/providers/costco-pharmacy"
     },
     {
       "seller": "Costco Pharmacy (Member Value Pricing)",
@@ -384,7 +386,7 @@
       "advertised_price": "$8.99 for 10",
       "checked_on": "2026-12-08",
       "source": "rx.costco.com/cmvps",
-      "seller_page": "https://edmedprices.com/providers/costco-pharmacy"
+      "edmedprices_url": "https://edmedprices.com/providers/costco-pharmacy"
     },
     {
       "seller": "RocketRX",
@@ -404,7 +406,7 @@
       "advertised_price": "from $0.98 per dose",
       "checked_on": "2026-11-30",
       "source": "rocketrx.com/clinics/erectile-dysfunction",
-      "seller_page": "https://edmedprices.com/providers/rocketrx"
+      "edmedprices_url": "https://edmedprices.com/providers/rocketrx"
     },
     {
       "seller": "Pill Pals",
@@ -424,7 +426,7 @@
       "advertised_price": "$29.99 for 30",
       "checked_on": "2026-12-02",
       "source": "pillpals.co/pharmacy-products/sildenafil-25-mg-tablets-generic-for-viagra-teva-pharma",
-      "seller_page": "https://edmedprices.com/providers/pill-pals"
+      "edmedprices_url": "https://edmedprices.com/providers/pill-pals"
     },
     {
       "seller": "Pill Pals",
@@ -444,7 +446,7 @@
       "advertised_price": "$59.99 for 60",
       "checked_on": "2026-12-02",
       "source": "pillpals.co/pharmacy-products/sildenafil-25-mg-tablets-generic-for-viagra-teva-pharma",
-      "seller_page": "https://edmedprices.com/providers/pill-pals"
+      "edmedprices_url": "https://edmedprices.com/providers/pill-pals"
     },
     {
       "seller": "Pill Pals",
@@ -464,7 +466,7 @@
       "advertised_price": "$89.99 for 90",
       "checked_on": "2026-12-02",
       "source": "pillpals.co/pharmacy-products/sildenafil-25-mg-tablets-generic-for-viagra-teva-pharma",
-      "seller_page": "https://edmedprices.com/providers/pill-pals"
+      "edmedprices_url": "https://edmedprices.com/providers/pill-pals"
     },
     {
       "seller": "Blink Health",
@@ -484,7 +486,7 @@
       "advertised_price": "$30.95 for 30",
       "checked_on": "2026-12-08",
       "source": "blinkhealth.com/sildenafil",
-      "seller_page": "https://edmedprices.com/providers/blink-health"
+      "edmedprices_url": "https://edmedprices.com/providers/blink-health"
     },
     {
       "seller": "HealthyMale",
@@ -504,7 +506,7 @@
       "advertised_price": "$99 for 90",
       "checked_on": "2026-12-04",
       "source": "healthymale.com/premature-ejaculation/sertraline-hcl",
-      "seller_page": "https://edmedprices.com/providers/healthymale"
+      "edmedprices_url": "https://edmedprices.com/providers/healthymale"
     },
     {
       "seller": "Costco Pharmacy (Member Value Pricing)",
@@ -524,7 +526,7 @@
       "advertised_price": "$14.66 for 10",
       "checked_on": "2026-12-08",
       "source": "rx.costco.com/cmvps",
-      "seller_page": "https://edmedprices.com/providers/costco-pharmacy"
+      "edmedprices_url": "https://edmedprices.com/providers/costco-pharmacy"
     },
     {
       "seller": "Costco Pharmacy (Member Value Pricing)",
@@ -544,7 +546,7 @@
       "advertised_price": "$14.99 for 10",
       "checked_on": "2026-12-08",
       "source": "rx.costco.com/cmvps",
-      "seller_page": "https://edmedprices.com/providers/costco-pharmacy"
+      "edmedprices_url": "https://edmedprices.com/providers/costco-pharmacy"
     },
     {
       "seller": "Strut Health",
@@ -564,7 +566,7 @@
       "advertised_price": "$48 every 3 months for 30 doses",
       "checked_on": "2026-11-30",
       "source": "struthealth.com/sexual-health/sildenafil",
-      "seller_page": "https://edmedprices.com/providers/strut-health"
+      "edmedprices_url": "https://edmedprices.com/providers/strut-health"
     },
     {
       "seller": "Mark Cuban Cost Plus Drug Company",
@@ -584,7 +586,7 @@
       "advertised_price": "$48.70 for 30",
       "checked_on": "2026-11-30",
       "source": "costplusdrugs.com/medications/vardenafil-hcl-20mg-tablet",
-      "seller_page": "https://edmedprices.com/providers/cost-plus-drugs"
+      "edmedprices_url": "https://edmedprices.com/providers/cost-plus-drugs"
     },
     {
       "seller": "RocketRX",
@@ -604,7 +606,7 @@
       "advertised_price": "from $1.63 per dose",
       "checked_on": "2026-11-30",
       "source": "rocketrx.com/clinics/erectile-dysfunction",
-      "seller_page": "https://edmedprices.com/providers/rocketrx"
+      "edmedprices_url": "https://edmedprices.com/providers/rocketrx"
     },
     {
       "seller": "Mark Cuban Cost Plus Drug Company",
@@ -624,7 +626,7 @@
       "advertised_price": "$51.02 for 30",
       "checked_on": "2026-11-30",
       "source": "costplusdrugs.com/medications/vardenafil-hcl-2_5mg-tablet",
-      "seller_page": "https://edmedprices.com/providers/cost-plus-drugs"
+      "edmedprices_url": "https://edmedprices.com/providers/cost-plus-drugs"
     },
     {
       "seller": "Mark Cuban Cost Plus Drug Company",
@@ -644,7 +646,7 @@
       "advertised_price": "$54.28 for 30",
       "checked_on": "2026-11-30",
       "source": "costplusdrugs.com/medications/vardenafil-hcl-10mg-tablet",
-      "seller_page": "https://edmedprices.com/providers/cost-plus-drugs"
+      "edmedprices_url": "https://edmedprices.com/providers/cost-plus-drugs"
     },
     {
       "seller": "HealthyMale",
@@ -664,7 +666,7 @@
       "advertised_price": "$59 for 30",
       "checked_on": "2026-12-04",
       "source": "healthymale.com/premature-ejaculation/sertraline-hcl",
-      "seller_page": "https://edmedprices.com/providers/healthymale"
+      "edmedprices_url": "https://edmedprices.com/providers/healthymale"
     },
     {
       "seller": "Vital Step",
@@ -684,7 +686,7 @@
       "advertised_price": "from $59/mo for 30 doses",
       "checked_on": "2026-12-08",
       "source": "vitalstep.com/epiq-chew",
-      "seller_page": "https://edmedprices.com/providers/vital-step"
+      "edmedprices_url": "https://edmedprices.com/providers/vital-step"
     },
     {
       "seller": "Lemonaid Health",
@@ -704,7 +706,7 @@
       "advertised_price": "$2 per dose",
       "checked_on": "2026-11-30",
       "source": "lemonaidhealth.com/drug/cialis",
-      "seller_page": "https://edmedprices.com/providers/lemonaid"
+      "edmedprices_url": "https://edmedprices.com/providers/lemonaid"
     },
     {
       "seller": "Rex MD",
@@ -724,7 +726,7 @@
       "advertised_price": "from $2 per dose",
       "checked_on": "2026-11-30",
       "source": "rexmd.com/our-medications/erectile-dysfunction/generic-viagra-sildenafil",
-      "seller_page": "https://edmedprices.com/providers/rexmd"
+      "edmedprices_url": "https://edmedprices.com/providers/rexmd"
     },
     {
       "seller": "Blink Health",
@@ -744,7 +746,7 @@
       "advertised_price": "$62.95 for 30",
       "checked_on": "2026-12-08",
       "source": "blinkhealth.com/sildenafil",
-      "seller_page": "https://edmedprices.com/providers/blink-health"
+      "edmedprices_url": "https://edmedprices.com/providers/blink-health"
     },
     {
       "seller": "Blink Health",
@@ -764,7 +766,7 @@
       "advertised_price": "$63.95 for 30",
       "checked_on": "2026-12-08",
       "source": "blinkhealth.com/sildenafil",
-      "seller_page": "https://edmedprices.com/providers/blink-health"
+      "edmedprices_url": "https://edmedprices.com/providers/blink-health"
     },
     {
       "seller": "Blink Health",
@@ -784,7 +786,7 @@
       "advertised_price": "$63.95 for 30",
       "checked_on": "2026-12-08",
       "source": "blinkhealth.com/sildenafil",
-      "seller_page": "https://edmedprices.com/providers/blink-health"
+      "edmedprices_url": "https://edmedprices.com/providers/blink-health"
     },
     {
       "seller": "Blink Health",
@@ -804,7 +806,7 @@
       "advertised_price": "$68.64 for 30",
       "checked_on": "2026-12-08",
       "source": "blinkhealth.com/sildenafil",
-      "seller_page": "https://edmedprices.com/providers/blink-health"
+      "edmedprices_url": "https://edmedprices.com/providers/blink-health"
     },
     {
       "seller": "Blink Health",
@@ -824,7 +826,7 @@
       "advertised_price": "$23.95 for 10",
       "checked_on": "2026-12-08",
       "source": "blinkhealth.com/sildenafil",
-      "seller_page": "https://edmedprices.com/providers/blink-health"
+      "edmedprices_url": "https://edmedprices.com/providers/blink-health"
     },
     {
       "seller": "Blink Health",
@@ -844,7 +846,7 @@
       "advertised_price": "$23.95 for 10",
       "checked_on": "2026-12-08",
       "source": "blinkhealth.com/sildenafil",
-      "seller_page": "https://edmedprices.com/providers/blink-health"
+      "edmedprices_url": "https://edmedprices.com/providers/blink-health"
     },
     {
       "seller": "Blink Health",
@@ -864,7 +866,7 @@
       "advertised_price": "$24.99 for 10",
       "checked_on": "2026-12-08",
       "source": "blinkhealth.com/sildenafil",
-      "seller_page": "https://edmedprices.com/providers/blink-health"
+      "edmedprices_url": "https://edmedprices.com/providers/blink-health"
     },
     {
       "seller": "Helimeds",
@@ -884,7 +886,7 @@
       "advertised_price": "$160 every 3 months for 64 doses",
       "checked_on": "2026-12-02",
       "source": "helimeds.com/treatments/sildenafil",
-      "seller_page": "https://edmedprices.com/providers/helimeds"
+      "edmedprices_url": "https://edmedprices.com/providers/helimeds"
     },
     {
       "seller": "Wellorithm",
@@ -904,7 +906,7 @@
       "advertised_price": "$229 every 3 months for 90 doses",
       "checked_on": "2026-12-02",
       "source": "wellorithm.com/tadalafil-mens-health",
-      "seller_page": "https://edmedprices.com/providers/wellorithm"
+      "edmedprices_url": "https://edmedprices.com/providers/wellorithm"
     },
     {
       "seller": "RocketRX",
@@ -924,7 +926,7 @@
       "advertised_price": "from $2.60 per dose",
       "checked_on": "2026-11-30",
       "source": "rocketrx.com/clinics/erectile-dysfunction",
-      "seller_page": "https://edmedprices.com/providers/rocketrx"
+      "edmedprices_url": "https://edmedprices.com/providers/rocketrx"
     },
     {
       "seller": "Blink Health",
@@ -944,7 +946,7 @@
       "advertised_price": "$79.63 for 30",
       "checked_on": "2026-12-08",
       "source": "blinkhealth.com/sildenafil",
-      "seller_page": "https://edmedprices.com/providers/blink-health"
+      "edmedprices_url": "https://edmedprices.com/providers/blink-health"
     },
     {
       "seller": "Blink Health",
@@ -964,7 +966,7 @@
       "advertised_price": "$84.22 for 30",
       "checked_on": "2026-12-08",
       "source": "blinkhealth.com/sildenafil",
-      "seller_page": "https://edmedprices.com/providers/blink-health"
+      "edmedprices_url": "https://edmedprices.com/providers/blink-health"
     },
     {
       "seller": "Blink Health",
@@ -984,7 +986,7 @@
       "advertised_price": "$28.65 for 10",
       "checked_on": "2026-12-08",
       "source": "blinkhealth.com/sildenafil",
-      "seller_page": "https://edmedprices.com/providers/blink-health"
+      "edmedprices_url": "https://edmedprices.com/providers/blink-health"
     },
     {
       "seller": "Mark Cuban Cost Plus Drug Company",
@@ -1004,7 +1006,7 @@
       "advertised_price": "$86.83 for 30",
       "checked_on": "2026-11-30",
       "source": "costplusdrugs.com/medications/vardenafil-hcl-5mg-tablet",
-      "seller_page": "https://edmedprices.com/providers/cost-plus-drugs"
+      "edmedprices_url": "https://edmedprices.com/providers/cost-plus-drugs"
     },
     {
       "seller": "Helimeds",
@@ -1024,7 +1026,7 @@
       "advertised_price": "$96 every 2 months for 32 doses",
       "checked_on": "2026-12-02",
       "source": "helimeds.com/treatments/sildenafil",
-      "seller_page": "https://edmedprices.com/providers/helimeds"
+      "edmedprices_url": "https://edmedprices.com/providers/helimeds"
     },
     {
       "seller": "Strut Health",
@@ -1044,7 +1046,7 @@
       "advertised_price": "$30/mo for 10 doses",
       "checked_on": "2026-11-30",
       "source": "struthealth.com/sexual-health/tadalafil",
-      "seller_page": "https://edmedprices.com/providers/strut-health"
+      "edmedprices_url": "https://edmedprices.com/providers/strut-health"
     },
     {
       "seller": "Blink Health",
@@ -1064,7 +1066,7 @@
       "advertised_price": "$30.18 for 10",
       "checked_on": "2026-12-08",
       "source": "blinkhealth.com/sildenafil",
-      "seller_page": "https://edmedprices.com/providers/blink-health"
+      "edmedprices_url": "https://edmedprices.com/providers/blink-health"
     },
     {
       "seller": "Blink Health",
@@ -1084,7 +1086,7 @@
       "advertised_price": "$30.95 for 10",
       "checked_on": "2026-12-08",
       "source": "blinkhealth.com/sildenafil",
-      "seller_page": "https://edmedprices.com/providers/blink-health"
+      "edmedprices_url": "https://edmedprices.com/providers/blink-health"
     },
     {
       "seller": "HealthyMale",
@@ -1104,7 +1106,7 @@
       "advertised_price": "$279 for 90",
       "checked_on": "2026-12-02",
       "source": "healthymale.com/erectile-dysfunction/ed4-chew",
-      "seller_page": "https://edmedprices.com/providers/healthymale"
+      "edmedprices_url": "https://edmedprices.com/providers/healthymale"
     },
     {
       "seller": "Strut Health",
@@ -1124,7 +1126,7 @@
       "advertised_price": "$96 every 3 months for 30 doses",
       "checked_on": "2026-11-30",
       "source": "struthealth.com/sexual-health/sildenafil",
-      "seller_page": "https://edmedprices.com/providers/strut-health"
+      "edmedprices_url": "https://edmedprices.com/providers/strut-health"
     },
     {
       "seller": "HealthyMale",
@@ -1144,7 +1146,7 @@
       "advertised_price": "$99 for 30",
       "checked_on": "2026-12-02",
       "source": "healthymale.com/erectile-dysfunction/ed4-chew",
-      "seller_page": "https://edmedprices.com/providers/healthymale"
+      "edmedprices_url": "https://edmedprices.com/providers/healthymale"
     },
     {
       "seller": "Helimeds",
@@ -1164,7 +1166,7 @@
       "advertised_price": "$84/mo for 24 doses",
       "checked_on": "2026-12-02",
       "source": "helimeds.com/treatments/sildenafil",
-      "seller_page": "https://edmedprices.com/providers/helimeds"
+      "edmedprices_url": "https://edmedprices.com/providers/helimeds"
     },
     {
       "seller": "Costco Pharmacy (Member Value Pricing)",
@@ -1184,7 +1186,7 @@
       "advertised_price": "$109.99 for 30",
       "checked_on": "2026-12-08",
       "source": "rx.costco.com/cmvps",
-      "seller_page": "https://edmedprices.com/providers/costco-pharmacy"
+      "edmedprices_url": "https://edmedprices.com/providers/costco-pharmacy"
     },
     {
       "seller": "Vital Step",
@@ -1204,7 +1206,7 @@
       "advertised_price": "from $3.83 per dose",
       "checked_on": "2026-12-08",
       "source": "vitalstep.com/sildenafil",
-      "seller_page": "https://edmedprices.com/providers/vital-step"
+      "edmedprices_url": "https://edmedprices.com/providers/vital-step"
     },
     {
       "seller": "Vital Step",
@@ -1224,7 +1226,7 @@
       "advertised_price": "from $3.83 per dose",
       "checked_on": "2026-12-08",
       "source": "vitalstep.com/tadalafil",
-      "seller_page": "https://edmedprices.com/providers/vital-step"
+      "edmedprices_url": "https://edmedprices.com/providers/vital-step"
     },
     {
       "seller": "HealthyMale",
@@ -1244,7 +1246,7 @@
       "advertised_price": "$79 for 20",
       "checked_on": "2026-12-02",
       "source": "healthymale.com/erectile-dysfunction/sildenafil-citrate-camber",
-      "seller_page": "https://edmedprices.com/providers/healthymale"
+      "edmedprices_url": "https://edmedprices.com/providers/healthymale"
     },
     {
       "seller": "BlueChew",
@@ -1264,7 +1266,7 @@
       "advertised_price": "$135/mo for 34 doses",
       "checked_on": "2026-12-04",
       "source": "bluechew.com/blogs/lifestyle/bluechew-cost-what-you-need-to-know",
-      "seller_page": "https://edmedprices.com/providers/bluechew"
+      "edmedprices_url": "https://edmedprices.com/providers/bluechew"
     },
     {
       "seller": "HealthyMale",
@@ -1284,7 +1286,7 @@
       "advertised_price": "$360 for 90",
       "checked_on": "2026-12-02",
       "source": "healthymale.com/erectile-dysfunction/sildenafil-citrate-camber",
-      "seller_page": "https://edmedprices.com/providers/healthymale"
+      "edmedprices_url": "https://edmedprices.com/providers/healthymale"
     },
     {
       "seller": "Helimeds",
@@ -1304,7 +1306,7 @@
       "advertised_price": "$64/mo for 16 doses",
       "checked_on": "2026-12-02",
       "source": "helimeds.com/treatments/sildenafil",
-      "seller_page": "https://edmedprices.com/providers/helimeds"
+      "edmedprices_url": "https://edmedprices.com/providers/helimeds"
     },
     {
       "seller": "Hims",
@@ -1324,7 +1326,7 @@
       "advertised_price": "from $4 per dose",
       "checked_on": "2026-11-30",
       "source": "hims.com/erectile-dysfunction/sildenafil",
-      "seller_page": "https://edmedprices.com/providers/hims"
+      "edmedprices_url": "https://edmedprices.com/providers/hims"
     },
     {
       "seller": "Ro",
@@ -1344,7 +1346,7 @@
       "advertised_price": "from $32/mo for 8 doses",
       "checked_on": "2026-11-30",
       "source": "ro.co/erectile-dysfunction/sildenafil",
-      "seller_page": "https://edmedprices.com/providers/ro"
+      "edmedprices_url": "https://edmedprices.com/providers/ro"
     },
     {
       "seller": "Vital Step",
@@ -1364,7 +1366,7 @@
       "advertised_price": "from $4.45 per dose",
       "checked_on": "2026-12-08",
       "source": "vitalstep.com/trishot",
-      "seller_page": "https://edmedprices.com/providers/vital-step"
+      "edmedprices_url": "https://edmedprices.com/providers/vital-step"
     },
     {
       "seller": "Helimeds",
@@ -1384,7 +1386,7 @@
       "advertised_price": "$36/mo for 8 doses",
       "checked_on": "2026-12-02",
       "source": "helimeds.com/treatments/sildenafil",
-      "seller_page": "https://edmedprices.com/providers/helimeds"
+      "edmedprices_url": "https://edmedprices.com/providers/helimeds"
     },
     {
       "seller": "Costco Pharmacy (Member Value Pricing)",
@@ -1404,7 +1406,7 @@
       "advertised_price": "$47.99 for 10",
       "checked_on": "2026-12-08",
       "source": "rx.costco.com/cmvps",
-      "seller_page": "https://edmedprices.com/providers/costco-pharmacy"
+      "edmedprices_url": "https://edmedprices.com/providers/costco-pharmacy"
     },
     {
       "seller": "Strut Health",
@@ -1424,7 +1426,7 @@
       "advertised_price": "$144 every 3 months for 30 doses",
       "checked_on": "2026-11-30",
       "source": "struthealth.com/sexual-health/sildenafil",
-      "seller_page": "https://edmedprices.com/providers/strut-health"
+      "edmedprices_url": "https://edmedprices.com/providers/strut-health"
     },
     {
       "seller": "Wellorithm",
@@ -1444,7 +1446,7 @@
       "advertised_price": "$149/mo for 30 doses",
       "checked_on": "2026-12-02",
       "source": "wellorithm.com/tadalafil-mens-health",
-      "seller_page": "https://edmedprices.com/providers/wellorithm"
+      "edmedprices_url": "https://edmedprices.com/providers/wellorithm"
     },
     {
       "seller": "BlueChew",
@@ -1464,7 +1466,7 @@
       "advertised_price": "$30/mo for 6 doses",
       "checked_on": "2026-12-04",
       "source": "bluechew.com/blogs/lifestyle/bluechew-cost-what-you-need-to-know",
-      "seller_page": "https://edmedprices.com/providers/bluechew"
+      "edmedprices_url": "https://edmedprices.com/providers/bluechew"
     },
     {
       "seller": "Henry Meds",
@@ -1484,7 +1486,7 @@
       "advertised_price": "$150 every 3 months for 30 doses",
       "checked_on": "2026-11-30",
       "source": "henrymeds.com/legal/programs",
-      "seller_page": "https://edmedprices.com/providers/henry-meds"
+      "edmedprices_url": "https://edmedprices.com/providers/henry-meds"
     },
     {
       "seller": "Henry Meds",
@@ -1504,7 +1506,7 @@
       "advertised_price": "$150 every 3 months for 30 doses",
       "checked_on": "2026-11-30",
       "source": "henrymeds.com/legal/programs",
-      "seller_page": "https://edmedprices.com/providers/henry-meds"
+      "edmedprices_url": "https://edmedprices.com/providers/henry-meds"
     },
     {
       "seller": "Henry Meds",
@@ -1524,7 +1526,7 @@
       "advertised_price": "$150 every 3 months for 30 doses",
       "checked_on": "2026-11-30",
       "source": "henrymeds.com/legal/programs",
-      "seller_page": "https://edmedprices.com/providers/henry-meds"
+      "edmedprices_url": "https://edmedprices.com/providers/henry-meds"
     },
     {
       "seller": "Henry Meds",
@@ -1544,7 +1546,7 @@
       "advertised_price": "$150 every 3 months for 30 doses",
       "checked_on": "2026-11-30",
       "source": "henrymeds.com/legal/programs",
-      "seller_page": "https://edmedprices.com/providers/henry-meds"
+      "edmedprices_url": "https://edmedprices.com/providers/henry-meds"
     },
     {
       "seller": "Henry Meds",
@@ -1564,7 +1566,7 @@
       "advertised_price": "$150 every 3 months for 30 doses",
       "checked_on": "2026-11-30",
       "source": "henrymeds.com/legal/programs",
-      "seller_page": "https://edmedprices.com/providers/henry-meds"
+      "edmedprices_url": "https://edmedprices.com/providers/henry-meds"
     },
     {
       "seller": "Henry Meds",
@@ -1584,7 +1586,7 @@
       "advertised_price": "$150 every 3 months for 30 doses",
       "checked_on": "2026-11-30",
       "source": "henrymeds.com/legal/programs",
-      "seller_page": "https://edmedprices.com/providers/henry-meds"
+      "edmedprices_url": "https://edmedprices.com/providers/henry-meds"
     },
     {
       "seller": "Henry Meds",
@@ -1604,7 +1606,7 @@
       "advertised_price": "$150 every 3 months for 30 doses",
       "checked_on": "2026-11-30",
       "source": "henrymeds.com/legal/programs",
-      "seller_page": "https://edmedprices.com/providers/henry-meds"
+      "edmedprices_url": "https://edmedprices.com/providers/henry-meds"
     },
     {
       "seller": "PeterMD",
@@ -1624,7 +1626,7 @@
       "advertised_price": "$5 per dose",
       "checked_on": "2026-11-30",
       "source": "getpetermd.com/erectile-dysfunction",
-      "seller_page": "https://edmedprices.com/providers/petermd"
+      "edmedprices_url": "https://edmedprices.com/providers/petermd"
     },
     {
       "seller": "PeterMD",
@@ -1644,7 +1646,7 @@
       "advertised_price": "$5 per dose",
       "checked_on": "2026-11-30",
       "source": "getpetermd.com/erectile-dysfunction",
-      "seller_page": "https://edmedprices.com/providers/petermd"
+      "edmedprices_url": "https://edmedprices.com/providers/petermd"
     },
     {
       "seller": "Costco Pharmacy (Member Value Pricing)",
@@ -1664,7 +1666,7 @@
       "advertised_price": "$150.99 for 30",
       "checked_on": "2026-12-08",
       "source": "rx.costco.com/cmvps",
-      "seller_page": "https://edmedprices.com/providers/costco-pharmacy"
+      "edmedprices_url": "https://edmedprices.com/providers/costco-pharmacy"
     },
     {
       "seller": "HealthRX",
@@ -1684,7 +1686,7 @@
       "advertised_price": "$72/mo on the 3-month plan, 14 doses a month",
       "checked_on": "2026-11-30",
       "source": "healthrx.com/products/sildenafil",
-      "seller_page": "https://edmedprices.com/providers/healthrx"
+      "edmedprices_url": "https://edmedprices.com/providers/healthrx"
     },
     {
       "seller": "HealthRX",
@@ -1704,7 +1706,7 @@
       "advertised_price": "$72/mo on the 3-month plan, 14 doses a month",
       "checked_on": "2026-11-30",
       "source": "healthrx.com/products/sildenafil",
-      "seller_page": "https://edmedprices.com/providers/healthrx"
+      "edmedprices_url": "https://edmedprices.com/providers/healthrx"
     },
     {
       "seller": "HealthRX",
@@ -1724,7 +1726,7 @@
       "advertised_price": "$56/mo on the 3-month plan, 10 doses a month",
       "checked_on": "2026-11-30",
       "source": "healthrx.com/products/sildenafil",
-      "seller_page": "https://edmedprices.com/providers/healthrx"
+      "edmedprices_url": "https://edmedprices.com/providers/healthrx"
     },
     {
       "seller": "HealthRX",
@@ -1744,7 +1746,7 @@
       "advertised_price": "$56/mo on the 3-month plan, 10 doses a month",
       "checked_on": "2026-11-30",
       "source": "healthrx.com/products/sildenafil",
-      "seller_page": "https://edmedprices.com/providers/healthrx"
+      "edmedprices_url": "https://edmedprices.com/providers/healthrx"
     },
     {
       "seller": "BlueChew",
@@ -1764,7 +1766,7 @@
       "advertised_price": "$135/mo for 24 doses",
       "checked_on": "2026-12-04",
       "source": "bluechew.com/blogs/lifestyle/bluechew-cost-what-you-need-to-know",
-      "seller_page": "https://edmedprices.com/providers/bluechew"
+      "edmedprices_url": "https://edmedprices.com/providers/bluechew"
     },
     {
       "seller": "BlueChew",
@@ -1784,7 +1786,7 @@
       "advertised_price": "$135/mo for 24 doses",
       "checked_on": "2026-12-04",
       "source": "bluechew.com/blogs/lifestyle/bluechew-cost-what-you-need-to-know",
-      "seller_page": "https://edmedprices.com/providers/bluechew"
+      "edmedprices_url": "https://edmedprices.com/providers/bluechew"
     },
     {
       "seller": "HealthRX",
@@ -1804,7 +1806,7 @@
       "advertised_price": "$80/mo for 14 doses",
       "checked_on": "2026-11-30",
       "source": "healthrx.com/products/sildenafil",
-      "seller_page": "https://edmedprices.com/providers/healthrx"
+      "edmedprices_url": "https://edmedprices.com/providers/healthrx"
     },
     {
       "seller": "HealthRX",
@@ -1824,7 +1826,7 @@
       "advertised_price": "$80/mo for 14 doses",
       "checked_on": "2026-11-30",
       "source": "healthrx.com/products/sildenafil",
-      "seller_page": "https://edmedprices.com/providers/healthrx"
+      "edmedprices_url": "https://edmedprices.com/providers/healthrx"
     },
     {
       "seller": "HealthRX",
@@ -1844,7 +1846,7 @@
       "advertised_price": "$80/mo on the 3-month plan, 14 doses a month",
       "checked_on": "2026-11-30",
       "source": "healthrx.com/products/tadalafil",
-      "seller_page": "https://edmedprices.com/providers/healthrx"
+      "edmedprices_url": "https://edmedprices.com/providers/healthrx"
     },
     {
       "seller": "HealthRX",
@@ -1864,7 +1866,7 @@
       "advertised_price": "$80/mo on the 3-month plan, 14 doses a month",
       "checked_on": "2026-11-30",
       "source": "healthrx.com/products/tadalafil",
-      "seller_page": "https://edmedprices.com/providers/healthrx"
+      "edmedprices_url": "https://edmedprices.com/providers/healthrx"
     },
     {
       "seller": "Mark Cuban Cost Plus Drug Company",
@@ -1884,7 +1886,7 @@
       "advertised_price": "$5.83 for 30",
       "checked_on": "2026-11-30",
       "source": "costplusdrugs.com/medications/tadalafil-2_5mg-tablet",
-      "seller_page": "https://edmedprices.com/providers/cost-plus-drugs"
+      "edmedprices_url": "https://edmedprices.com/providers/cost-plus-drugs"
     },
     {
       "seller": "Mark Cuban Cost Plus Drug Company",
@@ -1904,7 +1906,7 @@
       "advertised_price": "$5.97 for 30",
       "checked_on": "2026-11-30",
       "source": "costplusdrugs.com/medications/tadalafil-5mg-tablet",
-      "seller_page": "https://edmedprices.com/providers/cost-plus-drugs"
+      "edmedprices_url": "https://edmedprices.com/providers/cost-plus-drugs"
     },
     {
       "seller": "ProvnRx",
@@ -1924,7 +1926,7 @@
       "advertised_price": "$48/mo for 8 doses",
       "checked_on": "2026-12-07",
       "source": "provnrx.com/tadalafil-22-mg-odt",
-      "seller_page": "https://edmedprices.com/providers/provnrx"
+      "edmedprices_url": "https://edmedprices.com/providers/provnrx"
     },
     {
       "seller": "Rex MD",
@@ -1944,7 +1946,7 @@
       "advertised_price": "from $6 per dose",
       "checked_on": "2026-11-30",
       "source": "rexmd.com/our-medications/erectile-dysfunction/generic-viagra-sildenafil",
-      "seller_page": "https://edmedprices.com/providers/rexmd"
+      "edmedprices_url": "https://edmedprices.com/providers/rexmd"
     },
     {
       "seller": "Strut Health",
@@ -1964,7 +1966,7 @@
       "advertised_price": "$60/mo for 10 doses",
       "checked_on": "2026-11-30",
       "source": "struthealth.com/sexual-health/tadalafil",
-      "seller_page": "https://edmedprices.com/providers/strut-health"
+      "edmedprices_url": "https://edmedprices.com/providers/strut-health"
     },
     {
       "seller": "Costco Pharmacy (Member Value Pricing)",
@@ -1984,7 +1986,7 @@
       "advertised_price": "$61.07 for 10",
       "checked_on": "2026-12-08",
       "source": "rx.costco.com/cmvps",
-      "seller_page": "https://edmedprices.com/providers/costco-pharmacy"
+      "edmedprices_url": "https://edmedprices.com/providers/costco-pharmacy"
     },
     {
       "seller": "HealthRX",
@@ -2004,7 +2006,7 @@
       "advertised_price": "$62/mo for 10 doses",
       "checked_on": "2026-11-30",
       "source": "healthrx.com/products/sildenafil",
-      "seller_page": "https://edmedprices.com/providers/healthrx"
+      "edmedprices_url": "https://edmedprices.com/providers/healthrx"
     },
     {
       "seller": "HealthRX",
@@ -2024,7 +2026,7 @@
       "advertised_price": "$62/mo for 10 doses",
       "checked_on": "2026-11-30",
       "source": "healthrx.com/products/sildenafil",
-      "seller_page": "https://edmedprices.com/providers/healthrx"
+      "edmedprices_url": "https://edmedprices.com/providers/healthrx"
     },
     {
       "seller": "HealthRX",
@@ -2044,7 +2046,7 @@
       "advertised_price": "$89/mo for 14 doses",
       "checked_on": "2026-11-30",
       "source": "healthrx.com/products/tadalafil",
-      "seller_page": "https://edmedprices.com/providers/healthrx"
+      "edmedprices_url": "https://edmedprices.com/providers/healthrx"
     },
     {
       "seller": "HealthRX",
@@ -2064,7 +2066,7 @@
       "advertised_price": "$89/mo for 14 doses",
       "checked_on": "2026-11-30",
       "source": "healthrx.com/products/tadalafil",
-      "seller_page": "https://edmedprices.com/providers/healthrx"
+      "edmedprices_url": "https://edmedprices.com/providers/healthrx"
     },
     {
       "seller": "HealthRX",
@@ -2084,7 +2086,7 @@
       "advertised_price": "$64/mo on the 3-month plan, 10 doses a month",
       "checked_on": "2026-11-30",
       "source": "healthrx.com/products/tadalafil",
-      "seller_page": "https://edmedprices.com/providers/healthrx"
+      "edmedprices_url": "https://edmedprices.com/providers/healthrx"
     },
     {
       "seller": "HealthRX",
@@ -2104,7 +2106,7 @@
       "advertised_price": "$64/mo on the 3-month plan, 10 doses a month",
       "checked_on": "2026-11-30",
       "source": "healthrx.com/products/tadalafil",
-      "seller_page": "https://edmedprices.com/providers/healthrx"
+      "edmedprices_url": "https://edmedprices.com/providers/healthrx"
     },
     {
       "seller": "Eroxon (Futura Medical)",
@@ -2124,7 +2126,7 @@
       "advertised_price": "$25.97 for 4",
       "checked_on": "2026-12-06",
       "source": "walmart.com/ip/Eroxon-Erectile-Dysfunction-Treatment-Gel-Clinically-Proven-Topical-Gel-4-Single-Use-Tubes/5751176012",
-      "seller_page": "https://edmedprices.com/providers/eroxon"
+      "edmedprices_url": "https://edmedprices.com/providers/eroxon"
     },
     {
       "seller": "HealthRX",
@@ -2144,7 +2146,7 @@
       "advertised_price": "$39/mo on the 3-month plan, 6 doses a month",
       "checked_on": "2026-11-30",
       "source": "healthrx.com/products/sildenafil",
-      "seller_page": "https://edmedprices.com/providers/healthrx"
+      "edmedprices_url": "https://edmedprices.com/providers/healthrx"
     },
     {
       "seller": "HealthRX",
@@ -2164,7 +2166,7 @@
       "advertised_price": "$39/mo on the 3-month plan, 6 doses a month",
       "checked_on": "2026-11-30",
       "source": "healthrx.com/products/sildenafil",
-      "seller_page": "https://edmedprices.com/providers/healthrx"
+      "edmedprices_url": "https://edmedprices.com/providers/healthrx"
     },
     {
       "seller": "Costco Pharmacy (Member Value Pricing)",
@@ -2184,7 +2186,7 @@
       "advertised_price": "$205.79 for 30",
       "checked_on": "2026-12-08",
       "source": "rx.costco.com/cmvps",
-      "seller_page": "https://edmedprices.com/providers/costco-pharmacy"
+      "edmedprices_url": "https://edmedprices.com/providers/costco-pharmacy"
     },
     {
       "seller": "HealthRX",
@@ -2204,7 +2206,7 @@
       "advertised_price": "$71/mo for 10 doses",
       "checked_on": "2026-11-30",
       "source": "healthrx.com/products/tadalafil",
-      "seller_page": "https://edmedprices.com/providers/healthrx"
+      "edmedprices_url": "https://edmedprices.com/providers/healthrx"
     },
     {
       "seller": "HealthRX",
@@ -2224,7 +2226,7 @@
       "advertised_price": "$71/mo for 10 doses",
       "checked_on": "2026-11-30",
       "source": "healthrx.com/products/tadalafil",
-      "seller_page": "https://edmedprices.com/providers/healthrx"
+      "edmedprices_url": "https://edmedprices.com/providers/healthrx"
     },
     {
       "seller": "Vital Step",
@@ -2244,7 +2246,7 @@
       "advertised_price": "from $7.17 per dose",
       "checked_on": "2026-12-08",
       "source": "vitalstep.com/drive",
-      "seller_page": "https://edmedprices.com/providers/vital-step"
+      "edmedprices_url": "https://edmedprices.com/providers/vital-step"
     },
     {
       "seller": "Vital Step",
@@ -2264,7 +2266,7 @@
       "advertised_price": "from $7.17 per dose",
       "checked_on": "2026-12-08",
       "source": "vitalstep.com/overdrive",
-      "seller_page": "https://edmedprices.com/providers/vital-step"
+      "edmedprices_url": "https://edmedprices.com/providers/vital-step"
     },
     {
       "seller": "Rugiet",
@@ -2284,7 +2286,7 @@
       "advertised_price": "from $7.29 per dose",
       "checked_on": "2026-11-30",
       "source": "rugiet.com/blog/rugiet-cost-pricing",
-      "seller_page": "https://edmedprices.com/providers/rugiet"
+      "edmedprices_url": "https://edmedprices.com/providers/rugiet"
     },
     {
       "seller": "BlueChew",
@@ -2304,7 +2306,7 @@
       "advertised_price": "$7.30 per dose",
       "checked_on": "2026-11-30",
       "source": "bluechew.com/blogs/medication/bluechew-gold-worth-price-cost",
-      "seller_page": "https://edmedprices.com/providers/bluechew"
+      "edmedprices_url": "https://edmedprices.com/providers/bluechew"
     },
     {
       "seller": "HealthRX",
@@ -2324,7 +2326,7 @@
       "advertised_price": "$44/mo for 6 doses",
       "checked_on": "2026-11-30",
       "source": "healthrx.com/products/sildenafil",
-      "seller_page": "https://edmedprices.com/providers/healthrx"
+      "edmedprices_url": "https://edmedprices.com/providers/healthrx"
     },
     {
       "seller": "HealthRX",
@@ -2344,7 +2346,7 @@
       "advertised_price": "$44/mo for 6 doses",
       "checked_on": "2026-11-30",
       "source": "healthrx.com/products/sildenafil",
-      "seller_page": "https://edmedprices.com/providers/healthrx"
+      "edmedprices_url": "https://edmedprices.com/providers/healthrx"
     },
     {
       "seller": "Blink Health",
@@ -2364,7 +2366,7 @@
       "advertised_price": "$74.90 for 10",
       "checked_on": "2026-12-08",
       "source": "blinkhealth.com/tadalafil",
-      "seller_page": "https://edmedprices.com/providers/blink-health"
+      "edmedprices_url": "https://edmedprices.com/providers/blink-health"
     },
     {
       "seller": "Eroxon (Futura Medical)",
@@ -2384,7 +2386,7 @@
       "advertised_price": "$30.49 for 4",
       "checked_on": "2026-11-30",
       "source": "cvs.com/shop/sexual-wellness/q/Eroxon/br",
-      "seller_page": "https://edmedprices.com/providers/eroxon"
+      "edmedprices_url": "https://edmedprices.com/providers/eroxon"
     },
     {
       "seller": "BlueChew",
@@ -2404,7 +2406,7 @@
       "advertised_price": "$7.78 per dose",
       "checked_on": "2026-11-30",
       "source": "bluechew.com/blogs/medication/bluechew-gold-worth-price-cost",
-      "seller_page": "https://edmedprices.com/providers/bluechew"
+      "edmedprices_url": "https://edmedprices.com/providers/bluechew"
     },
     {
       "seller": "Strut Health",
@@ -2424,7 +2426,7 @@
       "advertised_price": "$79/mo for 10 doses",
       "checked_on": "2026-11-30",
       "source": "struthealth.com/sexual-health/super-strut",
-      "seller_page": "https://edmedprices.com/providers/strut-health"
+      "edmedprices_url": "https://edmedprices.com/providers/strut-health"
     },
     {
       "seller": "HealthRX",
@@ -2444,7 +2446,7 @@
       "advertised_price": "$48/mo on the 3-month plan, 6 doses a month",
       "checked_on": "2026-11-30",
       "source": "healthrx.com/products/tadalafil",
-      "seller_page": "https://edmedprices.com/providers/healthrx"
+      "edmedprices_url": "https://edmedprices.com/providers/healthrx"
     },
     {
       "seller": "HealthRX",
@@ -2464,7 +2466,7 @@
       "advertised_price": "$48/mo on the 3-month plan, 6 doses a month",
       "checked_on": "2026-11-30",
       "source": "healthrx.com/products/tadalafil",
-      "seller_page": "https://edmedprices.com/providers/healthrx"
+      "edmedprices_url": "https://edmedprices.com/providers/healthrx"
     },
     {
       "seller": "BlueChew",
@@ -2484,7 +2486,7 @@
       "advertised_price": "$8.03 per dose",
       "checked_on": "2026-11-30",
       "source": "bluechew.com/blogs/medication/bluechew-gold-worth-price-cost",
-      "seller_page": "https://edmedprices.com/providers/bluechew"
+      "edmedprices_url": "https://edmedprices.com/providers/bluechew"
     },
     {
       "seller": "Blink Health",
@@ -2504,7 +2506,7 @@
       "advertised_price": "$83.25 for 10",
       "checked_on": "2026-12-08",
       "source": "blinkhealth.com/tadalafil",
-      "seller_page": "https://edmedprices.com/providers/blink-health"
+      "edmedprices_url": "https://edmedprices.com/providers/blink-health"
     },
     {
       "seller": "BlueChew",
@@ -2524,7 +2526,7 @@
       "advertised_price": "$8.56 per dose",
       "checked_on": "2026-11-30",
       "source": "bluechew.com/blogs/medication/bluechew-gold-worth-price-cost",
-      "seller_page": "https://edmedprices.com/providers/bluechew"
+      "edmedprices_url": "https://edmedprices.com/providers/bluechew"
     },
     {
       "seller": "Direct Meds",
@@ -2544,7 +2546,7 @@
       "advertised_price": "$8.78 per dose",
       "checked_on": "2026-11-30",
       "source": "directmeds.com/solutions/sexual-health",
-      "seller_page": "https://edmedprices.com/providers/direct-meds"
+      "edmedprices_url": "https://edmedprices.com/providers/direct-meds"
     },
     {
       "seller": "HealthRX",
@@ -2564,7 +2566,7 @@
       "advertised_price": "$53/mo for 6 doses",
       "checked_on": "2026-11-30",
       "source": "healthrx.com/products/tadalafil",
-      "seller_page": "https://edmedprices.com/providers/healthrx"
+      "edmedprices_url": "https://edmedprices.com/providers/healthrx"
     },
     {
       "seller": "HealthRX",
@@ -2584,7 +2586,7 @@
       "advertised_price": "$53/mo for 6 doses",
       "checked_on": "2026-11-30",
       "source": "healthrx.com/products/tadalafil",
-      "seller_page": "https://edmedprices.com/providers/healthrx"
+      "edmedprices_url": "https://edmedprices.com/providers/healthrx"
     },
     {
       "seller": "MangoRx",
@@ -2604,7 +2606,7 @@
       "advertised_price": "$159.30/mo for 18 doses",
       "checked_on": "2026-11-30",
       "source": "mangorx.com/products/sildenafil",
-      "seller_page": "https://edmedprices.com/providers/mangorx"
+      "edmedprices_url": "https://edmedprices.com/providers/mangorx"
     },
     {
       "seller": "MangoRx",
@@ -2624,7 +2626,7 @@
       "advertised_price": "$159.30/mo for 18 doses",
       "checked_on": "2026-11-30",
       "source": "mangorx.com/products/tadalafil",
-      "seller_page": "https://edmedprices.com/providers/mangorx"
+      "edmedprices_url": "https://edmedprices.com/providers/mangorx"
     },
     {
       "seller": "Strut Health",
@@ -2644,7 +2646,7 @@
       "advertised_price": "$89/mo for 10 doses",
       "checked_on": "2026-11-30",
       "source": "struthealth.com/sexual-health/super-strut",
-      "seller_page": "https://edmedprices.com/providers/strut-health"
+      "edmedprices_url": "https://edmedprices.com/providers/strut-health"
     },
     {
       "seller": "MEDVi",
@@ -2664,7 +2666,7 @@
       "advertised_price": "$9 per dose",
       "checked_on": "2026-12-01",
       "source": "quad.medvi.org/start",
-      "seller_page": "https://edmedprices.com/providers/medvi"
+      "edmedprices_url": "https://edmedprices.com/providers/medvi"
     },
     {
       "seller": "Blink Health",
@@ -2684,7 +2686,7 @@
       "advertised_price": "$90.90 for 10",
       "checked_on": "2026-12-08",
       "source": "blinkhealth.com/tadalafil",
-      "seller_page": "https://edmedprices.com/providers/blink-health"
+      "edmedprices_url": "https://edmedprices.com/providers/blink-health"
     },
     {
       "seller": "Direct Meds",
@@ -2704,7 +2706,7 @@
       "advertised_price": "$9.28 per dose",
       "checked_on": "2026-11-30",
       "source": "directmeds.com/solutions/sexual-health",
-      "seller_page": "https://edmedprices.com/providers/direct-meds"
+      "edmedprices_url": "https://edmedprices.com/providers/direct-meds"
     },
     {
       "seller": "MangoRx",
@@ -2724,7 +2726,7 @@
       "advertised_price": "$112.10/mo for 12 doses",
       "checked_on": "2026-11-30",
       "source": "mangorx.com/products/sildenafil",
-      "seller_page": "https://edmedprices.com/providers/mangorx"
+      "edmedprices_url": "https://edmedprices.com/providers/mangorx"
     },
     {
       "seller": "MangoRx",
@@ -2744,7 +2746,7 @@
       "advertised_price": "$112.10/mo for 12 doses",
       "checked_on": "2026-11-30",
       "source": "mangorx.com/products/tadalafil",
-      "seller_page": "https://edmedprices.com/providers/mangorx"
+      "edmedprices_url": "https://edmedprices.com/providers/mangorx"
     },
     {
       "seller": "Costco Pharmacy (Member Value Pricing)",
@@ -2764,7 +2766,7 @@
       "advertised_price": "$97.99 for 10",
       "checked_on": "2026-12-08",
       "source": "rx.costco.com/cmvps",
-      "seller_page": "https://edmedprices.com/providers/costco-pharmacy"
+      "edmedprices_url": "https://edmedprices.com/providers/costco-pharmacy"
     },
     {
       "seller": "MangoRx",
@@ -2784,7 +2786,7 @@
       "advertised_price": "$59/mo for 6 doses",
       "checked_on": "2026-11-30",
       "source": "mangorx.com/products/sildenafil",
-      "seller_page": "https://edmedprices.com/providers/mangorx"
+      "edmedprices_url": "https://edmedprices.com/providers/mangorx"
     },
     {
       "seller": "MangoRx",
@@ -2804,7 +2806,7 @@
       "advertised_price": "$59/mo for 6 doses",
       "checked_on": "2026-11-30",
       "source": "mangorx.com/products/tadalafil",
-      "seller_page": "https://edmedprices.com/providers/mangorx"
+      "edmedprices_url": "https://edmedprices.com/providers/mangorx"
     },
     {
       "seller": "HealthyMale",
@@ -2824,7 +2826,7 @@
       "advertised_price": "$99 for 10",
       "checked_on": "2026-12-02",
       "source": "healthymale.com/erectile-dysfunction/olympus-ed3",
-      "seller_page": "https://edmedprices.com/providers/healthymale"
+      "edmedprices_url": "https://edmedprices.com/providers/healthymale"
     },
     {
       "seller": "Rodeo Meds",
@@ -2844,7 +2846,7 @@
       "advertised_price": "from $99/mo for 10 doses",
       "checked_on": "2026-12-01",
       "source": "rodeomeds.com",
-      "seller_page": "https://edmedprices.com/providers/rodeo-meds"
+      "edmedprices_url": "https://edmedprices.com/providers/rodeo-meds"
     },
     {
       "seller": "Strut Health",
@@ -2864,7 +2866,7 @@
       "advertised_price": "$99/mo for 10 doses",
       "checked_on": "2026-11-30",
       "source": "struthealth.com/sexual-health/super-strut",
-      "seller_page": "https://edmedprices.com/providers/strut-health"
+      "edmedprices_url": "https://edmedprices.com/providers/strut-health"
     },
     {
       "seller": "Blink Health",
@@ -2884,7 +2886,7 @@
       "advertised_price": "$99.92 for 10",
       "checked_on": "2026-12-08",
       "source": "blinkhealth.com/tadalafil",
-      "seller_page": "https://edmedprices.com/providers/blink-health"
+      "edmedprices_url": "https://edmedprices.com/providers/blink-health"
     },
     {
       "seller": "BlueChew",
@@ -2904,7 +2906,7 @@
       "advertised_price": "$40/mo for 4 doses",
       "checked_on": "2026-12-04",
       "source": "bluechew.com/blogs/lifestyle/bluechew-cost-what-you-need-to-know",
-      "seller_page": "https://edmedprices.com/providers/bluechew"
+      "edmedprices_url": "https://edmedprices.com/providers/bluechew"
     },
     {
       "seller": "BlueChew",
@@ -2924,7 +2926,7 @@
       "advertised_price": "$40/mo for 4 doses",
       "checked_on": "2026-12-04",
       "source": "bluechew.com/blogs/lifestyle/bluechew-cost-what-you-need-to-know",
-      "seller_page": "https://edmedprices.com/providers/bluechew"
+      "edmedprices_url": "https://edmedprices.com/providers/bluechew"
     },
     {
       "seller": "RxSpan MD",
@@ -2944,7 +2946,7 @@
       "advertised_price": "$60/mo for 6 doses",
       "checked_on": "2026-12-02",
       "source": "rxspanmd.com/category/sexual-health",
-      "seller_page": "https://edmedprices.com/providers/rxspanmd"
+      "edmedprices_url": "https://edmedprices.com/providers/rxspanmd"
     },
     {
       "seller": "Vital Step",
@@ -2964,7 +2966,7 @@
       "advertised_price": "from $10.45 per dose",
       "checked_on": "2026-12-08",
       "source": "vitalstep.com/4th-gear",
-      "seller_page": "https://edmedprices.com/providers/vital-step"
+      "edmedprices_url": "https://edmedprices.com/providers/vital-step"
     },
     {
       "seller": "Direct Meds",
@@ -2984,7 +2986,7 @@
       "advertised_price": "$10.78 per dose",
       "checked_on": "2026-11-30",
       "source": "directmeds.com/solutions/sexual-health",
-      "seller_page": "https://edmedprices.com/providers/direct-meds"
+      "edmedprices_url": "https://edmedprices.com/providers/direct-meds"
     },
     {
       "seller": "Vital Step",
@@ -3004,7 +3006,7 @@
       "advertised_price": "from $11.06 per dose",
       "checked_on": "2026-12-08",
       "source": "vitalstep.com/mach-1",
-      "seller_page": "https://edmedprices.com/providers/vital-step"
+      "edmedprices_url": "https://edmedprices.com/providers/vital-step"
     },
     {
       "seller": "BlueChew",
@@ -3024,7 +3026,7 @@
       "advertised_price": "$11.10 per dose",
       "checked_on": "2026-11-30",
       "source": "bluechew.com/blogs/medication/bluechew-gold-worth-price-cost",
-      "seller_page": "https://edmedprices.com/providers/bluechew"
+      "edmedprices_url": "https://edmedprices.com/providers/bluechew"
     },
     {
       "seller": "BlueChew",
@@ -3044,7 +3046,7 @@
       "advertised_price": "$269/mo for 24 doses",
       "checked_on": "2026-11-30",
       "source": "bluechew.com/blogs/medication/bluechew-gold-worth-price-cost",
-      "seller_page": "https://edmedprices.com/providers/bluechew"
+      "edmedprices_url": "https://edmedprices.com/providers/bluechew"
     },
     {
       "seller": "MangoRx",
@@ -3064,7 +3066,7 @@
       "advertised_price": "$202.50/mo for 18 doses",
       "checked_on": "2026-11-30",
       "source": "mangorx.com/products/mango-max",
-      "seller_page": "https://edmedprices.com/providers/mangorx"
+      "edmedprices_url": "https://edmedprices.com/providers/mangorx"
     },
     {
       "seller": "BlueChew",
@@ -3084,7 +3086,7 @@
       "advertised_price": "$11.65 per dose",
       "checked_on": "2026-11-30",
       "source": "bluechew.com/blogs/medication/bluechew-gold-worth-price-cost",
-      "seller_page": "https://edmedprices.com/providers/bluechew"
+      "edmedprices_url": "https://edmedprices.com/providers/bluechew"
     },
     {
       "seller": "MangoRx",
@@ -3104,7 +3106,7 @@
       "advertised_price": "$142.50/mo for 12 doses",
       "checked_on": "2026-11-30",
       "source": "mangorx.com/products/mango-max",
-      "seller_page": "https://edmedprices.com/providers/mangorx"
+      "edmedprices_url": "https://edmedprices.com/providers/mangorx"
     },
     {
       "seller": "BlueChew",
@@ -3124,7 +3126,7 @@
       "advertised_price": "$215/mo for 18 doses",
       "checked_on": "2026-11-30",
       "source": "bluechew.com/blogs/medication/bluechew-gold-worth-price-cost",
-      "seller_page": "https://edmedprices.com/providers/bluechew"
+      "edmedprices_url": "https://edmedprices.com/providers/bluechew"
     },
     {
       "seller": "Ro",
@@ -3144,7 +3146,7 @@
       "advertised_price": "from $48/mo for 4 doses",
       "checked_on": "2026-11-30",
       "source": "ro.co/erectile-dysfunction/sparks",
-      "seller_page": "https://edmedprices.com/providers/ro"
+      "edmedprices_url": "https://edmedprices.com/providers/ro"
     },
     {
       "seller": "Ro",
@@ -3164,7 +3166,7 @@
       "advertised_price": "from $168/mo for 14 doses",
       "checked_on": "2026-11-30",
       "source": "ro.co/erectile-dysfunction/sparks",
-      "seller_page": "https://edmedprices.com/providers/ro"
+      "edmedprices_url": "https://edmedprices.com/providers/ro"
     },
     {
       "seller": "Strut Health",
@@ -3184,7 +3186,7 @@
       "advertised_price": "$120/mo for 10 doses",
       "checked_on": "2026-11-30",
       "source": "struthealth.com/sexual-health/tadalafil",
-      "seller_page": "https://edmedprices.com/providers/strut-health"
+      "edmedprices_url": "https://edmedprices.com/providers/strut-health"
     },
     {
       "seller": "BlueChew",
@@ -3204,7 +3206,7 @@
       "advertised_price": "$12.20 per dose",
       "checked_on": "2026-11-30",
       "source": "bluechew.com/blogs/medication/bluechew-gold-worth-price-cost",
-      "seller_page": "https://edmedprices.com/providers/bluechew"
+      "edmedprices_url": "https://edmedprices.com/providers/bluechew"
     },
     {
       "seller": "BlueChew",
@@ -3224,7 +3226,7 @@
       "advertised_price": "$149/mo for 12 doses",
       "checked_on": "2026-11-30",
       "source": "bluechew.com/blogs/medication/bluechew-gold-worth-price-cost",
-      "seller_page": "https://edmedprices.com/providers/bluechew"
+      "edmedprices_url": "https://edmedprices.com/providers/bluechew"
     },
     {
       "seller": "MangoRx",
@@ -3244,7 +3246,7 @@
       "advertised_price": "$75/mo for 6 doses",
       "checked_on": "2026-11-30",
       "source": "mangorx.com/products/mango-max",
-      "seller_page": "https://edmedprices.com/providers/mangorx"
+      "edmedprices_url": "https://edmedprices.com/providers/mangorx"
     },
     {
       "seller": "Vital Step",
@@ -3264,7 +3266,7 @@
       "advertised_price": "from $12.72 per dose",
       "checked_on": "2026-12-08",
       "source": "vitalstep.com/overdrive-plus",
-      "seller_page": "https://edmedprices.com/providers/vital-step"
+      "edmedprices_url": "https://edmedprices.com/providers/vital-step"
     },
     {
       "seller": "BlueChew",
@@ -3284,7 +3286,7 @@
       "advertised_price": "$12.73 per dose",
       "checked_on": "2026-11-30",
       "source": "bluechew.com/blogs/medication/bluechew-gold-worth-price-cost",
-      "seller_page": "https://edmedprices.com/providers/bluechew"
+      "edmedprices_url": "https://edmedprices.com/providers/bluechew"
     },
     {
       "seller": "Taurus Meds",
@@ -3304,7 +3306,7 @@
       "advertised_price": "$12.90 per dose",
       "checked_on": "2026-11-30",
       "source": "taurusmeds.com/pages/taurus-charge",
-      "seller_page": "https://edmedprices.com/providers/taurus-meds"
+      "edmedprices_url": "https://edmedprices.com/providers/taurus-meds"
     },
     {
       "seller": "BlueChew",
@@ -3324,7 +3326,7 @@
       "advertised_price": "$12.99 per dose",
       "checked_on": "2026-11-30",
       "source": "bluechew.com/blogs/medication/bluechew-gold-worth-price-cost",
-      "seller_page": "https://edmedprices.com/providers/bluechew"
+      "edmedprices_url": "https://edmedprices.com/providers/bluechew"
     },
     {
       "seller": "BlueChew",
@@ -3344,7 +3346,7 @@
       "advertised_price": "$79/mo for 6 doses",
       "checked_on": "2026-11-30",
       "source": "bluechew.com/blogs/medication/bluechew-gold-worth-price-cost",
-      "seller_page": "https://edmedprices.com/providers/bluechew"
+      "edmedprices_url": "https://edmedprices.com/providers/bluechew"
     },
     {
       "seller": "Rodeo Meds",
@@ -3364,7 +3366,7 @@
       "advertised_price": "from $66/mo for 5 doses",
       "checked_on": "2026-12-01",
       "source": "rodeomeds.com",
-      "seller_page": "https://edmedprices.com/providers/rodeo-meds"
+      "edmedprices_url": "https://edmedprices.com/providers/rodeo-meds"
     },
     {
       "seller": "Maximus",
@@ -3384,7 +3386,7 @@
       "advertised_price": "$159.99 for 12",
       "checked_on": "2026-11-30",
       "source": "maximustribe.com/official-information-about-maximus",
-      "seller_page": "https://edmedprices.com/providers/maximus"
+      "edmedprices_url": "https://edmedprices.com/providers/maximus"
     },
     {
       "seller": "Maximus",
@@ -3404,7 +3406,7 @@
       "advertised_price": "$109.99 for 8",
       "checked_on": "2026-11-30",
       "source": "maximustribe.com/official-information-about-maximus",
-      "seller_page": "https://edmedprices.com/providers/maximus"
+      "edmedprices_url": "https://edmedprices.com/providers/maximus"
     },
     {
       "seller": "BlueChew",
@@ -3424,7 +3426,7 @@
       "advertised_price": "$14.06 per dose",
       "checked_on": "2026-11-30",
       "source": "bluechew.com/blogs/medication/bluechew-gold-worth-price-cost",
-      "seller_page": "https://edmedprices.com/providers/bluechew"
+      "edmedprices_url": "https://edmedprices.com/providers/bluechew"
     },
     {
       "seller": "BlueChew",
@@ -3444,7 +3446,7 @@
       "advertised_price": "$14.59 per dose",
       "checked_on": "2026-11-30",
       "source": "bluechew.com/blogs/medication/bluechew-gold-worth-price-cost",
-      "seller_page": "https://edmedprices.com/providers/bluechew"
+      "edmedprices_url": "https://edmedprices.com/providers/bluechew"
     },
     {
       "seller": "Vital Step",
@@ -3464,7 +3466,7 @@
       "advertised_price": "from $14.94 per dose",
       "checked_on": "2026-12-08",
       "source": "vitalstep.com/ignite",
-      "seller_page": "https://edmedprices.com/providers/vital-step"
+      "edmedprices_url": "https://edmedprices.com/providers/vital-step"
     },
     {
       "seller": "BlueChew",
@@ -3484,7 +3486,7 @@
       "advertised_price": "$14.95 per dose",
       "checked_on": "2026-11-30",
       "source": "bluechew.com/blogs/medication/bluechew-gold-worth-price-cost",
-      "seller_page": "https://edmedprices.com/providers/bluechew"
+      "edmedprices_url": "https://edmedprices.com/providers/bluechew"
     },
     {
       "seller": "Maximus",
@@ -3504,7 +3506,7 @@
       "advertised_price": "$59.99 for 4",
       "checked_on": "2026-11-30",
       "source": "maximustribe.com/official-information-about-maximus",
-      "seller_page": "https://edmedprices.com/providers/maximus"
+      "edmedprices_url": "https://edmedprices.com/providers/maximus"
     },
     {
       "seller": "Vital Step",
@@ -3524,7 +3526,7 @@
       "advertised_price": "from $15.50 per dose",
       "checked_on": "2026-12-08",
       "source": "vitalstep.com/drive-plus",
-      "seller_page": "https://edmedprices.com/providers/vital-step"
+      "edmedprices_url": "https://edmedprices.com/providers/vital-step"
     },
     {
       "seller": "Bodybuilding.com Health+",
@@ -3544,7 +3546,7 @@
       "advertised_price": "from $96/mo for 6 doses",
       "checked_on": "2026-12-02",
       "source": "bbhealthplus.com",
-      "seller_page": "https://edmedprices.com/providers/bbhealthplus"
+      "edmedprices_url": "https://edmedprices.com/providers/bbhealthplus"
     },
     {
       "seller": "BlueChew",
@@ -3564,7 +3566,7 @@
       "advertised_price": "$419/mo for 24 doses",
       "checked_on": "2026-11-30",
       "source": "bluechew.com/blogs/medication/bluechew-gold-worth-price-cost",
-      "seller_page": "https://edmedprices.com/providers/bluechew"
+      "edmedprices_url": "https://edmedprices.com/providers/bluechew"
     },
     {
       "seller": "Costco Pharmacy (Member Value Pricing)",
@@ -3584,7 +3586,7 @@
       "advertised_price": "$17.79 for 30",
       "checked_on": "2026-12-08",
       "source": "rx.costco.com/cmvps",
-      "seller_page": "https://edmedprices.com/providers/costco-pharmacy"
+      "edmedprices_url": "https://edmedprices.com/providers/costco-pharmacy"
     },
     {
       "seller": "Costco Pharmacy (Member Value Pricing)",
@@ -3604,7 +3606,7 @@
       "advertised_price": "$17.99 for 30",
       "checked_on": "2026-12-08",
       "source": "rx.costco.com/cmvps",
-      "seller_page": "https://edmedprices.com/providers/costco-pharmacy"
+      "edmedprices_url": "https://edmedprices.com/providers/costco-pharmacy"
     },
     {
       "seller": "BlueChew",
@@ -3624,7 +3626,7 @@
       "advertised_price": "$329/mo for 18 doses",
       "checked_on": "2026-11-30",
       "source": "bluechew.com/blogs/medication/bluechew-gold-worth-price-cost",
-      "seller_page": "https://edmedprices.com/providers/bluechew"
+      "edmedprices_url": "https://edmedprices.com/providers/bluechew"
     },
     {
       "seller": "HealthRX",
@@ -3644,7 +3646,7 @@
       "advertised_price": "$93/mo on the 6-month plan, 5 doses a month",
       "checked_on": "2026-11-30",
       "source": "healthrx.com/products/tempo",
-      "seller_page": "https://edmedprices.com/providers/healthrx"
+      "edmedprices_url": "https://edmedprices.com/providers/healthrx"
     },
     {
       "seller": "BlueChew",
@@ -3664,7 +3666,7 @@
       "advertised_price": "$229/mo for 12 doses",
       "checked_on": "2026-11-30",
       "source": "bluechew.com/blogs/medication/bluechew-gold-worth-price-cost",
-      "seller_page": "https://edmedprices.com/providers/bluechew"
+      "edmedprices_url": "https://edmedprices.com/providers/bluechew"
     },
     {
       "seller": "BlueChew",
@@ -3684,7 +3686,7 @@
       "advertised_price": "$119/mo for 6 doses",
       "checked_on": "2026-11-30",
       "source": "bluechew.com/blogs/medication/bluechew-gold-worth-price-cost",
-      "seller_page": "https://edmedprices.com/providers/bluechew"
+      "edmedprices_url": "https://edmedprices.com/providers/bluechew"
     },
     {
       "seller": "BlueChew",
@@ -3704,7 +3706,7 @@
       "advertised_price": "$479/mo for 24 doses",
       "checked_on": "2026-11-30",
       "source": "bluechew.com/blogs/medication/bluechew-gold-worth-price-cost",
-      "seller_page": "https://edmedprices.com/providers/bluechew"
+      "edmedprices_url": "https://edmedprices.com/providers/bluechew"
     },
     {
       "seller": "Blink Health",
@@ -3724,7 +3726,7 @@
       "advertised_price": "$622.12 for 30",
       "checked_on": "2026-12-08",
       "source": "blinkhealth.com/vardenafil",
-      "seller_page": "https://edmedprices.com/providers/blink-health"
+      "edmedprices_url": "https://edmedprices.com/providers/blink-health"
     },
     {
       "seller": "HealthyMale",
@@ -3744,7 +3746,7 @@
       "advertised_price": "$207.50 for 10",
       "checked_on": "2026-12-02",
       "source": "healthymale.com/erectile-dysfunction/sildenafil-citrate-generic",
-      "seller_page": "https://edmedprices.com/providers/healthymale"
+      "edmedprices_url": "https://edmedprices.com/providers/healthymale"
     },
     {
       "seller": "BlueChew",
@@ -3764,7 +3766,7 @@
       "advertised_price": "$389/mo for 18 doses",
       "checked_on": "2026-11-30",
       "source": "bluechew.com/blogs/medication/bluechew-gold-worth-price-cost",
-      "seller_page": "https://edmedprices.com/providers/bluechew"
+      "edmedprices_url": "https://edmedprices.com/providers/bluechew"
     },
     {
       "seller": "HealthRX",
@@ -3784,7 +3786,7 @@
       "advertised_price": "$109/mo for 5 doses",
       "checked_on": "2026-11-30",
       "source": "healthrx.com/products/tempo",
-      "seller_page": "https://edmedprices.com/providers/healthrx"
+      "edmedprices_url": "https://edmedprices.com/providers/healthrx"
     },
     {
       "seller": "BlueChew",
@@ -3804,7 +3806,7 @@
       "advertised_price": "$269/mo for 12 doses",
       "checked_on": "2026-11-30",
       "source": "bluechew.com/blogs/medication/bluechew-gold-worth-price-cost",
-      "seller_page": "https://edmedprices.com/providers/bluechew"
+      "edmedprices_url": "https://edmedprices.com/providers/bluechew"
     },
     {
       "seller": "BlueChew",
@@ -3824,7 +3826,7 @@
       "advertised_price": "$139/mo for 6 doses",
       "checked_on": "2026-11-30",
       "source": "bluechew.com/blogs/medication/bluechew-gold-worth-price-cost",
-      "seller_page": "https://edmedprices.com/providers/bluechew"
+      "edmedprices_url": "https://edmedprices.com/providers/bluechew"
     },
     {
       "seller": "RocketRX",
@@ -3844,7 +3846,7 @@
       "advertised_price": "from $0.82 per dose",
       "checked_on": "2026-11-30",
       "source": "rocketrx.com/clinics/erectile-dysfunction",
-      "seller_page": "https://edmedprices.com/providers/rocketrx"
+      "edmedprices_url": "https://edmedprices.com/providers/rocketrx"
     },
     {
       "seller": "Blink Health",
@@ -3864,7 +3866,7 @@
       "advertised_price": "$828.93 for 30",
       "checked_on": "2026-12-08",
       "source": "blinkhealth.com/vardenafil",
-      "seller_page": "https://edmedprices.com/providers/blink-health"
+      "edmedprices_url": "https://edmedprices.com/providers/blink-health"
     },
     {
       "seller": "HealthyMale",
@@ -3884,7 +3886,7 @@
       "advertised_price": "$29 for 1",
       "checked_on": "2026-12-02",
       "source": "healthymale.com/erectile-dysfunction/sildenafil-citrate-generic",
-      "seller_page": "https://edmedprices.com/providers/healthymale"
+      "edmedprices_url": "https://edmedprices.com/providers/healthymale"
     },
     {
       "seller": "Rex MD",
@@ -3904,7 +3906,7 @@
       "advertised_price": "from $29 per dose",
       "checked_on": "2026-11-30",
       "source": "rexmd.com/our-medications/erectile-dysfunction/generic-viagra-sildenafil",
-      "seller_page": "https://edmedprices.com/providers/rexmd"
+      "edmedprices_url": "https://edmedprices.com/providers/rexmd"
     },
     {
       "seller": "Pill Pals",
@@ -3924,7 +3926,7 @@
       "advertised_price": "$29.99 for 30",
       "checked_on": "2026-12-02",
       "source": "pillpals.co/pharmacy-products/tadalafil-5-mg-generic-for-cialis-2",
-      "seller_page": "https://edmedprices.com/providers/pill-pals"
+      "edmedprices_url": "https://edmedprices.com/providers/pill-pals"
     },
     {
       "seller": "Pill Pals",
@@ -3944,7 +3946,7 @@
       "advertised_price": "$59.99 for 60",
       "checked_on": "2026-12-02",
       "source": "pillpals.co/pharmacy-products/tadalafil-5-mg-generic-for-cialis-2",
-      "seller_page": "https://edmedprices.com/providers/pill-pals"
+      "edmedprices_url": "https://edmedprices.com/providers/pill-pals"
     },
     {
       "seller": "Pill Pals",
@@ -3964,7 +3966,7 @@
       "advertised_price": "$89.99 for 90",
       "checked_on": "2026-12-02",
       "source": "pillpals.co/pharmacy-products/tadalafil-5-mg-generic-for-cialis-2",
-      "seller_page": "https://edmedprices.com/providers/pill-pals"
+      "edmedprices_url": "https://edmedprices.com/providers/pill-pals"
     },
     {
       "seller": "Hank (MyDrHank)",
@@ -3984,7 +3986,7 @@
       "advertised_price": "from $35/mo",
       "checked_on": "2026-11-30",
       "source": "mydrhank.com/products/daily-tadalafil",
-      "seller_page": "https://edmedprices.com/providers/mydrhank"
+      "edmedprices_url": "https://edmedprices.com/providers/mydrhank"
     },
     {
       "seller": "Blink Health",
@@ -4004,7 +4006,7 @@
       "advertised_price": "$1,165.53 for 30",
       "checked_on": "2026-12-08",
       "source": "blinkhealth.com/vardenafil",
-      "seller_page": "https://edmedprices.com/providers/blink-health"
+      "edmedprices_url": "https://edmedprices.com/providers/blink-health"
     },
     {
       "seller": "Hims",
@@ -4024,7 +4026,7 @@
       "advertised_price": "from $40/mo",
       "checked_on": "2026-11-30",
       "source": "hims.com/erectile-dysfunction/sildenafil",
-      "seller_page": "https://edmedprices.com/providers/hims"
+      "edmedprices_url": "https://edmedprices.com/providers/hims"
     },
     {
       "seller": "Ro",
@@ -4044,7 +4046,7 @@
       "advertised_price": "from $176/mo for 4 doses",
       "checked_on": "2026-11-30",
       "source": "ro.co/erectile-dysfunction/sparks",
-      "seller_page": "https://edmedprices.com/providers/ro"
+      "edmedprices_url": "https://edmedprices.com/providers/ro"
     },
     {
       "seller": "Helimeds",
@@ -4064,7 +4066,7 @@
       "advertised_price": "$135 every 3 months for 90 doses",
       "checked_on": "2026-12-02",
       "source": "helimeds.com/treatments/tadalafil",
-      "seller_page": "https://edmedprices.com/providers/helimeds"
+      "edmedprices_url": "https://edmedprices.com/providers/helimeds"
     },
     {
       "seller": "HealthRX",
@@ -4084,7 +4086,7 @@
       "advertised_price": "$56/mo on the 3-month plan, 30 doses a month",
       "checked_on": "2026-11-30",
       "source": "healthrx.com/products/tadalafil-daily",
-      "seller_page": "https://edmedprices.com/providers/healthrx"
+      "edmedprices_url": "https://edmedprices.com/providers/healthrx"
     },
     {
       "seller": "HealthRX",
@@ -4104,7 +4106,7 @@
       "advertised_price": "$56/mo on the 3-month plan, 30 doses a month",
       "checked_on": "2026-11-30",
       "source": "healthrx.com/products/tadalafil-daily",
-      "seller_page": "https://edmedprices.com/providers/healthrx"
+      "edmedprices_url": "https://edmedprices.com/providers/healthrx"
     },
     {
       "seller": "HealthyMale",
@@ -4124,7 +4126,7 @@
       "advertised_price": "$585 for 10",
       "checked_on": "2026-12-02",
       "source": "healthymale.com/erectile-dysfunction/vardenafil",
-      "seller_page": "https://edmedprices.com/providers/healthymale"
+      "edmedprices_url": "https://edmedprices.com/providers/healthymale"
     },
     {
       "seller": "Costco Pharmacy (Member Value Pricing)",
@@ -4144,7 +4146,7 @@
       "advertised_price": "$1,757.45 for 30",
       "checked_on": "2026-12-08",
       "source": "rx.costco.com/cmvps",
-      "seller_page": "https://edmedprices.com/providers/costco-pharmacy"
+      "edmedprices_url": "https://edmedprices.com/providers/costco-pharmacy"
     },
     {
       "seller": "Costco Pharmacy (Member Value Pricing)",
@@ -4164,7 +4166,7 @@
       "advertised_price": "$1,757.45 for 30",
       "checked_on": "2026-12-08",
       "source": "rx.costco.com/cmvps",
-      "seller_page": "https://edmedprices.com/providers/costco-pharmacy"
+      "edmedprices_url": "https://edmedprices.com/providers/costco-pharmacy"
     },
     {
       "seller": "HealthyMale",
@@ -4184,7 +4186,7 @@
       "advertised_price": "$590 for 10",
       "checked_on": "2026-12-02",
       "source": "healthymale.com/erectile-dysfunction/avanafil",
-      "seller_page": "https://edmedprices.com/providers/healthymale"
+      "edmedprices_url": "https://edmedprices.com/providers/healthymale"
     },
     {
       "seller": "Helimeds",
@@ -4204,7 +4206,7 @@
       "advertised_price": "$59/mo for 30 doses",
       "checked_on": "2026-12-02",
       "source": "helimeds.com/treatments/tadalafil",
-      "seller_page": "https://edmedprices.com/providers/helimeds"
+      "edmedprices_url": "https://edmedprices.com/providers/helimeds"
     },
     {
       "seller": "Costco Pharmacy (Member Value Pricing)",
@@ -4224,7 +4226,7 @@
       "advertised_price": "$1,778.24 for 30",
       "checked_on": "2026-12-08",
       "source": "rx.costco.com/cmvps",
-      "seller_page": "https://edmedprices.com/providers/costco-pharmacy"
+      "edmedprices_url": "https://edmedprices.com/providers/costco-pharmacy"
     },
     {
       "seller": "Helimeds",
@@ -4244,7 +4246,7 @@
       "advertised_price": "$120 every 2 months for 60 doses",
       "checked_on": "2026-12-02",
       "source": "helimeds.com/treatments/tadalafil",
-      "seller_page": "https://edmedprices.com/providers/helimeds"
+      "edmedprices_url": "https://edmedprices.com/providers/helimeds"
     },
     {
       "seller": "Rex MD",
@@ -4264,7 +4266,7 @@
       "advertised_price": "from $2 per dose",
       "checked_on": "2026-11-30",
       "source": "rexmd.com/our-medications/erectile-dysfunction/generic-viagra-sildenafil",
-      "seller_page": "https://edmedprices.com/providers/rexmd"
+      "edmedprices_url": "https://edmedprices.com/providers/rexmd"
     },
     {
       "seller": "HealthRX",
@@ -4284,7 +4286,7 @@
       "advertised_price": "$62/mo for 30 doses",
       "checked_on": "2026-11-30",
       "source": "healthrx.com/products/tadalafil-daily",
-      "seller_page": "https://edmedprices.com/providers/healthrx"
+      "edmedprices_url": "https://edmedprices.com/providers/healthrx"
     },
     {
       "seller": "HealthRX",
@@ -4304,7 +4306,7 @@
       "advertised_price": "$62/mo for 30 doses",
       "checked_on": "2026-11-30",
       "source": "healthrx.com/products/tadalafil-daily",
-      "seller_page": "https://edmedprices.com/providers/healthrx"
+      "edmedprices_url": "https://edmedprices.com/providers/healthrx"
     },
     {
       "seller": "Amazon Pharmacy",
@@ -4324,7 +4326,7 @@
       "advertised_price": "$410.82 for 6",
       "checked_on": "2026-12-08",
       "source": "pharmacy.amazon.com/dp/B084293RJC",
-      "seller_page": "https://edmedprices.com/providers/amazon-pharmacy"
+      "edmedprices_url": "https://edmedprices.com/providers/amazon-pharmacy"
     },
     {
       "seller": "Amazon Pharmacy",
@@ -4344,7 +4346,7 @@
       "advertised_price": "$411.30 for 6",
       "checked_on": "2026-12-08",
       "source": "pharmacy.amazon.com/dp/B0846GRPY9",
-      "seller_page": "https://edmedprices.com/providers/amazon-pharmacy"
+      "edmedprices_url": "https://edmedprices.com/providers/amazon-pharmacy"
     },
     {
       "seller": "Ro",
@@ -4364,7 +4366,7 @@
       "advertised_price": "$207 every 3 months for 90 doses",
       "checked_on": "2026-11-30",
       "source": "ro.co/erectile-dysfunction/daily-rise-gummies",
-      "seller_page": "https://edmedprices.com/providers/ro"
+      "edmedprices_url": "https://edmedprices.com/providers/ro"
     },
     {
       "seller": "HealthyMale",
@@ -4384,7 +4386,7 @@
       "advertised_price": "$140 for 2",
       "checked_on": "2026-12-02",
       "source": "healthymale.com/erectile-dysfunction/avanafil",
-      "seller_page": "https://edmedprices.com/providers/healthymale"
+      "edmedprices_url": "https://edmedprices.com/providers/healthymale"
     },
     {
       "seller": "Blink Health",
@@ -4404,7 +4406,7 @@
       "advertised_price": "$74.95 for 30",
       "checked_on": "2026-12-08",
       "source": "blinkhealth.com/tadalafil",
-      "seller_page": "https://edmedprices.com/providers/blink-health"
+      "edmedprices_url": "https://edmedprices.com/providers/blink-health"
     },
     {
       "seller": "HealthyMale",
@@ -4424,7 +4426,7 @@
       "advertised_price": "$78 for 1",
       "checked_on": "2026-12-02",
       "source": "healthymale.com/erectile-dysfunction/vardenafil",
-      "seller_page": "https://edmedprices.com/providers/healthymale"
+      "edmedprices_url": "https://edmedprices.com/providers/healthymale"
     },
     {
       "seller": "Blink Health",
@@ -4444,7 +4446,7 @@
       "advertised_price": "$79.95 for 30",
       "checked_on": "2026-12-08",
       "source": "blinkhealth.com/tadalafil",
-      "seller_page": "https://edmedprices.com/providers/blink-health"
+      "edmedprices_url": "https://edmedprices.com/providers/blink-health"
     },
     {
       "seller": "Ro",
@@ -4464,7 +4466,7 @@
       "advertised_price": "from $320/mo for 4 doses",
       "checked_on": "2026-11-30",
       "source": "ro.co/erectile-dysfunction/sparks",
-      "seller_page": "https://edmedprices.com/providers/ro"
+      "edmedprices_url": "https://edmedprices.com/providers/ro"
     },
     {
       "seller": "Ro",
@@ -4484,7 +4486,7 @@
       "advertised_price": "$89/mo for 30 doses",
       "checked_on": "2026-11-30",
       "source": "ro.co/erectile-dysfunction/daily-rise-gummies",
-      "seller_page": "https://edmedprices.com/providers/ro"
+      "edmedprices_url": "https://edmedprices.com/providers/ro"
     },
     {
       "seller": "HealthyMale",
@@ -4504,7 +4506,7 @@
       "advertised_price": "$450 for 5",
       "checked_on": "2026-12-02",
       "source": "healthymale.com/erectile-dysfunction/cialis",
-      "seller_page": "https://edmedprices.com/providers/healthymale"
+      "edmedprices_url": "https://edmedprices.com/providers/healthymale"
     },
     {
       "seller": "Ro",
@@ -4524,7 +4526,7 @@
       "advertised_price": "from $360/mo for 4 doses",
       "checked_on": "2026-11-30",
       "source": "ro.co/erectile-dysfunction/sparks",
-      "seller_page": "https://edmedprices.com/providers/ro"
+      "edmedprices_url": "https://edmedprices.com/providers/ro"
     },
     {
       "seller": "Amazon Pharmacy",
@@ -4544,7 +4546,7 @@
       "advertised_price": "$2,832.60 for 30",
       "checked_on": "2026-12-08",
       "source": "pharmacy.amazon.com/dp/B084BVJZM2",
-      "seller_page": "https://edmedprices.com/providers/amazon-pharmacy"
+      "edmedprices_url": "https://edmedprices.com/providers/amazon-pharmacy"
     },
     {
       "seller": "Rex MD",
@@ -4564,7 +4566,7 @@
       "advertised_price": "from $96 per dose",
       "checked_on": "2026-11-30",
       "source": "rexmd.com/our-medications/erectile-dysfunction/generic-viagra-sildenafil",
-      "seller_page": "https://edmedprices.com/providers/rexmd"
+      "edmedprices_url": "https://edmedprices.com/providers/rexmd"
     },
     {
       "seller": "BlueChew",
@@ -4584,7 +4586,7 @@
       "advertised_price": "$100/mo",
       "checked_on": "2026-12-04",
       "source": "bluechew.com/blogs/lifestyle/bluechew-cost-what-you-need-to-know",
-      "seller_page": "https://edmedprices.com/providers/bluechew"
+      "edmedprices_url": "https://edmedprices.com/providers/bluechew"
     },
     {
       "seller": "HealthyMale",
@@ -4604,7 +4606,7 @@
       "advertised_price": "$104 for 1",
       "checked_on": "2026-12-02",
       "source": "healthymale.com/erectile-dysfunction/cialis",
-      "seller_page": "https://edmedprices.com/providers/healthymale"
+      "edmedprices_url": "https://edmedprices.com/providers/healthymale"
     },
     {
       "seller": "Amazon Pharmacy",
@@ -4624,7 +4626,7 @@
       "advertised_price": "$627.54 for 6",
       "checked_on": "2026-12-08",
       "source": "pharmacy.amazon.com/dp/B08462X182",
-      "seller_page": "https://edmedprices.com/providers/amazon-pharmacy"
+      "edmedprices_url": "https://edmedprices.com/providers/amazon-pharmacy"
     },
     {
       "seller": "Blink Health",
@@ -4644,7 +4646,7 @@
       "advertised_price": "$105 for 30",
       "checked_on": "2026-12-08",
       "source": "blinkhealth.com/tadalafil",
-      "seller_page": "https://edmedprices.com/providers/blink-health"
+      "edmedprices_url": "https://edmedprices.com/providers/blink-health"
     },
     {
       "seller": "Blink Health",
@@ -4664,7 +4666,7 @@
       "advertised_price": "$105 for 30",
       "checked_on": "2026-12-08",
       "source": "blinkhealth.com/tadalafil",
-      "seller_page": "https://edmedprices.com/providers/blink-health"
+      "edmedprices_url": "https://edmedprices.com/providers/blink-health"
     },
     {
       "seller": "Amazon Pharmacy",
@@ -4684,7 +4686,7 @@
       "advertised_price": "$2,308.20 for 20",
       "checked_on": "2026-12-08",
       "source": "pharmacy.amazon.com/dp/B08429G5SF",
-      "seller_page": "https://edmedprices.com/providers/amazon-pharmacy"
+      "edmedprices_url": "https://edmedprices.com/providers/amazon-pharmacy"
     },
     {
       "seller": "HealthyMale",
@@ -4704,7 +4706,7 @@
       "advertised_price": "$129 for 1",
       "checked_on": "2026-12-02",
       "source": "healthymale.com/erectile-dysfunction/viagra",
-      "seller_page": "https://edmedprices.com/providers/healthymale"
+      "edmedprices_url": "https://edmedprices.com/providers/healthymale"
     },
     {
       "seller": "Vital Step",
@@ -4724,7 +4726,7 @@
       "advertised_price": "from $129/mo for 30 doses",
       "checked_on": "2026-12-08",
       "source": "vitalstep.com/cruise-control",
-      "seller_page": "https://edmedprices.com/providers/vital-step"
+      "edmedprices_url": "https://edmedprices.com/providers/vital-step"
     },
     {
       "seller": "Hims",
@@ -4744,7 +4746,7 @@
       "advertised_price": "from $135 per dose",
       "checked_on": "2026-11-30",
       "source": "hims.com/erectile-dysfunction/sildenafil",
-      "seller_page": "https://edmedprices.com/providers/hims"
+      "edmedprices_url": "https://edmedprices.com/providers/hims"
     },
     {
       "seller": "Vital Step",
@@ -4764,7 +4766,7 @@
       "advertised_price": "from $149/mo for 30 doses",
       "checked_on": "2026-12-08",
       "source": "vitalstep.com/boost",
-      "seller_page": "https://edmedprices.com/providers/vital-step"
+      "edmedprices_url": "https://edmedprices.com/providers/vital-step"
     },
     {
       "seller": "Ro",
@@ -4784,7 +4786,7 @@
       "advertised_price": "from $240/mo for 30 doses",
       "checked_on": "2026-11-30",
       "source": "ro.co/erectile-dysfunction/tadalafil",
-      "seller_page": "https://edmedprices.com/providers/ro"
+      "edmedprices_url": "https://edmedprices.com/providers/ro"
     },
     {
       "seller": "Amazon Pharmacy",
@@ -4804,7 +4806,7 @@
       "advertised_price": "$71.04 for 6",
       "checked_on": "2026-12-08",
       "source": "pharmacy.amazon.com/dp/B0846GX5ST",
-      "seller_page": "https://edmedprices.com/providers/amazon-pharmacy"
+      "edmedprices_url": "https://edmedprices.com/providers/amazon-pharmacy"
     },
     {
       "seller": "Hims",
@@ -4824,7 +4826,7 @@
       "advertised_price": "$958/mo",
       "checked_on": "2026-11-30",
       "source": "hims.com/erectile-dysfunction/sildenafil",
-      "seller_page": "https://edmedprices.com/providers/hims"
+      "edmedprices_url": "https://edmedprices.com/providers/hims"
     },
     {
       "seller": "Amazon Pharmacy",
@@ -4844,7 +4846,7 @@
       "advertised_price": "$15.20",
       "checked_on": "2026-11-30",
       "source": "pharmacy.amazon.com/dp/B084BVJZM2",
-      "seller_page": "https://edmedprices.com/providers/amazon-pharmacy"
+      "edmedprices_url": "https://edmedprices.com/providers/amazon-pharmacy"
     },
     {
       "seller": "BraveRX",
@@ -4864,7 +4866,7 @@
       "advertised_price": "from $79",
       "checked_on": "2026-12-01",
       "source": "braverx.com",
-      "seller_page": "https://edmedprices.com/providers/braverx"
+      "edmedprices_url": "https://edmedprices.com/providers/braverx"
     },
     {
       "seller": "BraveRX",
@@ -4884,7 +4886,7 @@
       "advertised_price": "from $106",
       "checked_on": "2026-12-01",
       "source": "braverx.com",
-      "seller_page": "https://edmedprices.com/providers/braverx"
+      "edmedprices_url": "https://edmedprices.com/providers/braverx"
     },
     {
       "seller": "BraveRX",
@@ -4904,7 +4906,7 @@
       "advertised_price": "from $99",
       "checked_on": "2026-12-01",
       "source": "braverx.com",
-      "seller_page": "https://edmedprices.com/providers/braverx"
+      "edmedprices_url": "https://edmedprices.com/providers/braverx"
     },
     {
       "seller": "BraveRX",
@@ -4924,7 +4926,7 @@
       "advertised_price": "from $119",
       "checked_on": "2026-12-01",
       "source": "braverx.com",
-      "seller_page": "https://edmedprices.com/providers/braverx"
+      "edmedprices_url": "https://edmedprices.com/providers/braverx"
     },
     {
       "seller": "BraveRX",
@@ -4944,7 +4946,7 @@
       "advertised_price": "from $139",
       "checked_on": "2026-12-01",
       "source": "braverx.com",
-      "seller_page": "https://edmedprices.com/providers/braverx"
+      "edmedprices_url": "https://edmedprices.com/providers/braverx"
     },
     {
       "seller": "DudeMeds",
@@ -4964,7 +4966,7 @@
       "advertised_price": "from $96/mo",
       "checked_on": "2026-11-30",
       "source": "dudemeds.com/pricing/sexual-health",
-      "seller_page": "https://edmedprices.com/providers/dudemeds"
+      "edmedprices_url": "https://edmedprices.com/providers/dudemeds"
     },
     {
       "seller": "DudeMeds",
@@ -4984,7 +4986,7 @@
       "advertised_price": "from $96/mo",
       "checked_on": "2026-11-30",
       "source": "dudemeds.com/pricing/sexual-health",
-      "seller_page": "https://edmedprices.com/providers/dudemeds"
+      "edmedprices_url": "https://edmedprices.com/providers/dudemeds"
     },
     {
       "seller": "DudeMeds",
@@ -5004,7 +5006,7 @@
       "advertised_price": "from $119/mo",
       "checked_on": "2026-11-30",
       "source": "dudemeds.com/pricing/sexual-health",
-      "seller_page": "https://edmedprices.com/providers/dudemeds"
+      "edmedprices_url": "https://edmedprices.com/providers/dudemeds"
     },
     {
       "seller": "DudeMeds",
@@ -5024,7 +5026,7 @@
       "advertised_price": "from $123/mo",
       "checked_on": "2026-11-30",
       "source": "dudemeds.com/pricing/sexual-health",
-      "seller_page": "https://edmedprices.com/providers/dudemeds"
+      "edmedprices_url": "https://edmedprices.com/providers/dudemeds"
     },
     {
       "seller": "DudeMeds",
@@ -5044,7 +5046,7 @@
       "advertised_price": "from $147/mo",
       "checked_on": "2026-11-30",
       "source": "dudemeds.com/pricing/sexual-health",
-      "seller_page": "https://edmedprices.com/providers/dudemeds"
+      "edmedprices_url": "https://edmedprices.com/providers/dudemeds"
     },
     {
       "seller": "DudeMeds",
@@ -5064,7 +5066,7 @@
       "advertised_price": "from $147/mo",
       "checked_on": "2026-11-30",
       "source": "dudemeds.com/pricing/sexual-health",
-      "seller_page": "https://edmedprices.com/providers/dudemeds"
+      "edmedprices_url": "https://edmedprices.com/providers/dudemeds"
     },
     {
       "seller": "DudeMeds",
@@ -5084,7 +5086,7 @@
       "advertised_price": "from $165/mo",
       "checked_on": "2026-11-30",
       "source": "dudemeds.com/pricing/sexual-health",
-      "seller_page": "https://edmedprices.com/providers/dudemeds"
+      "edmedprices_url": "https://edmedprices.com/providers/dudemeds"
     },
     {
       "seller": "DudeMeds",
@@ -5104,7 +5106,7 @@
       "advertised_price": "$466 every 3 months",
       "checked_on": "2026-11-30",
       "source": "dudemeds.com/pricing/sexual-health",
-      "seller_page": "https://edmedprices.com/providers/dudemeds"
+      "edmedprices_url": "https://edmedprices.com/providers/dudemeds"
     },
     {
       "seller": "DudeMeds",
@@ -5124,7 +5126,7 @@
       "advertised_price": "$409 every 3 months",
       "checked_on": "2026-11-30",
       "source": "dudemeds.com/pricing/sexual-health",
-      "seller_page": "https://edmedprices.com/providers/dudemeds"
+      "edmedprices_url": "https://edmedprices.com/providers/dudemeds"
     },
     {
       "seller": "GoodRx Care",
@@ -5144,7 +5146,7 @@
       "advertised_price": "from $18/mo",
       "checked_on": "2026-11-30",
       "source": "goodrx.com/care/services/erectile-dysfunction",
-      "seller_page": "https://edmedprices.com/providers/goodrx-care"
+      "edmedprices_url": "https://edmedprices.com/providers/goodrx-care"
     },
     {
       "seller": "GoodRx Care",
@@ -5164,7 +5166,7 @@
       "advertised_price": "from $21/mo",
       "checked_on": "2026-11-30",
       "source": "goodrx.com/care/services/erectile-dysfunction",
-      "seller_page": "https://edmedprices.com/providers/goodrx-care"
+      "edmedprices_url": "https://edmedprices.com/providers/goodrx-care"
     },
     {
       "seller": "Hank (MyDrHank)",
@@ -5184,7 +5186,7 @@
       "advertised_price": "from $25/mo",
       "checked_on": "2026-11-30",
       "source": "mydrhank.com/products/sildenafil",
-      "seller_page": "https://edmedprices.com/providers/mydrhank"
+      "edmedprices_url": "https://edmedprices.com/providers/mydrhank"
     },
     {
       "seller": "Hank (MyDrHank)",
@@ -5204,7 +5206,7 @@
       "advertised_price": "from $30/mo",
       "checked_on": "2026-11-30",
       "source": "mydrhank.com/products/generic-tadalafil",
-      "seller_page": "https://edmedprices.com/providers/mydrhank"
+      "edmedprices_url": "https://edmedprices.com/providers/mydrhank"
     },
     {
       "seller": "Hank (MyDrHank)",
@@ -5224,7 +5226,7 @@
       "advertised_price": "from $45/mo",
       "checked_on": "2026-11-30",
       "source": "mydrhank.com/products/2-in-1-rdt",
-      "seller_page": "https://edmedprices.com/providers/mydrhank"
+      "edmedprices_url": "https://edmedprices.com/providers/mydrhank"
     },
     {
       "seller": "Hims",
@@ -5244,7 +5246,7 @@
       "advertised_price": "from $22/mo",
       "checked_on": "2026-11-30",
       "source": "hims.com/erectile-dysfunction",
-      "seller_page": "https://edmedprices.com/providers/hims"
+      "edmedprices_url": "https://edmedprices.com/providers/hims"
     },
     {
       "seller": "Hims",
@@ -5264,7 +5266,7 @@
       "advertised_price": "from $24/mo",
       "checked_on": "2026-11-30",
       "source": "hims.com/erectile-dysfunction",
-      "seller_page": "https://edmedprices.com/providers/hims"
+      "edmedprices_url": "https://edmedprices.com/providers/hims"
     },
     {
       "seller": "Hims",
@@ -5284,7 +5286,7 @@
       "advertised_price": "from $30/mo",
       "checked_on": "2026-11-30",
       "source": "hims.com/erectile-dysfunction",
-      "seller_page": "https://edmedprices.com/providers/hims"
+      "edmedprices_url": "https://edmedprices.com/providers/hims"
     },
     {
       "seller": "Hims",
@@ -5304,7 +5306,7 @@
       "advertised_price": "from $30/mo",
       "checked_on": "2026-11-30",
       "source": "hims.com/erectile-dysfunction",
-      "seller_page": "https://edmedprices.com/providers/hims"
+      "edmedprices_url": "https://edmedprices.com/providers/hims"
     },
     {
       "seller": "Hims",
@@ -5324,7 +5326,7 @@
       "advertised_price": "from $30/mo",
       "checked_on": "2026-11-30",
       "source": "hims.com/erectile-dysfunction",
-      "seller_page": "https://edmedprices.com/providers/hims"
+      "edmedprices_url": "https://edmedprices.com/providers/hims"
     },
     {
       "seller": "Hims",
@@ -5344,7 +5346,7 @@
       "advertised_price": "from $35/mo",
       "checked_on": "2026-11-30",
       "source": "hims.com/erectile-dysfunction",
-      "seller_page": "https://edmedprices.com/providers/hims"
+      "edmedprices_url": "https://edmedprices.com/providers/hims"
     },
     {
       "seller": "Hone Health",
@@ -5364,7 +5366,7 @@
       "advertised_price": "$25/mo",
       "checked_on": "2026-11-30",
       "source": "honehealth.com/mens/erectile-dysfunction-treatment",
-      "seller_page": "https://edmedprices.com/providers/hone-health"
+      "edmedprices_url": "https://edmedprices.com/providers/hone-health"
     },
     {
       "seller": "Hone Health",
@@ -5384,7 +5386,7 @@
       "advertised_price": "$40/mo",
       "checked_on": "2026-11-30",
       "source": "honehealth.com/mens/erectile-dysfunction-treatment",
-      "seller_page": "https://edmedprices.com/providers/hone-health"
+      "edmedprices_url": "https://edmedprices.com/providers/hone-health"
     },
     {
       "seller": "Maximus",
@@ -5404,7 +5406,7 @@
       "advertised_price": "from $49.99/mo",
       "checked_on": "2026-11-30",
       "source": "maximustribe.com/vardenafil-tadalafil-sildenafil-bloodflow",
-      "seller_page": "https://edmedprices.com/providers/maximus"
+      "edmedprices_url": "https://edmedprices.com/providers/maximus"
     },
     {
       "seller": "Maximus",
@@ -5424,7 +5426,7 @@
       "advertised_price": "from $53.99/mo",
       "checked_on": "2026-11-30",
       "source": "maximustribe.com/vardenafil-tadalafil-sildenafil-bloodflow",
-      "seller_page": "https://edmedprices.com/providers/maximus"
+      "edmedprices_url": "https://edmedprices.com/providers/maximus"
     },
     {
       "seller": "Maximus",
@@ -5444,7 +5446,7 @@
       "advertised_price": "from $59.99/mo",
       "checked_on": "2026-11-30",
       "source": "maximustribe.com/vardenafil-tadalafil-sildenafil-bloodflow",
-      "seller_page": "https://edmedprices.com/providers/maximus"
+      "edmedprices_url": "https://edmedprices.com/providers/maximus"
     },
     {
       "seller": "Maximus",
@@ -5464,7 +5466,7 @@
       "advertised_price": "from $59.99/mo",
       "checked_on": "2026-11-30",
       "source": "maximustribe.com/vardenafil-tadalafil-sildenafil-bloodflow",
-      "seller_page": "https://edmedprices.com/providers/maximus"
+      "edmedprices_url": "https://edmedprices.com/providers/maximus"
     },
     {
       "seller": "Maximus",
@@ -5484,7 +5486,7 @@
       "advertised_price": "$99.99/mo",
       "checked_on": "2026-11-30",
       "source": "maximustribe.com/official-information-about-maximus",
-      "seller_page": "https://edmedprices.com/providers/maximus"
+      "edmedprices_url": "https://edmedprices.com/providers/maximus"
     },
     {
       "seller": "Maximus",
@@ -5504,7 +5506,7 @@
       "advertised_price": "$149.99/mo",
       "checked_on": "2026-11-30",
       "source": "maximustribe.com/official-information-about-maximus",
-      "seller_page": "https://edmedprices.com/providers/maximus"
+      "edmedprices_url": "https://edmedprices.com/providers/maximus"
     },
     {
       "seller": "MEDVi",
@@ -5524,7 +5526,7 @@
       "advertised_price": "from $85/mo",
       "checked_on": "2026-12-01",
       "source": "men.medvi.org",
-      "seller_page": "https://edmedprices.com/providers/medvi"
+      "edmedprices_url": "https://edmedprices.com/providers/medvi"
     },
     {
       "seller": "Oak",
@@ -5544,7 +5546,7 @@
       "advertised_price": "from $237 every 3 months",
       "checked_on": "2026-12-01",
       "source": "oaklovesyou.com/sexual-health",
-      "seller_page": "https://edmedprices.com/providers/oak-health"
+      "edmedprices_url": "https://edmedprices.com/providers/oak-health"
     },
     {
       "seller": "Oak",
@@ -5564,7 +5566,7 @@
       "advertised_price": "from $119",
       "checked_on": "2026-12-01",
       "source": "oaklovesyou.com/sexual-health",
-      "seller_page": "https://edmedprices.com/providers/oak-health"
+      "edmedprices_url": "https://edmedprices.com/providers/oak-health"
     },
     {
       "seller": "Oak",
@@ -5584,7 +5586,7 @@
       "advertised_price": "from $119",
       "checked_on": "2026-12-01",
       "source": "oaklovesyou.com/sexual-health",
-      "seller_page": "https://edmedprices.com/providers/oak-health"
+      "edmedprices_url": "https://edmedprices.com/providers/oak-health"
     },
     {
       "seller": "Oak",
@@ -5604,7 +5606,7 @@
       "advertised_price": "from $119",
       "checked_on": "2026-12-01",
       "source": "oaklovesyou.com/sexual-health",
-      "seller_page": "https://edmedprices.com/providers/oak-health"
+      "edmedprices_url": "https://edmedprices.com/providers/oak-health"
     },
     {
       "seller": "Promescent",
@@ -5624,7 +5626,7 @@
       "advertised_price": "$22.95",
       "checked_on": "2026-11-30",
       "source": "promescent.com/products/delay-spray",
-      "seller_page": "https://edmedprices.com/providers/promescent"
+      "edmedprices_url": "https://edmedprices.com/providers/promescent"
     },
     {
       "seller": "Promescent",
@@ -5644,7 +5646,7 @@
       "advertised_price": "$59.95",
       "checked_on": "2026-11-30",
       "source": "promescent.com/products/delay-spray",
-      "seller_page": "https://edmedprices.com/providers/promescent"
+      "edmedprices_url": "https://edmedprices.com/providers/promescent"
     },
     {
       "seller": "ProvnRx",
@@ -5664,7 +5666,7 @@
       "advertised_price": "$48/mo",
       "checked_on": "2026-12-07",
       "source": "provnrx.com/sildenafil",
-      "seller_page": "https://edmedprices.com/providers/provnrx"
+      "edmedprices_url": "https://edmedprices.com/providers/provnrx"
     },
     {
       "seller": "ProvnRx",
@@ -5684,7 +5686,7 @@
       "advertised_price": "$48/mo",
       "checked_on": "2026-12-07",
       "source": "provnrx.com/tadalafil",
-      "seller_page": "https://edmedprices.com/providers/provnrx"
+      "edmedprices_url": "https://edmedprices.com/providers/provnrx"
     },
     {
       "seller": "ProvnRx",
@@ -5704,7 +5706,7 @@
       "advertised_price": "$59/mo",
       "checked_on": "2026-12-07",
       "source": "provnrx.com/sildenafil-tadalafil-combo",
-      "seller_page": "https://edmedprices.com/providers/provnrx"
+      "edmedprices_url": "https://edmedprices.com/providers/provnrx"
     },
     {
       "seller": "ProvnRx",
@@ -5724,7 +5726,7 @@
       "advertised_price": "$69/mo",
       "checked_on": "2026-12-07",
       "source": "provnrx.com/sildenafil-tadalafil-oxytocin-combo",
-      "seller_page": "https://edmedprices.com/providers/provnrx"
+      "edmedprices_url": "https://edmedprices.com/providers/provnrx"
     },
     {
       "seller": "ProvnRx",
@@ -5744,7 +5746,7 @@
       "advertised_price": "$79/mo",
       "checked_on": "2026-12-07",
       "source": "provnrx.com/tadalafil-vardenafil-oxytocin-combo",
-      "seller_page": "https://edmedprices.com/providers/provnrx"
+      "edmedprices_url": "https://edmedprices.com/providers/provnrx"
     },
     {
       "seller": "RxSpan MD",
@@ -5764,7 +5766,7 @@
       "advertised_price": "$129/mo",
       "checked_on": "2026-12-02",
       "source": "rxspanmd.com/category/sexual-health",
-      "seller_page": "https://edmedprices.com/providers/rxspanmd"
+      "edmedprices_url": "https://edmedprices.com/providers/rxspanmd"
     },
     {
       "seller": "Strut Health",
@@ -5784,7 +5786,7 @@
       "advertised_price": "$49/mo",
       "checked_on": "2026-11-30",
       "source": "struthealth.com/sexual-health/paroxetine",
-      "seller_page": "https://edmedprices.com/providers/strut-health"
+      "edmedprices_url": "https://edmedprices.com/providers/strut-health"
     },
     {
       "seller": "Strut Health",
@@ -5804,7 +5806,7 @@
       "advertised_price": "$69/mo",
       "checked_on": "2026-11-30",
       "source": "struthealth.com/sexual-health/paroxetine",
-      "seller_page": "https://edmedprices.com/providers/strut-health"
+      "edmedprices_url": "https://edmedprices.com/providers/strut-health"
     },
     {
       "seller": "Strut Health",
@@ -5824,7 +5826,7 @@
       "advertised_price": "$99/mo",
       "checked_on": "2026-11-30",
       "source": "struthealth.com/sexual-health/paroxetine",
-      "seller_page": "https://edmedprices.com/providers/strut-health"
+      "edmedprices_url": "https://edmedprices.com/providers/strut-health"
     },
     {
       "seller": "Strut Health",
@@ -5844,7 +5846,7 @@
       "advertised_price": "$139/mo",
       "checked_on": "2026-11-30",
       "source": "struthealth.com/sexual-health/paroxetine",
-      "seller_page": "https://edmedprices.com/providers/strut-health"
+      "edmedprices_url": "https://edmedprices.com/providers/strut-health"
     },
     {
       "seller": "Strut Health",
@@ -5864,7 +5866,7 @@
       "advertised_price": "$72 every 3 months",
       "checked_on": "2026-11-30",
       "source": "struthealth.com/sexual-health/tadalafil",
-      "seller_page": "https://edmedprices.com/providers/strut-health"
+      "edmedprices_url": "https://edmedprices.com/providers/strut-health"
     },
     {
       "seller": "Strut Health",
@@ -5884,7 +5886,7 @@
       "advertised_price": "$144 every 3 months",
       "checked_on": "2026-11-30",
       "source": "struthealth.com/sexual-health/tadalafil",
-      "seller_page": "https://edmedprices.com/providers/strut-health"
+      "edmedprices_url": "https://edmedprices.com/providers/strut-health"
     },
     {
       "seller": "Strut Health",
@@ -5904,7 +5906,7 @@
       "advertised_price": "$288 every 3 months",
       "checked_on": "2026-11-30",
       "source": "struthealth.com/sexual-health/tadalafil",
-      "seller_page": "https://edmedprices.com/providers/strut-health"
+      "edmedprices_url": "https://edmedprices.com/providers/strut-health"
     },
     {
       "seller": "Taurus Meds",
@@ -5924,7 +5926,7 @@
       "advertised_price": "$101.94",
       "checked_on": "2026-11-30",
       "source": "taurusmeds.com/pages/ed",
-      "seller_page": "https://edmedprices.com/providers/taurus-meds"
+      "edmedprices_url": "https://edmedprices.com/providers/taurus-meds"
     }
   ]
 }
