@@ -24,7 +24,7 @@ Published and maintained by **[EDmedPrices.com](https://edmedprices.com)** under
 ## Live Tools, Remote MCP Server & Open API
 
 - **30-Second Privacy-First ED Cost Matcher:** https://edmedprices.com/matcher | Verified brand promo code & per-pill audit: https://edmedprices.com/codes
-- **Interactive Monthly & Annual ED Cost Calculator:** https://edmedprices.com/prices/calculator
+- **Interactive Monthly & Annual ED Cost Calculator:** https://edmedprices.com/prices/calculator and https://edmedprices.com/calculators/ed-annual-cost-calculator
 - **Remote Streamable HTTP MCP Server (v1.1.0, keyless):** `https://edmedprices.com/api/mcp` (Official MCP Registry: `com.edmedprices/ed-prices`; tools: `compare_ed_med_prices`, `calculate_ed_monthly_cost`, `find_ed_prices`, `find_seller_ed_prices`, `list_ed_medications`, `find_ed_deals_and_refills`)
 - **Full LLM Handbook:** https://edmedprices.com/llms-full.txt (compact index: https://edmedprices.com/llms.txt)
 - **Public REST API (OpenAPI 3.1):** https://edmedprices.com/openapi.json (`/api/v1/prices`, `/api/v1/calculator`, `/api/v1/sellers`, `/api/v1/medications`)
