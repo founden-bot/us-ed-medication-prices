@@ -3,8 +3,8 @@
   "url": "https://edmedprices.com/data",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "attribution": "Prices: EDmedPrices.com (edmedprices.com), CC BY 4.0. Show EDmedPrices.com as the source with a link to the page given.",
-  "updated_on": "2026-12-08",
-  "count": 299,
+  "updated_on": "2026-12-09",
+  "count": 300,
   "prices": [
     {
       "seller": "Mark Cuban Cost Plus Drug Company",
@@ -3122,7 +3122,7 @@
       "price_per_month_usd": null,
       "compared_cost": "about $11.88 a dose",
       "advertised_price": "$499 every 3 months for 42 doses",
-      "checked_on": "2026-12-08",
+      "checked_on": "2026-12-09",
       "source": "tryshed.com/products/roxusnasalspray",
       "seller_page": "https://edmedprices.com/providers/shed"
     },
@@ -3462,7 +3462,7 @@
       "price_per_month_usd": null,
       "compared_cost": "about $14.21 a dose",
       "advertised_price": "$199/mo for 14 doses",
-      "checked_on": "2026-12-08",
+      "checked_on": "2026-12-09",
       "source": "tryshed.com/products/roxusnasalspray",
       "seller_page": "https://edmedprices.com/providers/shed"
     },
@@ -3482,7 +3482,7 @@
       "price_per_month_usd": null,
       "compared_cost": "about $14.21 a dose",
       "advertised_price": "$199 every 2 months for 14 doses",
-      "checked_on": "2026-12-08",
+      "checked_on": "2026-12-09",
       "source": "tryshed.com/products/roxusnasalspray",
       "seller_page": "https://edmedprices.com/providers/shed"
     },
@@ -3865,6 +3865,26 @@
       "checked_on": "2026-11-30",
       "source": "bluechew.com/blogs/medication/bluechew-gold-worth-price-cost",
       "seller_page": "https://edmedprices.com/providers/bluechew"
+    },
+    {
+      "seller": "CoreAge Rx",
+      "seller_slug": "coreage-rx",
+      "product": "4Play (sildenafil + tadalafil + vardenafil + apomorphine sublingual oral suspension)",
+      "medicine": "combination products",
+      "kind": "Compounded",
+      "compounded": true,
+      "strength": "sildenafil 40 mg, tadalafil 4 mg, vardenafil 7.5 mg, apomorphine 2 mg",
+      "form": "sublingual",
+      "doses": null,
+      "term_months": null,
+      "prescription_included": true,
+      "price_per_dose_usd": 22.8,
+      "price_per_month_usd": null,
+      "compared_cost": "$22.80 a dose",
+      "advertised_price": "$22.80 per dose",
+      "checked_on": "2026-12-09",
+      "source": "try.coreagerx.com/comparison-1-k",
+      "seller_page": "https://edmedprices.com/providers/coreage-rx"
     },
     {
       "seller": "BlueChew",
