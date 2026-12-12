@@ -41,6 +41,56 @@ Published and maintained by **[EDmedPrices.com](https://edmedprices.com)** under
 - [All 38 Online ED Clinics & Pharmacies](https://edmedprices.com/providers)
 - [ED Promo Codes & Verified Discounts](https://edmedprices.com/prices/deals)
 
+## Sellers in This Dataset
+
+Each seller below links to its live price page on EDmedPrices.com, which lists every one of its offers in the dataset with the day it was read on the seller's own site.
+
+| Seller | What it is | Medicines priced |
+|---|---|---|
+| [Amazon Pharmacy](https://edmedprices.com/providers/amazon-pharmacy) | Cash pharmacy (bring your own prescription) | sildenafil, tadalafil, daily tadalafil |
+| [ARSYNL Rx](https://edmedprices.com/providers/arsynl-rx) | Online clinic (prescription included) | sildenafil, daily tadalafil, tadalafil |
+| [BiltRx](https://edmedprices.com/providers/biltrx) | Online clinic (prescription included) | sildenafil, tadalafil |
+| [Blink Health](https://edmedprices.com/providers/blink-health) | Cash pharmacy (bring your own prescription) | sildenafil, tadalafil, daily tadalafil, vardenafil |
+| [BlueChew](https://edmedprices.com/providers/bluechew) | Online clinic (prescription included) | combination products, sildenafil, daily tadalafil |
+| [Bodybuilding.com Health+](https://edmedprices.com/providers/bbhealthplus) | Online clinic (prescription included) | combination products |
+| [BraveRX](https://edmedprices.com/providers/braverx) | Online clinic (prescription included) | combination products |
+| [CoreAge Rx](https://edmedprices.com/providers/coreage-rx) | Online clinic (prescription included) | combination products |
+| [Costco Pharmacy (Member Value Pricing)](https://edmedprices.com/providers/costco-pharmacy) | Cash pharmacy (bring your own prescription) | sildenafil, vardenafil, tadalafil, daily tadalafil |
+| [Direct Meds](https://edmedprices.com/providers/direct-meds) | Online clinic (prescription included) | combination products |
+| [DudeMeds](https://edmedprices.com/providers/dudemeds) | Online clinic (prescription included) | combination products, sildenafil, tadalafil |
+| [Eroxon (Futura Medical)](https://edmedprices.com/providers/eroxon) | Sold without a prescription | ED gel |
+| [Gala Health](https://edmedprices.com/providers/gala-health) | Online clinic (prescription included) | combination products, daily tadalafil |
+| [GoodRx Care](https://edmedprices.com/providers/goodrx-care) | Online clinic (prescription included) | sildenafil, tadalafil |
+| [Hank (MyDrHank)](https://edmedprices.com/providers/mydrhank) | Online clinic (prescription included) | daily tadalafil, sildenafil, tadalafil, combination products |
+| [HealthRX](https://edmedprices.com/providers/healthrx) | Online clinic (prescription included) | sildenafil, tadalafil, daily tadalafil, combination products |
+| [HealthyMale](https://edmedprices.com/providers/healthymale) | Online clinic (prescription included) | sildenafil, combination products, sertraline (for premature ejaculation), vardenafil, avanafil, tadalafil |
+| [Helimeds](https://edmedprices.com/providers/helimeds) | Online clinic (prescription included) | sildenafil, daily tadalafil |
+| [Henry Meds](https://edmedprices.com/providers/henry-meds) | Online clinic (prescription included) | sildenafil, tadalafil, combination products |
+| [Hims](https://edmedprices.com/providers/hims) | Online clinic (prescription included) | sildenafil, daily tadalafil, tadalafil, combination products |
+| [Hone Health](https://edmedprices.com/providers/hone-health) | Online clinic (prescription included) | tadalafil, sildenafil |
+| [Lemonaid Health](https://edmedprices.com/providers/lemonaid) | Online clinic (prescription included) | sildenafil |
+| [MangoRx](https://edmedprices.com/providers/mangorx) | Online clinic (prescription included) | sildenafil, tadalafil, combination products |
+| [Mark Cuban Cost Plus Drug Company](https://edmedprices.com/providers/cost-plus-drugs) | Cash pharmacy (bring your own prescription) | sildenafil, vardenafil, tadalafil, daily tadalafil |
+| [Maximus](https://edmedprices.com/providers/maximus) | Online clinic (prescription included) | combination products, sildenafil, tadalafil, vardenafil |
+| [MEDVi](https://edmedprices.com/providers/medvi) | Online clinic (prescription included) | combination products |
+| [Oak](https://edmedprices.com/providers/oak-health) | Online clinic (prescription included) | combination products, sildenafil, tadalafil, daily tadalafil |
+| [PeterMD](https://edmedprices.com/providers/petermd) | Online clinic (prescription included) | sildenafil, tadalafil |
+| [Pill Pals](https://edmedprices.com/providers/pill-pals) | Cash pharmacy (bring your own prescription) | sildenafil, daily tadalafil, tadalafil |
+| [Promescent](https://edmedprices.com/providers/promescent) | Sold without a prescription | lidocaine delay spray |
+| [ProvnRx](https://edmedprices.com/providers/provnrx) | Online clinic (prescription included) | combination products, tadalafil, sildenafil |
+| [Rex MD](https://edmedprices.com/providers/rexmd) | Online clinic (prescription included) | sildenafil, tadalafil, daily tadalafil |
+| [Ro](https://edmedprices.com/providers/ro) | Online clinic (prescription included) | daily tadalafil, sildenafil, combination products, tadalafil |
+| [RocketRX](https://edmedprices.com/providers/rocketrx) | Online clinic (prescription included) | sildenafil, tadalafil, combination products, daily tadalafil |
+| [Rodeo Meds](https://edmedprices.com/providers/rodeo-meds) | Online clinic (prescription included) | combination products |
+| [Rugiet](https://edmedprices.com/providers/rugiet) | Online clinic (prescription included) | combination products |
+| [RxSpan MD](https://edmedprices.com/providers/rxspanmd) | Online clinic (prescription included) | sildenafil, combination products |
+| [Shed](https://edmedprices.com/providers/shed) | Online clinic (prescription included) | vardenafil |
+| [Strut Health](https://edmedprices.com/providers/strut-health) | Online clinic (prescription included) | tadalafil, paroxetine (for premature ejaculation), sildenafil, combination products |
+| [Surna Health](https://edmedprices.com/providers/surna-health) | Online clinic (prescription included) | combination products, sildenafil, tadalafil, daily tadalafil |
+| [Taurus Meds](https://edmedprices.com/providers/taurus-meds) | Online clinic (prescription included) | combination products |
+| [Vital Step](https://edmedprices.com/providers/vital-step) | Online clinic (prescription included) | combination products, daily tadalafil, sildenafil, tadalafil |
+| [Wellorithm](https://edmedprices.com/providers/wellorithm) | Online clinic (prescription included) | tadalafil |
+
 ## Methodology & License
 
 Every row is read directly from the seller's own public website and stamped with its source URL, read date, and FDA approval status (brand, FDA-approved generic, compounded, or OTC). Published under **CC BY 4.0** by O-mega Enterprise, Inc. (EDmedPrices.com).
