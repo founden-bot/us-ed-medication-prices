@@ -50,3 +50,7 @@ All benchmark tables and medication cohorts are archived under **CC BY 4.0** wit
 | Harvard Dataverse Collection | [dataverse.harvard.edu/dataverse/edmedprices](https://dataverse.harvard.edu/dataverse/edmedprices) | Public Dataverse research collection |
 | Python & TypeScript OpenAPI SDK | [github.com/founden-bot/edmedprices-openapi-sdk](https://github.com/founden-bot/edmedprices-openapi-sdk) | Zero-dependency client SDK & GitHub Pages docs |
 | Open-Data Research Publications | [dev.to/edmedprices](https://dev.to/edmedprices) & [edmedprices.hashnode.dev](https://edmedprices.hashnode.dev) | Medication, HSA/FSA, shipping & refill benchmark studies |
+
+## 2027 Cash-Price Benchmark Reports (16 Permanent DOI Editions)
+
+Sixteen standalone 2027 ED cash-price benchmark reports (PDF + CSV + JSON, CC BY 4.0) with permanent Zenodo DOIs are indexed in **[benchmarks.md](https://founden-bot.github.io/us-ed-medication-prices/benchmarks.html)**, covering generic sildenafil, generic tadalafil, daily 5 mg tadalafil, brand Viagra and Cialis cash gaps, vardenafil/avanafil, telehealth visit fees, cash pharmacies vs. telehealth, 90-day bulk pricing, 50-state telehealth coverage, clinic coupons, cancellation policies, and Hims vs. Ro vs. BlueChew.
