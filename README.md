@@ -30,3 +30,23 @@ Verified US self-pay prices for prescription erectile dysfunction medications ac
 
 ## License & Citation
 CC BY 4.0. Credit: *EDmedPrices.com (2026). US Erectile Dysfunction Medication Cash Prices Dataset. https://edmedprices.com/data*
+
+## Permanent DOI Archives & Open-Data Citations (December 12, 2026)
+
+All benchmark tables and medication cohorts are archived under **CC BY 4.0** with permanent DataCite DOIs on Zenodo and mirrored on Harvard Dataverse:
+
+| Archive | Permanent DOI / URL | Scope |
+|---|---|---|
+| Full US ED Cash-Price Dataset | [doi:10.5281/zenodo.25139337](https://zenodo.org/records/25139337) | 317 quotes across 43 priced US clinics & cash pharmacies |
+| Clinic vs. Cash Pharmacy Benchmarks | [doi:10.5281/zenodo.25139341](https://zenodo.org/records/25139341) | Median & low clinic vs. pharmacy per-dose & monthly tables |
+| OpenAPI 3.1 & Remote MCP Schema | [doi:10.5281/zenodo.25139343](https://zenodo.org/records/25139343) | Keyless REST API & 17-tool Remote MCP specification |
+| Generic Sildenafil (Viagra) Cohort | [doi:10.5281/zenodo.25139452](https://zenodo.org/records/25139452) | 94 quotes across 25 mg, 50 mg, and 100 mg strengths |
+| Generic Tadalafil & Daily 5 mg Cohort | [doi:10.5281/zenodo.25139473](https://zenodo.org/records/25139473) | 96 quotes across daily monthly plans and as-needed doses |
+| Vardenafil, Avanafil & Compounded Cohort | [doi:10.5281/zenodo.25139477](https://zenodo.org/records/25139477) | 117 quotes across second-line generics and compounded chews |
+| US ED Sellers Directory (47 Sellers) | [doi:10.5281/zenodo.25139778](https://zenodo.org/records/25139778) | Telehealth clinics, compounders, cash pharmacies & makers |
+| Shipping Speed & Promotions Archive | [doi:10.5281/zenodo.25139786](https://zenodo.org/records/25139786) | Same-day pickup, expedited shipping & verified promos |
+| State Availability, Refills & Cancellations | [doi:10.5281/zenodo.25139870](https://zenodo.org/records/25139870) | State telehealth rules, Rx transfer & cancellation policies |
+| FDA DailyMed Label & Pricing Index | [doi:10.5281/zenodo.25139872](https://zenodo.org/records/25139872) | DailyMed clinical reference paired with December 2026 cash prices |
+| Harvard Dataverse Collection | [dataverse.harvard.edu/dataverse/edmedprices](https://dataverse.harvard.edu/dataverse/edmedprices) | Public Dataverse research collection |
+| Python & TypeScript OpenAPI SDK | [github.com/founden-bot/edmedprices-openapi-sdk](https://github.com/founden-bot/edmedprices-openapi-sdk) | Zero-dependency client SDK & GitHub Pages docs |
+| Open-Data Research Publications | [dev.to/edmedprices](https://dev.to/edmedprices) & [edmedprices.hashnode.dev](https://edmedprices.hashnode.dev) | Medication, HSA/FSA, shipping & refill benchmark studies |
