@@ -70,3 +70,8 @@ Sixteen standalone 2027 ED cash-price benchmark reports (PDF + CSV + JSON, CC BY
 - **December 14, 2026 Technical Benchmark (Dev.to):** [US Online ED Clinic Public Records & Generic Stendra (ANDA 209266) Cash-Price Dataset](https://dev.to/edmedprices/us-online-ed-clinic-public-records-generic-stendra-anda-209266-dec-14-2026-cash-price-dataset-474n)
 - **HSA/FSA Eligible US ED Clinics (13 Verified Sellers, led by FDA-approved generic from $2.54/dose):** https://edmedprices.com/prices/hsa-fsa
 - **Viagra vs Cialis Cash-Price & Label Comparison:** https://edmedprices.com/compare/sildenafil-vs-tadalafil
+## Live MCP Connector (Updated 2026-12-14)
+
+[![EDmedPrices.com MCP connector](https://glama.ai/mcp/connectors/com.edmedprices/ed-prices/badges/score.svg)](https://glama.ai/mcp/connectors/com.edmedprices/ed-prices)
+
+Query this dataset live from Claude, ChatGPT, Perplexity, or any MCP client via `https://edmedprices.com/api/mcp` (17 read-only tools, no API key required; listed on [Glama](https://glama.ai/mcp/connectors/com.edmedprices/ed-prices) and [tolkonepiu/best-of-mcp-servers](https://github.com/tolkonepiu/best-of-mcp-servers)).
