@@ -3,10 +3,12 @@
 Verified US self-pay prices for prescription erectile dysfunction medications across **46 priced online telehealth clinics and cash pharmacies** (**326 verified quotes**, updated **December 14, 2026**), maintained by **[EDmedPrices.com](https://edmedprices.com/)**.
 
 ## Permanent DOI Archives (Zenodo, CC BY 4.0)
+- **Latest Verified Dataset (Dec 14, 2026, 326 quotes, 46 sellers):** [doi:10.5281/zenodo.25198388](https://zenodo.org/records/25198388)
 - **Full Verified Dataset (Dec 12, 2026, 317 quotes):** [doi:10.5281/zenodo.25139337](https://zenodo.org/records/25139337)
 - **US Telehealth vs. Cash Pharmacy Benchmark Tables:** [doi:10.5281/zenodo.25139341](https://zenodo.org/records/25139341)
 - **OpenAPI 3.1 & Remote MCP Server Specification (v1.14.0):** [doi:10.5281/zenodo.25139343](https://zenodo.org/records/25139343)
 - **Initial December 2026 Release:** [doi:10.5281/zenodo.24855189](https://zenodo.org/records/24855189)
+- **US ED Telehealth Seller Terms (Dec 14, 2026, 234 quotes, 51 sellers: cancellation, visit fees, shipping, states, HSA/FSA):** [doi:10.5281/zenodo.25199489](https://zenodo.org/records/25199489), live at [edmedprices.com/data](https://edmedprices.com/data)
 
 ## December 14, 2026 Price Benchmarks
 
@@ -70,6 +72,16 @@ Sixteen standalone 2027 ED cash-price benchmark reports (PDF + CSV + JSON, CC BY
 - **December 14, 2026 Technical Benchmark (Dev.to):** [US Online ED Clinic Public Records & Generic Stendra (ANDA 209266) Cash-Price Dataset](https://dev.to/edmedprices/us-online-ed-clinic-public-records-generic-stendra-anda-209266-dec-14-2026-cash-price-dataset-474n)
 - **HSA/FSA Eligible US ED Clinics (13 Verified Sellers, led by FDA-approved generic from $2.54/dose):** https://edmedprices.com/prices/hsa-fsa
 - **Viagra vs Cialis Cash-Price & Label Comparison:** https://edmedprices.com/compare/sildenafil-vs-tadalafil
+## New on EDmedPrices.com (December 14, 2026)
+
+Each answer quotes the seller's own page with the day it was read:
+
+- [How to cancel a Hims ED subscription](https://edmedprices.com/providers/hims/cancel): Hims's help page asks for action at least 48 hours before the next order date, through the account's Subscriptions tab.
+- [How to cancel Lemonaid Health](https://edmedprices.com/providers/lemonaid/cancel): in the account hub or by phone, before the next billing period.
+- [DirectMax vs Rugiet Ready](https://edmedprices.com/providers/compare/direct-meds-vs-rugiet): both are compounded sublinguals of sildenafil, tadalafil and apomorphine; price per dose at each.
+- [Direct Meds DirectMax prices and ingredients](https://edmedprices.com/providers/direct-meds)
+- [Seller terms open data (CSV)](https://edmedprices.com/data/ed-seller-terms.csv): every seller's own words on visit fees, cancellation, shipping, states served and HSA/FSA, one row per seller and topic.
+
 ## Live MCP Connector (Updated 2026-12-14)
 
 [![EDmedPrices.com MCP connector](https://glama.ai/mcp/connectors/com.edmedprices/ed-prices/badges/score.svg)](https://glama.ai/mcp/connectors/com.edmedprices/ed-prices)
