@@ -63,3 +63,10 @@ Sixteen standalone 2027 ED cash-price benchmark reports (PDF + CSV + JSON, CC BY
 - [Strut Health Legitimacy Record & Verified ED Prices](https://edmedprices.com/providers/strut-health/legit)
 
 > Some of the links on EDmedPrices.com are from our partners. We might earn a commission if you click one. Informational only, not medical advice.
+
+## Verified Public Mirrors & December 14, 2026 Benchmarks
+
+- **Internet Archive (CC BY 4.0 Mirror):** [edmedprices-2027-us-ed-prices-v1](https://archive.org/details/edmedprices-2027-us-ed-prices-v1)
+- **December 14, 2026 Technical Benchmark (Dev.to):** [US Online ED Clinic Public Records & Generic Stendra (ANDA 209266) Cash-Price Dataset](https://dev.to/edmedprices/us-online-ed-clinic-public-records-generic-stendra-anda-209266-dec-14-2026-cash-price-dataset-474n)
+- **HSA/FSA Eligible US ED Clinics (13 Verified Sellers, led by FDA-approved generic from $2.54/dose):** https://edmedprices.com/prices/hsa-fsa
+- **Viagra vs Cialis Cash-Price & Label Comparison:** https://edmedprices.com/compare/sildenafil-vs-tadalafil
