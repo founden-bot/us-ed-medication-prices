@@ -1,6 +1,6 @@
 # US Erectile Dysfunction Medication Cash Prices (Open Dataset, CC BY 4.0)
 
-Verified US self-pay prices for prescription erectile dysfunction medications across **43 priced online telehealth clinics and cash pharmacies** (47 sellers tracked total, **317 verified quotes**, updated **December 12, 2026**), maintained by **[EDmedPrices.com](https://edmedprices.com/)**.
+Verified US self-pay prices for prescription erectile dysfunction medications across **46 priced online telehealth clinics and cash pharmacies** (**326 verified quotes**, updated **December 14, 2026**), maintained by **[EDmedPrices.com](https://edmedprices.com/)**.
 
 ## Permanent DOI Archives (Zenodo, CC BY 4.0)
 - **Full Verified Dataset (Dec 12, 2026, 317 quotes):** [doi:10.5281/zenodo.25139337](https://zenodo.org/records/25139337)
@@ -8,13 +8,13 @@ Verified US self-pay prices for prescription erectile dysfunction medications ac
 - **OpenAPI 3.1 & Remote MCP Server Specification (v1.14.0):** [doi:10.5281/zenodo.25139343](https://zenodo.org/records/25139343)
 - **Initial December 2026 Release:** [doi:10.5281/zenodo.24855189](https://zenodo.org/records/24855189)
 
-## December 12, 2026 Price Benchmarks
+## December 14, 2026 Price Benchmarks
 
 | Medication | Online Clinic Low (Rx Included) | Clinic Median | Cash Pharmacy Low (Rx Required) | Live Comparison |
 |---|---:|---:|---:|---|
-| Sildenafil (generic Viagra) | $0.98/dose (RocketRX); $1.60/dose (Strut) | $5.00/dose | $0.19/dose (Cost Plus Drugs) | [edmedprices.com/prices/sildenafil](https://edmedprices.com/prices/sildenafil) |
-| Tadalafil As-Needed (generic Cialis) | $1.63/dose (RocketRX, Surna) | $6.38/dose | $0.22/dose (Cost Plus Drugs) | [edmedprices.com/prices/tadalafil](https://edmedprices.com/prices/tadalafil) |
-| Daily Tadalafil 5 mg | $24.60/mo (RocketRX); $35/mo (Hank); $40/mo (Hims) | $62.00/mo | $5.83/mo (Cost Plus Drugs 2.5 mg) | [edmedprices.com/prices/daily-tadalafil](https://edmedprices.com/prices/daily-tadalafil) |
+| Sildenafil (generic Viagra) | $0.98/dose (RocketRX); $1.60/dose (Strut) | $5.00/dose | $0.06/dose (DiRx); $0.19/dose (Cost Plus Drugs) | [edmedprices.com/prices/sildenafil](https://edmedprices.com/prices/sildenafil) |
+| Tadalafil As-Needed (generic Cialis) | $1.63/dose (RocketRX, Surna); $2.40/dose (Strut) | $6.38/dose | $0.22/dose (Cost Plus Drugs) | [edmedprices.com/prices/tadalafil](https://edmedprices.com/prices/tadalafil) |
+| Daily Tadalafil 5 mg | $24.60/mo (RocketRX); $35/mo (Hank); $40/mo (Hims) | $62.00/mo | $3.00/mo (DiRx 5 mg); $5.83/mo (Cost Plus Drugs) | [edmedprices.com/prices/daily-tadalafil](https://edmedprices.com/prices/daily-tadalafil) |
 | Vardenafil (generic Levitra) | $11.88/dose (Shed compounded) | $14.21/dose | $1.62/dose (Cost Plus Drugs) | [edmedprices.com/prices/vardenafil](https://edmedprices.com/prices/vardenafil) |
 | Avanafil (generic Stendra) | $59.00/dose (HealthyMale Camber 200 mg) | $64.50/dose | N/A | [edmedprices.com/prices/avanafil](https://edmedprices.com/prices/avanafil) |
 | Compounded ED Chews & Combos | $1.97/dose (Vital Step Epiq Chew) | $11.45/dose | N/A | [edmedprices.com/prices](https://edmedprices.com/prices) |
@@ -54,3 +54,12 @@ All benchmark tables and medication cohorts are archived under **CC BY 4.0** wit
 ## 2027 Cash-Price Benchmark Reports (16 Permanent DOI Editions)
 
 Sixteen standalone 2027 ED cash-price benchmark reports (PDF + CSV + JSON, CC BY 4.0) with permanent Zenodo DOIs are indexed in **[benchmarks.md](https://founden-bot.github.io/us-ed-medication-prices/benchmarks.html)**, covering generic sildenafil, generic tadalafil, daily 5 mg tadalafil, brand Viagra and Cialis cash gaps, vardenafil/avanafil, telehealth visit fees, cash pharmacies vs. telehealth, 90-day bulk pricing, 50-state telehealth coverage, clinic coupons, cancellation policies, and Hims vs. Ro vs. BlueChew.
+
+## Additional Verified Guides (December 14, 2026)
+
+- [Websites That Compare ED Medication Prices](https://edmedprices.com/ed-price-comparison-sites)
+- [Stendra & Generic Avanafil Cash Prices (Brand vs FDA-Approved Generic)](https://edmedprices.com/prices/avanafil)
+- [Verified ED Promo Codes & Deals](https://edmedprices.com/prices/deals)
+- [Strut Health Legitimacy Record & Verified ED Prices](https://edmedprices.com/providers/strut-health/legit)
+
+> Some of the links on EDmedPrices.com are from our partners. We might earn a commission if you click one. Informational only, not medical advice.
