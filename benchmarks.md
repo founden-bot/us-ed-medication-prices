@@ -1,8 +1,8 @@
 # 2027 US ED Medication Cash-Price Benchmark Reports (16 Permanent DOI Editions)
 
-Sixteen source-dated 2027 erectile dysfunction cash-price benchmark reports (house-styled PDF + CSV + JSON datasets, CC BY 4.0) compiled from **317 verified US self-pay quotes across 43 priced online telehealth clinics and cash pharmacies** by **[EDmedPrices.com](https://edmedprices.com/)** (O-mega Enterprise, Inc.).
+Sixteen source-dated 2027 erectile dysfunction cash-price benchmark reports (house-styled PDF + CSV + JSON datasets, CC BY 4.0) compiled from **326 verified US self-pay quotes across 46 priced online telehealth clinics and cash pharmacies** by **[EDmedPrices.com](https://edmedprices.com/)** (O-mega Enterprise, Inc.).
 
-Live interactive price tables and daily updates: [EDmedPrices.com](https://edmedprices.com/) | [Generic Sildenafil](https://edmedprices.com/prices/sildenafil) | [Generic Tadalafil](https://edmedprices.com/prices/tadalafil) | [Daily Tadalafil 5 mg](https://edmedprices.com/prices/tadalafil/daily-5mg) | [All 50 States & D.C.](https://edmedprices.com/prices/states) | [Open Dataset](https://edmedprices.com/data)
+Live interactive price tables and daily updates: [EDmedPrices.com](https://edmedprices.com/) | [Generic Sildenafil](https://edmedprices.com/prices/sildenafil) | [Generic Tadalafil](https://edmedprices.com/prices/tadalafil) | [Daily Tadalafil 5 mg](https://edmedprices.com/prices/tadalafil/5-mg) | [All 50 States & D.C.](https://edmedprices.com/prices/states) | [Open Dataset](https://edmedprices.com/data)
 
 ## Complete 2027 Benchmark Index
 
