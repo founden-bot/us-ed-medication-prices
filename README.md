@@ -1,6 +1,6 @@
 # US Erectile Dysfunction Medication Cash Prices (Open Dataset, CC BY 4.0)
 
-Verified US self-pay prices for prescription erectile dysfunction medications across **46 priced online telehealth clinics and cash pharmacies** (**326 verified quotes**, updated **December 14, 2026**), maintained by **[EDmedPrices.com](https://edmedprices.com/)**.
+Verified US self-pay prices for prescription erectile dysfunction medications across **46 priced online telehealth clinics and cash pharmacies** (**325 verified quotes**, updated **December 15, 2026**), maintained by **[EDmedPrices.com](https://edmedprices.com/)**.
 
 ## Permanent DOI Archives (Zenodo, CC BY 4.0)
 - **Latest Verified Dataset (Dec 14, 2026, 326 quotes, 46 sellers):** [doi:10.5281/zenodo.25198388](https://zenodo.org/records/25198388)
