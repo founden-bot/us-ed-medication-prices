@@ -30,7 +30,8 @@ Released under Creative Commons Attribution 4.0 International (CC BY 4.0). Credi
 
 ## Permanent Open-Data Mirrors
 
-- Harvard Dataverse collection: https://dataverse.harvard.edu/dataverse/edmedprices (`doi:10.7910/DVN/ZTNVQN`)
-- Zenodo / NLM Dataset Catalog archive: https://zenodo.org/records/25308540 (`10.5281/zenodo.25308540`) and https://zenodo.org/records/24855189 (`10.5281/zenodo.24855189`)
-- Internet Archive mirror: https://archive.org/details/edmedprices-2027-us-ed-cash-prices
-- Live dataset & interactive comparison: https://edmedprices.com/data
+- Zenodo / NLM Dataset Catalog (Dec 17, 2026): https://zenodo.org/records/25326791 (`10.5281/zenodo.25326791`) and concept DOI `10.5281/zenodo.24855189`
+- Figshare Dataset (Dec 17, 2026): https://figshare.com/articles/dataset/US_Erectile_Dysfunction_Medication_Cash_Prices_Price_Index_and_Telehealth_Seller_Terms_December_2026_Verified_2026-12-17_/35359702
+- Harvard Dataverse Collection: https://dataverse.harvard.edu/dataverse/edmedprices (`doi:10.7910/DVN/ZTNVQN`)
+- Internet Archive Mirror: https://archive.org/details/edmedprices-2027-us-ed-cash-prices
+- Live Dataset, API & MCP Server: https://edmedprices.com/data
