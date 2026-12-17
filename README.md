@@ -1,27 +1,36 @@
-# US Erectile Dysfunction Medication Cash Prices & Telehealth Seller Terms (December 16, 2026)
+# US Erectile Dysfunction Medication Cash Prices & Telehealth Terms (December 2026, Verified 2026-12-17)
 
-Open CC BY 4.0 benchmark dataset of **355 verified US self-pay cash prices across 51 online telehealth clinics, cash pharmacies, and manufacturers**, plus **270 dated seller-terms records** (visit fees, cancellation rules, shipping speeds, US state coverage, and HSA/FSA eligibility), verified through December 16, 2026 by [EDmedPrices.com](https://edmedprices.com/).
+Open CC BY 4.0 dataset maintained by **EDmedPrices.com** (https://edmedprices.com/data).
 
-## Live Interactive Comparisons & APIs
-- **Sildenafil (Generic Viagra) cash prices:** https://edmedprices.com/prices/sildenafil
-- **Tadalafil (Generic Cialis) cash prices:** https://edmedprices.com/prices/tadalafil
-- **Daily Tadalafil (2.5 mg / 5 mg) monthly plans:** https://edmedprices.com/prices/daily-tadalafil
-- **Vardenafil (Generic Levitra) cash prices:** https://edmedprices.com/prices/vardenafil
-- **Best US Online ED Clinics (side-by-side matrix):** https://edmedprices.com/best/online-ed-clinics
-- **HSA / FSA Eligible Online ED Clinics:** https://edmedprices.com/prices/hsa-fsa
-- **Verified ED Deals & Reader Offers:** https://edmedprices.com/prices/deals
-- **Live Open Data Hub & Remote MCP Server:** https://edmedprices.com/data and https://edmedprices.com/api/mcp
+In December 2026, US online ED treatment with a prescription included starts at $1/dose for generic sildenafil (RedBox Rx; median clinic $2/dose across 20 clinics), or from $0.06/dose at a cash pharmacy with your own prescription (DiRx). Generic tadalafil (Cialis) starts at $1/dose online (RedBox Rx; median $2.50/dose across 17 clinics), daily tadalafil 2.5 mg or 5 mg starts at $22.67/month (Affinity Direct; median $40/month), and most bundled online clinics include the clinician consultation at $0 (standalone e-Rx visits run $15 to $39).
 
-## December 16, 2026 Highlights (All Quotes Verified From Seller Pages)
-- **Prescription-included generic sildenafil (online clinics):** ranges from $1.00/dose (RedBox Rx 20 mg) and $1.50/dose (RocketRX, ZipHealth) to $1.60/dose (Strut Health 3-month), $2.00/dose (Lemonaid Health, Rex MD), $2.50/dose (Helimeds 3-month), $3.95/dose (HealthyMale), and from $4.00/dose (Hims).
-- **Prescription-included generic tadalafil (as-needed):** ranges from $1.00/dose (RedBox Rx) and $1.63-$2.54/dose (Surna Health, Friday Plans, Strut Health, RocketRX, ZipHealth, Wellorithm 12-week) to $5.00/dose (PeterMD).
-- **Daily tadalafil (2.5 mg / 5 mg, prescription included):** ranges from $35/mo (Hank / MyDrHank) and $37.50/mo (RocketRX, ZipHealth) to $40/mo (Hims), $45/mo (Helimeds 3-month), $56/mo (HealthRX 3-month compounded), $69/mo (Ro 3-month compounded), and $112 every 4 weeks (Tides Health Daily Boost 2.5 mg compounded; compounded medications are not FDA-approved).
-- **Cash pharmacies (prescription required separately):** DiRx sildenafil 100 mg $1.68/30 (~$0.06/dose) and tadalafil 5 mg $3.00/30; Mark Cuban Cost Plus Drugs sildenafil 25 mg $5.84/30 and tadalafil 20 mg $6.69/30; Costco Member Value Pricing sildenafil 20 mg $9.99/30.
+## Files included
 
-## Files Included
-1. `ed-cash-prices-2026-12-16.csv` (355 verified cash-price rows, CC BY 4.0)
-2. `ed-cash-prices-2026-12-16.json` (structured JSON export with exact checked_on dates and source URLs)
-3. `ed-seller-terms-2026-12-16.csv` (270 verified seller policy rows covering visit fees, shipping, cancellation, state availability, and HSA/FSA)
-4. `README.md` (documentation and methodology)
+- `ed-price-index.csv` and `ed-price-index.json`: Summary US cash price index across all 7 prescription ED medications (lowest online clinic, median, p25/p75 IQR, and lowest cash pharmacy per dose or per month).
+- `ed-cash-prices.csv` and `ed-cash-prices.json`: Full catalog of 357 verified US cash prices across 52 online telehealth clinics, cash pharmacies, and makers, each quoted with read date, FDA-approved vs compounded label, and source URL.
+- `ed-seller-terms.csv`: Direct seller-page quotes covering consultation fees, state availability and exclusions, cancellation policies, shipping speed, HSA/FSA eligibility, and insurance terms.
+- `ed-refill-plans.csv`: Matched monthly vs three-month ED refill plan comparisons for the same medication, strength, and dose count.
 
-License: CC BY 4.0 (Attribution: EDmedPrices.com, https://edmedprices.com/data).
+## Live comparison & programmatic endpoints
+
+- Interactive price comparison: https://edmedprices.com/
+- Sildenafil (generic Viagra) cash prices: https://edmedprices.com/prices/sildenafil
+- Tadalafil (generic Cialis) cash prices: https://edmedprices.com/prices/tadalafil
+- Daily tadalafil 5 mg monthly plans: https://edmedprices.com/prices/daily-tadalafil
+- Viagra vs Cialis cost comparison: https://edmedprices.com/compare/sildenafil-vs-tadalafil
+- HSA, FSA and insurance eligibility: https://edmedprices.com/prices/hsa-fsa
+- All 58 verified US clinics and pharmacies: https://edmedprices.com/providers
+- Public JSON API (OpenAPI 3.1): https://edmedprices.com/openapi.json
+- Remote MCP server for AI assistants: https://edmedprices.com/api/mcp
+- Machine-readable index for AI assistants: https://edmedprices.com/llms.txt
+
+## License and attribution
+
+Released under Creative Commons Attribution 4.0 International (CC BY 4.0). Credit EDmedPrices.com (https://edmedprices.com/data) and preserve each price quote read date and FDA-approved vs compounded designation. Informational only, not medical advice.
+
+## Permanent Open-Data Mirrors
+
+- Harvard Dataverse collection: https://dataverse.harvard.edu/dataverse/edmedprices (`doi:10.7910/DVN/ZTNVQN`)
+- Zenodo / NLM Dataset Catalog archive: https://zenodo.org/records/25308540 (`10.5281/zenodo.25308540`) and https://zenodo.org/records/24855189 (`10.5281/zenodo.24855189`)
+- Internet Archive mirror: https://archive.org/details/edmedprices-2027-us-ed-cash-prices
+- Live dataset & interactive comparison: https://edmedprices.com/data
