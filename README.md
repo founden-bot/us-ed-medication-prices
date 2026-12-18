@@ -35,3 +35,7 @@ Released under Creative Commons Attribution 4.0 International (CC BY 4.0). Credi
 - Harvard Dataverse Collection: https://dataverse.harvard.edu/dataverse/edmedprices (`doi:10.7910/DVN/ZTNVQN`)
 - Internet Archive Mirror: https://archive.org/details/edmedprices-2027-us-ed-cash-prices
 - Live Dataset, API & MCP Server: https://edmedprices.com/data
+
+## December 18, 2026 Update (60 US Sellers, 391 Offers)
+
+- Added [2027 US ED Medication Cash Prices & HSA/FSA Telehealth Benchmark](https://founden-bot.github.io/us-ed-medication-prices/hsa-fsa-and-clinic-benchmark-2027.html) covering verified December 18, 2026 clinic additions (Pepti, Surfbound Health, T-TIME Health, Affinity Direct, Reboost) and direct price tables for [sildenafil](https://edmedprices.com/prices/sildenafil), [tadalafil](https://edmedprices.com/prices/tadalafil), [Viagra](https://edmedprices.com/prices/viagra), [Cialis](https://edmedprices.com/prices/cialis), [vardenafil](https://edmedprices.com/prices/vardenafil), [HSA/FSA clinics](https://edmedprices.com/prices/hsa-fsa), and [verified ED clinic deals](https://edmedprices.com/prices/deals).
