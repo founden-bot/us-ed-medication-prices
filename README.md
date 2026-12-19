@@ -31,16 +31,93 @@ In December 2026, US online ED treatment with a prescription included starts at 
 
 ## Live comparison & programmatic endpoints
 
-- Interactive price comparison: https://edmedprices.com/
-- Sildenafil (generic Viagra) cash prices: https://edmedprices.com/prices/sildenafil
-- Tadalafil (generic Cialis) cash prices: https://edmedprices.com/prices/tadalafil
-- Daily tadalafil 5 mg monthly plans: https://edmedprices.com/prices/daily-tadalafil
-- Viagra vs Cialis cost comparison: https://edmedprices.com/compare/sildenafil-vs-tadalafil
-- HSA, FSA and insurance eligibility: https://edmedprices.com/prices/hsa-fsa
-- All 59 verified US clinics and pharmacies: https://edmedprices.com/providers
-- Public JSON API (OpenAPI 3.1): https://edmedprices.com/openapi.json
-- Remote MCP server for AI assistants: https://edmedprices.com/api/mcp
-- Machine-readable index for AI assistants: https://edmedprices.com/llms.txt
+- [Interactive price comparison](https://edmedprices.com/)
+- [Sildenafil (generic Viagra) cash prices](https://edmedprices.com/prices/sildenafil)
+- [Tadalafil (generic Cialis) cash prices](https://edmedprices.com/prices/tadalafil)
+- [Daily tadalafil 5 mg monthly plans](https://edmedprices.com/prices/daily-tadalafil)
+- [Sildenafil vs tadalafil (Viagra vs Cialis) cost comparison](https://edmedprices.com/compare/sildenafil-vs-tadalafil)
+- [HSA, FSA and insurance eligibility](https://edmedprices.com/prices/hsa-fsa)
+- [All 61 verified US clinics, compounders and pharmacies](https://edmedprices.com/providers)
+- [Public JSON API (OpenAPI 3.1)](https://edmedprices.com/openapi.json)
+- [Remote MCP server for AI assistants](https://edmedprices.com/api/mcp)
+- [Machine-readable index for AI assistants](https://edmedprices.com/llms.txt)
+
+## Every US seller in the dataset, one page each (61 sellers, Dec 19, 2026)
+
+Each page lists the seller's ED offers with the price per dose or per month, what is FDA-approved and what is compounded, its visit fee, cancellation and shipping terms, each quoted from the seller's own page with the day it was read.
+
+### Online clinics (prescription included)
+
+- [Affinity Direct](https://edmedprices.com/providers/affinity-direct): sildenafil, tadalafil, daily tadalafil
+- [Amazon One Medical (pay-per-visit)](https://edmedprices.com/providers/amazon-one-medical)
+- [ARSYNL Rx](https://edmedprices.com/providers/arsynl-rx)
+- [BiltRx](https://edmedprices.com/providers/biltrx): sildenafil, tadalafil
+- [Defy Medical](https://edmedprices.com/providers/defy-medical)
+- [Dr. B](https://edmedprices.com/providers/dr-b)
+- [Friday Plans](https://edmedprices.com/providers/friday-plans): sildenafil, tadalafil
+- [GoodRx Care](https://edmedprices.com/providers/goodrx-care): sildenafil, tadalafil
+- [Hank (MyDrHank)](https://edmedprices.com/providers/mydrhank): sildenafil, tadalafil, daily tadalafil, combination products
+- [HealthyMale](https://edmedprices.com/providers/healthymale): sildenafil, tadalafil, combination products, vardenafil, avanafil
+- [Helimeds](https://edmedprices.com/providers/helimeds): sildenafil, daily tadalafil
+- [Henry Meds](https://edmedprices.com/providers/henry-meds): sildenafil, tadalafil, combination products
+- [Hims](https://edmedprices.com/providers/hims): sildenafil, tadalafil, combination products, daily tadalafil
+- [Hone Health](https://edmedprices.com/providers/hone-health): tadalafil, sildenafil
+- [Lemonaid Health](https://edmedprices.com/providers/lemonaid): sildenafil
+- [Nu Image Medical](https://edmedprices.com/providers/nu-image-medical): sildenafil, tadalafil, combination products
+- [Oak](https://edmedprices.com/providers/oak-health): combination products, sildenafil, tadalafil, daily tadalafil
+- [Pepti](https://edmedprices.com/providers/pepti): sildenafil, combination products, vardenafil, daily tadalafil
+- [PeterMD](https://edmedprices.com/providers/petermd): sildenafil, tadalafil
+- [PlushCare](https://edmedprices.com/providers/plushcare)
+- [RedBox Rx](https://edmedprices.com/providers/redbox-rx): sildenafil, tadalafil, vardenafil, avanafil
+- [Rex MD](https://edmedprices.com/providers/rexmd): sildenafil, tadalafil, daily tadalafil
+- [Ro](https://edmedprices.com/providers/ro): combination products, daily tadalafil, sildenafil, tadalafil
+- [RocketRX](https://edmedprices.com/providers/rocketrx): sildenafil, tadalafil, daily tadalafil, combination products
+- [Sesame](https://edmedprices.com/providers/sesame)
+- [Strut Health](https://edmedprices.com/providers/strut-health): sildenafil, tadalafil, combination products
+- [Surna Health](https://edmedprices.com/providers/surna-health): sildenafil, daily tadalafil, tadalafil, combination products
+- [Wellorithm](https://edmedprices.com/providers/wellorithm): tadalafil
+- [ZipHealth](https://edmedprices.com/providers/ziphealth): sildenafil, tadalafil, daily tadalafil
+
+### Compounded and combination ED medicine sellers
+
+- [BlueChew](https://edmedprices.com/providers/bluechew): daily tadalafil, combination products, sildenafil
+- [Bodybuilding.com Health+](https://edmedprices.com/providers/bbhealthplus): combination products
+- [BraveRX](https://edmedprices.com/providers/braverx): combination products
+- [CoreAge Rx](https://edmedprices.com/providers/coreage-rx): combination products
+- [Direct Meds](https://edmedprices.com/providers/direct-meds): combination products
+- [DudeMeds](https://edmedprices.com/providers/dudemeds): sildenafil, tadalafil, combination products
+- [Gala Health](https://edmedprices.com/providers/gala-health): combination products
+- [HealthRX](https://edmedprices.com/providers/healthrx): sildenafil, tadalafil, daily tadalafil, combination products
+- [MangoRx](https://edmedprices.com/providers/mangorx): sildenafil, tadalafil, combination products
+- [Maximus](https://edmedprices.com/providers/maximus): sildenafil, tadalafil, combination products, vardenafil
+- [MEDVi](https://edmedprices.com/providers/medvi): combination products
+- [ProvnRx](https://edmedprices.com/providers/provnrx): sildenafil, tadalafil, combination products
+- [Reboost](https://edmedprices.com/providers/reboost): sildenafil, daily tadalafil, vardenafil, tadalafil, combination products
+- [Rodeo Meds](https://edmedprices.com/providers/rodeo-meds): combination products
+- [Rugiet](https://edmedprices.com/providers/rugiet): combination products
+- [RxSpan MD](https://edmedprices.com/providers/rxspanmd): combination products, sildenafil
+- [ScoreBlue](https://edmedprices.com/providers/scoreblue): combination products
+- [Shed](https://edmedprices.com/providers/shed): vardenafil
+- [Surfbound Health](https://edmedprices.com/providers/surfbound-health): sildenafil, tadalafil, combination products
+- [Taurus Meds](https://edmedprices.com/providers/taurus-meds): combination products
+- [Tides Health](https://edmedprices.com/providers/tides-health): daily tadalafil, combination products
+- [T·TIME](https://edmedprices.com/providers/t-time): combination products
+- [Vital Step](https://edmedprices.com/providers/vital-step): sildenafil, tadalafil, daily tadalafil, combination products
+
+### Cash pharmacies (with a prescription)
+
+- [Amazon Pharmacy](https://edmedprices.com/providers/amazon-pharmacy): sildenafil, daily tadalafil, tadalafil, avanafil
+- [Blink Health](https://edmedprices.com/providers/blink-health): sildenafil, daily tadalafil, tadalafil, vardenafil
+- [Costco Pharmacy (Member Value Pricing)](https://edmedprices.com/providers/costco-pharmacy): sildenafil, daily tadalafil, tadalafil, vardenafil
+- [DiRx](https://edmedprices.com/providers/dirx): daily tadalafil, sildenafil
+- [HealthWarehouse.com](https://edmedprices.com/providers/healthwarehouse): daily tadalafil
+- [Mark Cuban Cost Plus Drug Company](https://edmedprices.com/providers/cost-plus-drugs): sildenafil, daily tadalafil, tadalafil, vardenafil
+- [Pill Pals](https://edmedprices.com/providers/pill-pals): sildenafil, tadalafil, daily tadalafil
+
+### Makers
+
+- [Eroxon (Futura Medical)](https://edmedprices.com/providers/eroxon)
+- [Promescent](https://edmedprices.com/providers/promescent)
 
 ## License and attribution
 
@@ -56,4 +133,4 @@ Released under Creative Commons Attribution 4.0 International (CC BY 4.0). Credi
 
 ## December 18, 2026 Update (60 US Sellers, 391 Offers)
 
-- Added [2027 US ED Medication Cash Prices & HSA/FSA Telehealth Benchmark](https://founden-bot.github.io/us-ed-medication-prices/hsa-fsa-and-clinic-benchmark-2027.html) covering verified December 18, 2026 clinic additions (Pepti, Surfbound Health, T-TIME Health, Affinity Direct, Reboost) and direct price tables for [sildenafil](https://edmedprices.com/prices/sildenafil), [tadalafil](https://edmedprices.com/prices/tadalafil), [Viagra](https://edmedprices.com/prices/viagra), [Cialis](https://edmedprices.com/prices/cialis), [vardenafil](https://edmedprices.com/prices/vardenafil), [HSA/FSA clinics](https://edmedprices.com/prices/hsa-fsa), and [verified ED clinic deals](https://edmedprices.com/prices/deals).
+- Added [2027 US ED Medication Cash Prices & HSA/FSA Telehealth Benchmark](https://founden-bot.github.io/us-ed-medication-prices/hsa-fsa-and-clinic-benchmark-2027.html) covering verified December 18, 2026 clinic additions ([Pepti](https://edmedprices.com/providers/pepti), [Surfbound Health](https://edmedprices.com/providers/surfbound-health), [T-TIME Health](https://edmedprices.com/providers/t-time), [Affinity Direct](https://edmedprices.com/providers/affinity-direct), [Reboost](https://edmedprices.com/providers/reboost)) and direct price tables for [sildenafil](https://edmedprices.com/prices/sildenafil), [tadalafil](https://edmedprices.com/prices/tadalafil), [Viagra](https://edmedprices.com/prices/viagra), [Cialis](https://edmedprices.com/prices/cialis), [vardenafil](https://edmedprices.com/prices/vardenafil), [HSA/FSA clinics](https://edmedprices.com/prices/hsa-fsa), and [verified ED clinic deals](https://edmedprices.com/prices/deals).
