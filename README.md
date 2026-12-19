@@ -1,13 +1,22 @@
-# US Erectile Dysfunction Medication Cash Prices & Telehealth Terms (December 2026, Verified 2026-12-18)
+# US Erectile Dysfunction Medication Cash Prices & Telehealth Terms (December 2026, Verified 2026-12-19)
 
-## January 2027 US ED Buyer Guide & HSA/FSA Audit (55 Sellers, 389 Offers, Dec 18, 2026)
+## January 2027 US ED Buyer Guide & HSA/FSA Audit (62 Tracked Sellers, 401 Offers, Dec 19, 2026)
 
 - **[January 2027 BlueChew vs. Hims vs. Ro vs. Generic Clinics Buyer Guide (HTML)](https://founden-bot.github.io/us-ed-medication-prices/january-2027-bluechew-hims-ro-cash-price-guide.html)**
 - **[Download 3-Page January 2027 US ED Cash-Price & HSA/FSA Buyer Guide (PDF)](https://founden-bot.github.io/us-ed-medication-prices/EDmedPrices-January-2027-US-ED-Buyer-Guide.pdf)**
-- **[Live Interactive Comparison (55 US Sellers)](https://edmedprices.com/prices?utm_source=github&utm_medium=readme&utm_campaign=jan2027-buyers)** | **[19 Verified HSA/FSA Clinics](https://edmedprices.com/prices/hsa-fsa?utm_source=github&utm_medium=readme&utm_campaign=jan2027-hsa)** | **[Live RSS Deals Feed](https://edmedprices.com/prices/deals/feed.xml)**
+- **[Live Interactive Comparison (62 US Sellers)](https://edmedprices.com/prices?utm_source=github&utm_medium=readme&utm_campaign=jan2027-buyers)** | **[19 Verified HSA/FSA Clinics](https://edmedprices.com/prices/hsa-fsa?utm_source=github&utm_medium=readme&utm_campaign=jan2027-hsa)** | **[Live RSS Deals Feed](https://edmedprices.com/prices/deals/feed.xml)**
 
 [![Live US ED Medication Cash Price Index](https://edmedprices.com/embed/price-index.svg)](https://edmedprices.com/prices?utm_source=github&utm_medium=svg_card&utm_campaign=jan2027-buyers)
 
+
+## Shop by question (live, updated daily)
+
+- [Cheapest generic sildenafil with the online visit included](https://edmedprices.com/prices/sildenafil?utm_source=github&utm_medium=readme&utm_campaign=jan2027-shop)
+- [Daily tadalafil 5 mg monthly cost](https://edmedprices.com/prices/daily-tadalafil?utm_source=github&utm_medium=readme&utm_campaign=jan2027-shop)
+- [ED treatment you can pay for with HSA or FSA](https://edmedprices.com/prices/hsa-fsa?utm_source=github&utm_medium=readme&utm_campaign=jan2027-shop)
+- [ED pills without a subscription](https://edmedprices.com/prices/no-subscription?utm_source=github&utm_medium=readme&utm_campaign=jan2027-shop)
+- [Online ED prescription with a $0 consultation](https://edmedprices.com/prices/free-consultation?utm_source=github&utm_medium=readme&utm_campaign=jan2027-shop)
+- [Best online ED clinics compared](https://edmedprices.com/best/online-ed-clinics?utm_source=github&utm_medium=readme&utm_campaign=jan2027-shop)
 
 Open CC BY 4.0 dataset maintained by **EDmedPrices.com** (https://edmedprices.com/data).
 
@@ -16,7 +25,7 @@ In December 2026, US online ED treatment with a prescription included starts at 
 ## Files included
 
 - `ed-price-index.csv` and `ed-price-index.json`: Summary US cash price index across all 7 prescription ED medications (lowest online clinic, median, p25/p75 IQR, and lowest cash pharmacy per dose or per month).
-- `ed-cash-prices.csv` and `ed-cash-prices.json`: Full catalog of 380 verified US cash prices across 53 priced (59 tracked) online telehealth clinics, cash pharmacies, and makers, each quoted with read date, FDA-approved vs compounded label, and source URL.
+- `ed-cash-prices.csv` and `ed-cash-prices.json`: Full catalog of 401 verified US cash prices across 56 priced (62 tracked) online telehealth clinics, cash pharmacies, and makers, each quoted with read date, FDA-approved vs compounded label, and source URL.
 - `ed-seller-terms.csv`: Direct seller-page quotes covering consultation fees, state availability and exclusions, cancellation policies, shipping speed, HSA/FSA eligibility, and insurance terms.
 - `ed-refill-plans.csv`: Matched monthly vs three-month ED refill plan comparisons for the same medication, strength, and dose count.
 
