@@ -6,6 +6,9 @@ description: "Verified December 18, 2026 cash prices across 60 US online clinics
 
 # 2027 US ED Medication Cash Prices & HSA/FSA Telehealth Benchmark
 
+> **Buyer Resources (Updated Dec 19, 2026):** [Download 3-Page January 2027 Buyer Guide PDF](https://founden-bot.github.io/us-ed-medication-prices/EDmedPrices-January-2027-US-ED-Buyer-Guide.pdf) · [BlueChew vs Hims vs Ro Consumer Comparison](https://founden-bot.github.io/us-ed-medication-prices/january-2027-bluechew-hims-ro-cash-price-guide.html) · [Editorial Audit on Substack](https://edmedprices.substack.com/p/cash-pharmacies-vs-telehealth-subscriptions) · [Live RSS Deals Feed](https://edmedprices.com/prices/deals/feed.xml)
+
+
 **Snapshot date:** December 18, 2026  
 **Source & live comparison:** [EDmedPrices.com](https://edmedprices.com/) (CC BY 4.0 open cash-price registry)  
 **Coverage:** 60 US online clinics, cash pharmacies, and makers; 391 dated cash price offers verified directly on each seller's public pages.
