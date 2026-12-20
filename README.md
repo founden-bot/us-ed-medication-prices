@@ -134,3 +134,13 @@ Released under Creative Commons Attribution 4.0 International (CC BY 4.0). Credi
 ## December 18, 2026 Update (60 US Sellers, 391 Offers)
 
 - Added [2027 US ED Medication Cash Prices & HSA/FSA Telehealth Benchmark](https://founden-bot.github.io/us-ed-medication-prices/hsa-fsa-and-clinic-benchmark-2027.html) covering verified December 18, 2026 clinic additions ([Pepti](https://edmedprices.com/providers/pepti), [Surfbound Health](https://edmedprices.com/providers/surfbound-health), [T-TIME Health](https://edmedprices.com/providers/t-time), [Affinity Direct](https://edmedprices.com/providers/affinity-direct), [Reboost](https://edmedprices.com/providers/reboost)) and direct price tables for [sildenafil](https://edmedprices.com/prices/sildenafil), [tadalafil](https://edmedprices.com/prices/tadalafil), [Viagra](https://edmedprices.com/prices/viagra), [Cialis](https://edmedprices.com/prices/cialis), [vardenafil](https://edmedprices.com/prices/vardenafil), [HSA/FSA clinics](https://edmedprices.com/prices/hsa-fsa), and [verified ED clinic deals](https://edmedprices.com/prices/deals).
+
+## December 2026 First-Hand Audits & Buying Guides
+- [What ED Treatment Costs Online in the US: 60-Seller Audit (December 2026)](https://edmedprices.com/blog/us-online-ed-treatment-cost-audit-2026)
+- [Best Online ED Clinics in the US (2026): Audited by Price, Trust Record, and Cancellation Terms](https://edmedprices.com/blog/best-online-ed-clinics-us-audited-price-trust-2026)
+- [Generic Viagra (Sildenafil) vs Generic Cialis (Tadalafil) Online Cost in the US: 2026 Price Audit](https://edmedprices.com/blog/sildenafil-vs-tadalafil-online-cost-us-audit-2026)
+- [Can You Use HSA or FSA for ED Meds and BlueChew? 2026 Audit of 20 US Sellers](https://edmedprices.com/blog/hsa-fsa-for-ed-meds-and-bluechew-audit-2026)
+- [Hims vs Ro vs BlueChew vs RedBox Rx: Which Online ED Clinic Is Cheapest?](https://edmedprices.com/blog/hims-vs-ro-vs-bluechew-vs-redbox-rx-cheapest-ed-clinic)
+- [Which Online ED Clinics Are Legit? FDA-Approved vs Compounded & Public Record Audit](https://edmedprices.com/blog/which-online-ed-clinics-are-legit-fda-approved-vs-compounded)
+- [How to Buy Sildenafil or Tadalafil Online Without a Subscription or High Visit Fee](https://edmedprices.com/blog/buy-ed-meds-online-without-subscription-free-consultation)
+- [All EDmedPrices.com Guides & RSS Feed](https://edmedprices.com/blog)
