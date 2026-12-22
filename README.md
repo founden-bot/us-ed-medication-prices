@@ -1,10 +1,10 @@
-# US Erectile Dysfunction Medication Cash Prices & Telehealth Terms (December 2026, Verified 2026-12-19)
+# US Erectile Dysfunction Medication Cash Prices & Telehealth Terms (December 2026, Verified 2026-12-22)
 
-## January 2027 US ED Buyer Guide & HSA/FSA Audit (62 Tracked Sellers, 401 Offers, Dec 19, 2026)
+## January 2027 US ED Buyer Guide & HSA/FSA Audit (63 Priced Sellers, 440 Offers, Dec 22, 2026)
 
 - **[January 2027 BlueChew vs. Hims vs. Ro vs. Generic Clinics Buyer Guide (HTML)](https://founden-bot.github.io/us-ed-medication-prices/january-2027-bluechew-hims-ro-cash-price-guide.html)**
 - **[Download 3-Page January 2027 US ED Cash-Price & HSA/FSA Buyer Guide (PDF)](https://founden-bot.github.io/us-ed-medication-prices/EDmedPrices-January-2027-US-ED-Buyer-Guide.pdf)**
-- **[Live Interactive Comparison (62 US Sellers)](https://edmedprices.com/prices?utm_source=github&utm_medium=readme&utm_campaign=jan2027-buyers)** | **[19 Verified HSA/FSA Clinics](https://edmedprices.com/prices/hsa-fsa?utm_source=github&utm_medium=readme&utm_campaign=jan2027-hsa)** | **[Live RSS Deals Feed](https://edmedprices.com/prices/deals/feed.xml)**
+- **[Live Interactive Comparison (63 US Sellers)](https://edmedprices.com/prices?utm_source=github&utm_medium=readme&utm_campaign=jan2027-buyers)** | **[20 Verified HSA/FSA Clinics](https://edmedprices.com/prices/hsa-fsa?utm_source=github&utm_medium=readme&utm_campaign=jan2027-hsa)** | **[Live RSS Deals Feed](https://edmedprices.com/prices/deals/feed.xml)**
 
 [![Live US ED Medication Cash Price Index](https://edmedprices.com/embed/price-index.svg)](https://edmedprices.com/prices?utm_source=github&utm_medium=svg_card&utm_campaign=jan2027-buyers)
 
@@ -20,12 +20,12 @@
 
 Open CC BY 4.0 dataset maintained by **EDmedPrices.com** (https://edmedprices.com/data).
 
-In December 2026, US online ED treatment with a prescription included starts at $1/dose for generic sildenafil (RedBox Rx; median clinic $2/dose across 21 clinics), or from $0.06/dose at a cash pharmacy with your own prescription (DiRx). Generic tadalafil (Cialis) starts at $1/dose online (RedBox Rx; median $2.50/dose across 18 clinics), daily tadalafil 2.5 mg or 5 mg starts at $22.67/month (Affinity Direct; median $40/month), and most bundled online clinics include the clinician consultation at $0 (standalone e-Rx visits run $15 to $39).
+In December 2026, US online ED treatment with a prescription included starts at $1.50/dose for generic sildenafil (RocketRX; recommended: Affinity Direct, $2.27/dose; median clinic $3.95/dose across 23 clinics), or from $0.06/dose at a cash pharmacy with your own prescription (DiRx). Generic tadalafil (Cialis) starts at $1.63/dose online (Surna Health; recommended: Wellorithm, $1.99/dose; median $3.75/dose across 22 clinics), daily tadalafil 2.5 mg or 5 mg starts at $22.67/month (Affinity Direct; median $47/month), and most bundled online clinics include the clinician consultation at $0 (standalone e-Rx visits run $15 to $39).
 
 ## Files included
 
 - `ed-price-index.csv` and `ed-price-index.json`: Summary US cash price index across all 7 prescription ED medications (lowest online clinic, median, p25/p75 IQR, and lowest cash pharmacy per dose or per month).
-- `ed-cash-prices.csv` and `ed-cash-prices.json`: Full catalog of 401 verified US cash prices across 56 priced (62 tracked) online telehealth clinics, cash pharmacies, and makers, each quoted with read date, FDA-approved vs compounded label, and source URL.
+- `ed-cash-prices.csv` and `ed-cash-prices.json`: Full catalog of 440 verified US cash prices across 63 priced online telehealth clinics, cash pharmacies, and makers, each quoted with read date, FDA-approved vs compounded label, and source URL.
 - `ed-seller-terms.csv`: Direct seller-page quotes covering consultation fees, state availability and exclusions, cancellation policies, shipping speed, HSA/FSA eligibility, and insurance terms.
 - `ed-refill-plans.csv`: Matched monthly vs three-month ED refill plan comparisons for the same medication, strength, and dose count.
 
@@ -136,7 +136,7 @@ Released under Creative Commons Attribution 4.0 International (CC BY 4.0). Credi
 - Added [2027 US ED Medication Cash Prices & HSA/FSA Telehealth Benchmark](https://founden-bot.github.io/us-ed-medication-prices/hsa-fsa-and-clinic-benchmark-2027.html) covering verified December 18, 2026 clinic additions ([Pepti](https://edmedprices.com/providers/pepti), [Surfbound Health](https://edmedprices.com/providers/surfbound-health), [T-TIME Health](https://edmedprices.com/providers/t-time), [Affinity Direct](https://edmedprices.com/providers/affinity-direct), [Reboost](https://edmedprices.com/providers/reboost)) and direct price tables for [sildenafil](https://edmedprices.com/prices/sildenafil), [tadalafil](https://edmedprices.com/prices/tadalafil), [Viagra](https://edmedprices.com/prices/viagra), [Cialis](https://edmedprices.com/prices/cialis), [vardenafil](https://edmedprices.com/prices/vardenafil), [HSA/FSA clinics](https://edmedprices.com/prices/hsa-fsa), and [verified ED clinic deals](https://edmedprices.com/prices/deals).
 
 ## December 2026 First-Hand Audits & Buying Guides
-- [What ED Treatment Costs Online in the US: 60-Seller Audit (December 2026)](https://edmedprices.com/blog/us-online-ed-treatment-cost-audit-2026)
+- [What ED Treatment Costs Online in the US: 63-Seller Audit (December 2026)](https://edmedprices.com/blog/us-online-ed-treatment-cost-audit-2026)
 - [Best Online ED Clinics in the US (2026): Audited by Price, Trust Record, and Cancellation Terms](https://edmedprices.com/blog/best-online-ed-clinics-us-audited-price-trust-2026)
 - [Generic Viagra (Sildenafil) vs Generic Cialis (Tadalafil) Online Cost in the US: 2026 Price Audit](https://edmedprices.com/blog/sildenafil-vs-tadalafil-online-cost-us-audit-2026)
 - [Can You Use HSA or FSA for ED Meds and BlueChew? 2026 Audit of 20 US Sellers](https://edmedprices.com/blog/hsa-fsa-for-ed-meds-and-bluechew-audit-2026)
