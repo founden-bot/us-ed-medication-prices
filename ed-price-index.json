@@ -5,8 +5,8 @@
   "attribution": "Prices: EDmedPrices.com (edmedprices.com), CC BY 4.0. Show EDmedPrices.com as the source with a link to the page given.",
   "as_of": "2026-12-23",
   "period": "December 2026",
-  "seller_count": 64,
-  "offer_count": 434,
+  "seller_count": 65,
+  "offer_count": 446,
   "summary": "In December 2026, US online ED treatment with a prescription included starts at $1.50/dose for generic sildenafil (RocketRX; recommended: Affinity Direct, $2.27/dose; median clinic $3.95/dose across 23 clinics), or from $0.06/dose at a cash pharmacy with your own prescription (DiRx). Generic tadalafil (Cialis) starts at $1.63/dose online (Surna Health; recommended: Wellorithm, $1.99/dose; median $3.75/dose across 22 clinics), daily tadalafil 2.5 mg or 5 mg starts at $22.67/month (Affinity Direct; median $47/month), and most bundled online clinics include the clinician consultation at $0 (standalone e-Rx visits run $15 to $39).",
   "medicines": [
     {
@@ -42,7 +42,7 @@
       "max_clinic_usd": 90,
       "lowest_pharmacy_usd": 0.22,
       "lowest_pharmacy_seller": "Mark Cuban Cost Plus Drug Company",
-      "median_pharmacy_usd": 4.06,
+      "median_pharmacy_usd": 0.7,
       "comparison_page": "https://edmedprices.com/prices/tadalafil"
     },
     {
@@ -60,16 +60,16 @@
       "max_clinic_usd": 294,
       "lowest_pharmacy_usd": 3,
       "lowest_pharmacy_seller": "DiRx",
-      "median_pharmacy_usd": 45.6,
+      "median_pharmacy_usd": 23.89,
       "comparison_page": "https://edmedprices.com/prices/daily-tadalafil"
     },
     {
       "medicine_slug": "vardenafil",
       "medication": "Vardenafil (generic Levitra)",
       "unit": "dose",
-      "total_sellers": 10,
+      "total_sellers": 11,
       "clinic_sellers": 5,
-      "pharmacy_sellers": 3,
+      "pharmacy_sellers": 4,
       "lowest_clinic_usd": 3,
       "lowest_clinic_seller": "RedBox Rx",
       "p25_clinic_usd": 16.88,
@@ -78,7 +78,7 @@
       "max_clinic_usd": 58.5,
       "lowest_pharmacy_usd": 1.62,
       "lowest_pharmacy_seller": "Mark Cuban Cost Plus Drug Company",
-      "median_pharmacy_usd": 3.67,
+      "median_pharmacy_usd": 3.36,
       "comparison_page": "https://edmedprices.com/prices/vardenafil"
     },
     {

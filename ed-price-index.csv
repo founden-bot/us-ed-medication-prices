@@ -1,8 +1,8 @@
 as_of,medicine_slug,medication,unit,total_sellers,clinic_sellers,pharmacy_sellers,lowest_clinic_usd,lowest_clinic_seller,p25_clinic_usd,median_clinic_usd,p75_clinic_usd,max_clinic_usd,lowest_pharmacy_usd,lowest_pharmacy_seller,median_pharmacy_usd,comparison_page
 2026-12-23,sildenafil,Sildenafil (generic Viagra),dose,44,23,7,1.5,RocketRX,1.99,3.95,5,35.07,0.06,DiRx,0.37,https://edmedprices.com/prices/sildenafil
-2026-12-23,tadalafil,Tadalafil (generic Cialis),dose,38,22,6,1.63,Surna Health,2.2,3.75,8.13,90,0.22,Mark Cuban Cost Plus Drug Company,4.06,https://edmedprices.com/prices/tadalafil
-2026-12-23,daily-tadalafil,Daily tadalafil (2.5 or 5 mg),month,29,19,8,22.67,Affinity Direct,37.5,47,82.73,294,3,DiRx,45.6,https://edmedprices.com/prices/daily-tadalafil
-2026-12-23,vardenafil,Vardenafil (generic Levitra),dose,10,5,3,3,RedBox Rx,16.88,30.75,44.63,58.5,1.62,Mark Cuban Cost Plus Drug Company,3.67,https://edmedprices.com/prices/vardenafil
+2026-12-23,tadalafil,Tadalafil (generic Cialis),dose,38,22,6,1.63,Surna Health,2.2,3.75,8.13,90,0.22,Mark Cuban Cost Plus Drug Company,0.7,https://edmedprices.com/prices/tadalafil
+2026-12-23,daily-tadalafil,Daily tadalafil (2.5 or 5 mg),month,29,19,8,22.67,Affinity Direct,37.5,47,82.73,294,3,DiRx,23.89,https://edmedprices.com/prices/daily-tadalafil
+2026-12-23,vardenafil,Vardenafil (generic Levitra),dose,11,5,4,3,RedBox Rx,16.88,30.75,44.63,58.5,1.62,Mark Cuban Cost Plus Drug Company,3.36,https://edmedprices.com/prices/vardenafil
 2026-12-23,avanafil,Avanafil (generic Stendra),dose,3,2,1,40,RedBox Rx,44.75,49.5,54.25,59,56.27,Amazon Pharmacy,56.27,https://edmedprices.com/prices/avanafil
 2026-12-23,viagra,Brand Viagra,dose,7,4,2,90,Ro,94.5,112.5,130.5,135,58.58,Costco Pharmacy (Member Value Pricing),76.5,https://edmedprices.com/prices/viagra
 2026-12-23,cialis,Brand Cialis,dose,5,4,1,29,Rex MD,67.25,85,307,958,60.81,Amazon Pharmacy,60.81,https://edmedprices.com/prices/cialis
