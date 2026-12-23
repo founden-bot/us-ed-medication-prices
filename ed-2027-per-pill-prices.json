@@ -2,7 +2,7 @@
   "dataset": "2027 US Generic Sildenafil & Tadalafil Per-Pill Cash Price Dataset",
   "publisher": "EDmedPrices.com",
   "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
-  "updated_on": "2026-12-22",
+  "updated_on": "2026-12-23",
   "row_count": 213,
   "unique_sellers": 37,
   "source_hub": "https://edmedprices.com/data",
@@ -1446,7 +1446,7 @@
       "price_per_month_usd": null,
       "compared_cost": "about $4.17 a dose",
       "advertised_price": "$75/mo for 18 doses",
-      "checked_on": "2026-12-17",
+      "checked_on": "2026-12-23",
       "source": "surfbound.co/sildenafil",
       "edmedprices_url": "https://edmedprices.com/providers/surfbound-health"
     },
@@ -1506,7 +1506,7 @@
       "price_per_month_usd": null,
       "compared_cost": "about $4.39 a dose",
       "advertised_price": "$79/mo for 18 doses",
-      "checked_on": "2026-12-17",
+      "checked_on": "2026-12-23",
       "source": "surfbound.co/sildenafil",
       "edmedprices_url": "https://edmedprices.com/providers/surfbound-health"
     },
@@ -1526,7 +1526,7 @@
       "price_per_month_usd": null,
       "compared_cost": "about $4.39 a dose",
       "advertised_price": "$79/mo for 18 doses",
-      "checked_on": "2026-12-17",
+      "checked_on": "2026-12-23",
       "source": "surfbound.co/tadalafil",
       "edmedprices_url": "https://edmedprices.com/providers/surfbound-health"
     },
@@ -1626,7 +1626,7 @@
       "price_per_month_usd": null,
       "compared_cost": "about $4.92 a dose",
       "advertised_price": "$59/mo for 12 doses",
-      "checked_on": "2026-12-17",
+      "checked_on": "2026-12-23",
       "source": "surfbound.co/sildenafil",
       "edmedprices_url": "https://edmedprices.com/providers/surfbound-health"
     },
@@ -1646,7 +1646,7 @@
       "price_per_month_usd": null,
       "compared_cost": "about $4.92 a dose",
       "advertised_price": "$59/mo for 12 doses",
-      "checked_on": "2026-12-17",
+      "checked_on": "2026-12-23",
       "source": "surfbound.co/sildenafil",
       "edmedprices_url": "https://edmedprices.com/providers/surfbound-health"
     },
@@ -1666,7 +1666,7 @@
       "price_per_month_usd": null,
       "compared_cost": "about $4.92 a dose",
       "advertised_price": "$59/mo for 12 doses",
-      "checked_on": "2026-12-17",
+      "checked_on": "2026-12-23",
       "source": "surfbound.co/tadalafil",
       "edmedprices_url": "https://edmedprices.com/providers/surfbound-health"
     },
@@ -2406,7 +2406,7 @@
       "price_per_month_usd": null,
       "compared_cost": "about $6.50 a dose",
       "advertised_price": "$39/mo for 6 doses",
-      "checked_on": "2026-12-17",
+      "checked_on": "2026-12-23",
       "source": "surfbound.co/sildenafil",
       "edmedprices_url": "https://edmedprices.com/providers/surfbound-health"
     },
@@ -2426,7 +2426,7 @@
       "price_per_month_usd": null,
       "compared_cost": "about $6.50 a dose",
       "advertised_price": "$39/mo for 6 doses",
-      "checked_on": "2026-12-17",
+      "checked_on": "2026-12-23",
       "source": "surfbound.co/sildenafil",
       "edmedprices_url": "https://edmedprices.com/providers/surfbound-health"
     },
@@ -2446,7 +2446,7 @@
       "price_per_month_usd": null,
       "compared_cost": "about $6.50 a dose",
       "advertised_price": "$39/mo for 6 doses",
-      "checked_on": "2026-12-17",
+      "checked_on": "2026-12-23",
       "source": "surfbound.co/tadalafil",
       "edmedprices_url": "https://edmedprices.com/providers/surfbound-health"
     },
@@ -2846,7 +2846,7 @@
       "price_per_month_usd": null,
       "compared_cost": "about $8.85 a dose",
       "advertised_price": "$159.30/mo for 18 doses",
-      "checked_on": "2026-12-22",
+      "checked_on": "2026-12-23",
       "source": "mangorx.com/products/sildenafil",
       "edmedprices_url": "https://edmedprices.com/providers/mangorx"
     },
@@ -2866,7 +2866,7 @@
       "price_per_month_usd": null,
       "compared_cost": "about $8.85 a dose",
       "advertised_price": "$159.30/mo for 18 doses",
-      "checked_on": "2026-12-22",
+      "checked_on": "2026-12-23",
       "source": "mangorx.com/products/tadalafil",
       "edmedprices_url": "https://edmedprices.com/providers/mangorx"
     },
@@ -2906,7 +2906,7 @@
       "price_per_month_usd": null,
       "compared_cost": "about $9.34 a dose",
       "advertised_price": "$112.10/mo for 12 doses",
-      "checked_on": "2026-12-22",
+      "checked_on": "2026-12-23",
       "source": "mangorx.com/products/sildenafil",
       "edmedprices_url": "https://edmedprices.com/providers/mangorx"
     },
@@ -2926,7 +2926,7 @@
       "price_per_month_usd": null,
       "compared_cost": "about $9.34 a dose",
       "advertised_price": "$112.10/mo for 12 doses",
-      "checked_on": "2026-12-22",
+      "checked_on": "2026-12-23",
       "source": "mangorx.com/products/tadalafil",
       "edmedprices_url": "https://edmedprices.com/providers/mangorx"
     },
@@ -2966,7 +2966,7 @@
       "price_per_month_usd": null,
       "compared_cost": "about $9.83 a dose",
       "advertised_price": "$59/mo for 6 doses",
-      "checked_on": "2026-12-22",
+      "checked_on": "2026-12-23",
       "source": "mangorx.com/products/sildenafil",
       "edmedprices_url": "https://edmedprices.com/providers/mangorx"
     },
@@ -2986,7 +2986,7 @@
       "price_per_month_usd": null,
       "compared_cost": "about $9.83 a dose",
       "advertised_price": "$59/mo for 6 doses",
-      "checked_on": "2026-12-22",
+      "checked_on": "2026-12-23",
       "source": "mangorx.com/products/tadalafil",
       "edmedprices_url": "https://edmedprices.com/providers/mangorx"
     },

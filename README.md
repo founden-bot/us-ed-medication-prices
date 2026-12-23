@@ -1,10 +1,10 @@
-# US Erectile Dysfunction Medication Cash Prices & Telehealth Terms (December 2026, Verified 2026-12-22)
+# US Erectile Dysfunction Medication Cash Prices & Telehealth Terms (December 2026, Verified 2026-12-23)
 
-## January 2027 US ED Buyer Guide & HSA/FSA Audit (63 Priced Sellers, 440 Offers, Dec 22, 2026)
+## January 2027 US ED Buyer Guide & HSA/FSA Audit (64 Priced Sellers, 444 Offers, Dec 23, 2026)
 
 - **[January 2027 BlueChew vs. Hims vs. Ro vs. Generic Clinics Buyer Guide (HTML)](https://founden-bot.github.io/us-ed-medication-prices/january-2027-bluechew-hims-ro-cash-price-guide.html)**
 - **[Download 3-Page January 2027 US ED Cash-Price & HSA/FSA Buyer Guide (PDF)](https://founden-bot.github.io/us-ed-medication-prices/EDmedPrices-January-2027-US-ED-Buyer-Guide.pdf)**
-- **[Live Interactive Comparison (63 US Sellers)](https://edmedprices.com/prices?utm_source=github&utm_medium=readme&utm_campaign=jan2027-buyers)** | **[20 Verified HSA/FSA Clinics](https://edmedprices.com/prices/hsa-fsa?utm_source=github&utm_medium=readme&utm_campaign=jan2027-hsa)** | **[Live RSS Deals Feed](https://edmedprices.com/prices/deals/feed.xml)**
+- **[Live Interactive Comparison (64 US Sellers)](https://edmedprices.com/prices?utm_source=github&utm_medium=readme&utm_campaign=jan2027-buyers)** | **[21 Verified HSA/FSA Clinics](https://edmedprices.com/prices/hsa-fsa?utm_source=github&utm_medium=readme&utm_campaign=jan2027-hsa)** | **[Live RSS Deals Feed](https://edmedprices.com/prices/deals/feed.xml)**
 
 [![Live US ED Medication Cash Price Index](https://edmedprices.com/embed/price-index.svg)](https://edmedprices.com/prices?utm_source=github&utm_medium=svg_card&utm_campaign=jan2027-buyers)
 
@@ -25,7 +25,7 @@ In December 2026, US online ED treatment with a prescription included starts at 
 ## Files included
 
 - `ed-price-index.csv` and `ed-price-index.json`: Summary US cash price index across all 7 prescription ED medications (lowest online clinic, median, p25/p75 IQR, and lowest cash pharmacy per dose or per month).
-- `ed-cash-prices.csv` and `ed-cash-prices.json`: Full catalog of 440 verified US cash prices across 63 priced online telehealth clinics, cash pharmacies, and makers, each quoted with read date, FDA-approved vs compounded label, and source URL.
+- `ed-cash-prices.csv` and `ed-cash-prices.json`: Full catalog of 444 verified US cash prices across 64 priced online telehealth clinics, cash pharmacies, and makers, each quoted with read date, FDA-approved vs compounded label, and source URL.
 - `ed-seller-terms.csv`: Direct seller-page quotes covering consultation fees, state availability and exclusions, cancellation policies, shipping speed, HSA/FSA eligibility, and insurance terms.
 - `ed-refill-plans.csv`: Matched monthly vs three-month ED refill plan comparisons for the same medication, strength, and dose count.
 
