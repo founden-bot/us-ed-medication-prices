@@ -3,11 +3,11 @@
   "url": "https://edmedprices.com/data#price-index-summary",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "attribution": "Prices: EDmedPrices.com (edmedprices.com), CC BY 4.0. Show EDmedPrices.com as the source with a link to the page given.",
-  "as_of": "2026-12-23",
+  "as_of": "2026-12-24",
   "period": "December 2026",
   "seller_count": 65,
   "offer_count": 446,
-  "summary": "In December 2026, US online ED treatment with a prescription included starts at $1.50/dose for generic sildenafil (RocketRX; recommended: Affinity Direct, $2.27/dose; median clinic $3.95/dose across 23 clinics), or from $0.06/dose at a cash pharmacy with your own prescription (DiRx). Generic tadalafil (Cialis) starts at $1.63/dose online (Surna Health; recommended: Wellorithm, $1.99/dose; median $3.75/dose across 22 clinics), daily tadalafil 2.5 mg or 5 mg starts at $22.67/month (Affinity Direct; median $47/month), and most bundled online clinics include the clinician consultation at $0 (standalone e-Rx visits run $15 to $39).",
+  "summary": "In December 2026, US online ED treatment with a prescription included starts at $1.50/dose for generic sildenafil (RocketRX; recommended: Affinity Direct, $2.27/dose; median clinic $3.95/dose across 23 clinics), or from $0.23/dose at a cash pharmacy with your own prescription (Pill Pals). Generic tadalafil (Cialis) starts at $1.63/dose online (Surna Health; recommended: Wellorithm, $1.99/dose; median $3.75/dose across 22 clinics), daily tadalafil 2.5 mg or 5 mg starts at $22.67/month (Affinity Direct; median $47/month), and most bundled online clinics include the clinician consultation at $0 (standalone e-Rx visits run $15 to $39).",
   "medicines": [
     {
       "medicine_slug": "sildenafil",
@@ -22,9 +22,9 @@
       "median_clinic_usd": 3.95,
       "p75_clinic_usd": 5,
       "max_clinic_usd": 35.07,
-      "lowest_pharmacy_usd": 0.06,
-      "lowest_pharmacy_seller": "DiRx",
-      "median_pharmacy_usd": 0.37,
+      "lowest_pharmacy_usd": 0.23,
+      "lowest_pharmacy_seller": "Pill Pals",
+      "median_pharmacy_usd": 0.42,
       "comparison_page": "https://edmedprices.com/prices/sildenafil"
     },
     {
@@ -40,8 +40,8 @@
       "median_clinic_usd": 3.75,
       "p75_clinic_usd": 8.13,
       "max_clinic_usd": 90,
-      "lowest_pharmacy_usd": 0.22,
-      "lowest_pharmacy_seller": "Mark Cuban Cost Plus Drug Company",
+      "lowest_pharmacy_usd": 0.23,
+      "lowest_pharmacy_seller": "Pill Pals",
       "median_pharmacy_usd": 0.7,
       "comparison_page": "https://edmedprices.com/prices/tadalafil"
     },
@@ -58,8 +58,8 @@
       "median_clinic_usd": 47,
       "p75_clinic_usd": 82.73,
       "max_clinic_usd": 294,
-      "lowest_pharmacy_usd": 3,
-      "lowest_pharmacy_seller": "DiRx",
+      "lowest_pharmacy_usd": 11.08,
+      "lowest_pharmacy_seller": "Mark Cuban Cost Plus Drug Company",
       "median_pharmacy_usd": 23.89,
       "comparison_page": "https://edmedprices.com/prices/daily-tadalafil"
     },
@@ -76,7 +76,7 @@
       "median_clinic_usd": 30.75,
       "p75_clinic_usd": 44.63,
       "max_clinic_usd": 58.5,
-      "lowest_pharmacy_usd": 1.62,
+      "lowest_pharmacy_usd": 1.8,
       "lowest_pharmacy_seller": "Mark Cuban Cost Plus Drug Company",
       "median_pharmacy_usd": 3.36,
       "comparison_page": "https://edmedprices.com/prices/vardenafil"

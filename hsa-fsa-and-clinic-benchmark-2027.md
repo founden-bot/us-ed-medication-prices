@@ -16,8 +16,8 @@ description: "Verified December 18, 2026 cash prices across 60 US online clinics
 ## Key Findings (December 18, 2026)
 
 1. **Brand vs. FDA-Approved Generic Spread (>95% cash savings):**
-   - [Sildenafil (generic Viagra) cash prices](https://edmedprices.com/prices/sildenafil) start from **$0.06/dose** at cash pharmacies (bring your own prescription) and from **$1.50/dose** at US online clinics with the clinician review included, compared with $58+ per tablet for [brand-name Viagra without insurance](https://edmedprices.com/prices/viagra).
-   - [Tadalafil (generic Cialis) cash prices](https://edmedprices.com/prices/tadalafil) start from **$0.22/dose** at cash pharmacies and under **$2.00/dose** at US online clinics, compared with $15 to $90+ per dose for [brand-name Cialis without insurance](https://edmedprices.com/prices/cialis).
+   - [Sildenafil (generic Viagra) cash prices](https://edmedprices.com/prices/sildenafil) start from **$0.23/dose** at cash pharmacies (bring your own prescription) and from **$1.50/dose** at US online clinics with the clinician review included, compared with $58+ per tablet for [brand-name Viagra without insurance](https://edmedprices.com/prices/viagra).
+   - [Tadalafil (generic Cialis) cash prices](https://edmedprices.com/prices/tadalafil) start from **$0.23/dose** at cash pharmacies and under **$2.00/dose** at US online clinics, compared with $15 to $90+ per dose for [brand-name Cialis without insurance](https://edmedprices.com/prices/cialis).
    - [Daily tadalafil (2.5 mg and 5 mg) monthly plans](https://edmedprices.com/prices/daily-tadalafil) are compared strictly on monthly cost (28 to 30 daily tablets) rather than as-needed per-pill teaser prices.
    - [Vardenafil (generic Levitra) prices](https://edmedprices.com/prices/vardenafil) now include FDA-approved generic online clinic fulfillment (Pepti at $139/28-day fill with free overnight shipping, alongside HealthyMale and compounded options).
    - [Avanafil (generic Stendra) prices](https://edmedprices.com/prices/avanafil) verify FDA-approved generic availability under DailyMed ANDA 209266 beside retail brand Stendra.
