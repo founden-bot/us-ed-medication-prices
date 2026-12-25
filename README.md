@@ -152,3 +152,14 @@ Released under Creative Commons Attribution 4.0 International (CC BY 4.0). Credi
 - [Guía imprimible en PDF: precios de medicamentos para la DE en EE. UU. (2027)](https://edmedprices.com/downloads/guia-precios-ed-eeuu-2027.pdf)
 - [Free Printable PDF: HSA & FSA Eligibility Guide for ED Meds](https://edmedprices.com/downloads/hsa-fsa-ed-eligibility-guide.pdf)
 - [Free Printable PDF: ED Drug Interactions & Doctor-Visit Checklist](https://edmedprices.com/downloads/ed-drug-interactions-checklist.pdf)
+
+## Visual Price-Gap Proof Cards (2027)
+
+Verified December 2026 PNG price-gap charts (English, US Spanish, and 50-State Eligibility) are hosted at [`/visual-cards/`](https://founden-bot.github.io/us-ed-medication-prices/visual-cards/):
+
+- **Generic Viagra (Sildenafil):** `$0.14` pharmacy vs. `$2.27-$4.00` Rx-included clinics vs. `$58.58` brand ([Live comparison](https://edmedprices.com/prices/sildenafil?utm_source=github_pages&utm_medium=visual_card&utm_campaign=sildenafil-price-gap-2027))
+- **Generic Cialis (Tadalafil):** `$0.17` pharmacy vs. `$2.27-$2.63` Rx-included clinics vs. `$60.81` brand ([Live comparison](https://edmedprices.com/prices/tadalafil?utm_source=github_pages&utm_medium=visual_card&utm_campaign=tadalafil-price-gap-2027))
+- **Daily Cialis 5 mg:** `$4.24/mo` pharmacy vs. `$22.67-$69/mo` Rx-included clinics ([Live comparison](https://edmedprices.com/prices/daily-tadalafil?utm_source=github_pages&utm_medium=visual_card&utm_campaign=daily-cialis-gap-2027))
+- **January 2027 Deductible Reset (HSA/FSA):** `$684` retail counter avg vs. `$22-$52` online ([Live comparison](https://edmedprices.com/prices/hsa-fsa?utm_source=github_pages&utm_medium=visual_card&utm_campaign=jan-2027-deductible-reset))
+- **50-State Eligibility & Exclusions:** CA/AK, ND, AR, NY/NJ/RI, KS/NM/WV ([Interactive 50-state filter](https://edmedprices.com/prices/states?utm_source=github_pages&utm_medium=visual_card&utm_campaign=state-eligibility-2027))
+- **US Spanish Cash Prices:** Sildenafil y tadalafil sin seguro en EE. UU. ([Comparativa en español](https://edmedprices.com/es/precios/sildenafil?utm_source=github_pages&utm_medium=visual_card&utm_campaign=es-price-gap-2027))
