@@ -1,10 +1,10 @@
-# US Erectile Dysfunction Medication Cash Prices & Telehealth Terms (December 2026, Verified 2026-12-24)
+# US Erectile Dysfunction Medication Cash Prices & Telehealth Terms (December 2026, Verified 2026-12-25)
 
-## January 2027 US ED Buyer Guide & HSA/FSA Audit (65 Priced Sellers, 456 Offers, Dec 24, 2026)
+## January 2027 US ED Buyer Guide & HSA/FSA Audit (75 Priced ED Sellers (83 Total Cataloged), 486 ED Offers (511 Total), Dec 25, 2026)
 
 - **[January 2027 BlueChew vs. Hims vs. Ro vs. Generic Clinics Buyer Guide (HTML)](https://founden-bot.github.io/us-ed-medication-prices/january-2027-bluechew-hims-ro-cash-price-guide.html)**
 - **[Download 3-Page January 2027 US ED Cash-Price & HSA/FSA Buyer Guide (PDF)](https://founden-bot.github.io/us-ed-medication-prices/EDmedPrices-January-2027-US-ED-Buyer-Guide.pdf)**
-- **[Live Interactive Comparison (65 US Sellers)](https://edmedprices.com/prices?utm_source=github&utm_medium=readme&utm_campaign=jan2027-buyers)** | **[21 Verified HSA/FSA Clinics](https://edmedprices.com/prices/hsa-fsa?utm_source=github&utm_medium=readme&utm_campaign=jan2027-hsa)** | **[Live RSS Deals Feed](https://edmedprices.com/prices/deals/feed.xml)**
+- **[Live Interactive Comparison (75 Priced US ED Sellers)](https://edmedprices.com/prices?utm_source=github&utm_medium=readme&utm_campaign=jan2027-buyers)** | **[21 Verified HSA/FSA Clinics](https://edmedprices.com/prices/hsa-fsa?utm_source=github&utm_medium=readme&utm_campaign=jan2027-hsa)** | **[Live RSS Deals Feed](https://edmedprices.com/prices/deals/feed.xml)**
 
 [![Live US ED Medication Cash Price Index](https://edmedprices.com/embed/price-index.svg)](https://edmedprices.com/prices?utm_source=github&utm_medium=svg_card&utm_campaign=jan2027-buyers)
 
