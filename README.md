@@ -144,3 +144,10 @@ Released under Creative Commons Attribution 4.0 International (CC BY 4.0). Credi
 - [Which Online ED Clinics Are Legit? FDA-Approved vs Compounded & Public Record Audit](https://edmedprices.com/blog/which-online-ed-clinics-are-legit-fda-approved-vs-compounded)
 - [How to Buy Sildenafil or Tadalafil Online Without a Subscription or High Visit Fee](https://edmedprices.com/blog/buy-ed-meds-online-without-subscription-free-consultation)
 - [All EDmedPrices.com Guides & RSS Feed](https://edmedprices.com/blog)
+
+## Español (EE. UU. · 25 de diciembre de 2026)
+
+- [Índice de precios en efectivo en español (82 clínicas y farmacias, 499 ofertas)](https://founden-bot.github.io/us-ed-medication-prices/es/) — espejo abierto de [edmedprices.com/es](https://edmedprices.com/es)
+- [Guía imprimible en PDF: precios de medicamentos para la DE en EE. UU. (2027)](https://edmedprices.com/downloads/guia-precios-ed-eeuu-2027.pdf)
+- [Free Printable PDF: HSA & FSA Eligibility Guide for ED Meds](https://edmedprices.com/downloads/hsa-fsa-ed-eligibility-guide.pdf)
+- [Free Printable PDF: ED Drug Interactions & Doctor-Visit Checklist](https://edmedprices.com/downloads/ed-drug-interactions-checklist.pdf)
