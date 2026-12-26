@@ -2,6 +2,8 @@
 
 ## January 2027 US ED Buyer Guide & HSA/FSA Audit (75 Priced ED Sellers (83 Total Cataloged), 486 ED Offers (511 Total), Dec 25, 2026)
 
+- **[2027 HSA/FSA & Cash-Pay Effective-Cost Calculator (by Plan, Tax Bracket & State)](https://edmedprices.com/prices/hsa-fsa?utm_source=github&utm_medium=readme&utm_campaign=jan2027-hsa-calc#hsa-fsa-effective-cost-calculator)** | **[2027 HSA/FSA Benchmark (MD)](https://founden-bot.github.io/us-ed-medication-prices/hsa-fsa-and-clinic-benchmark-2027.html)** | **[Open JSON](https://edmedprices.com/data/ed-hsa-fsa-effective-costs.json)**
+- **[50-State + D.C. ED Telehealth Availability & Total-Checkout Matcher](https://edmedprices.com/prices/states?utm_source=github&utm_medium=readme&utm_campaign=jan2027-states)** | **[Open State JSON](https://edmedprices.com/data/ed-state-availability.json)** | **[Open State Markdown](https://edmedprices.com/data/ed-state-availability.md)**
 - **[January 2027 Deductible Reset: Retail Pharmacy vs. Telehealth First-Order + Refill Cost Guide (HTML)](https://founden-bot.github.io/us-ed-medication-prices/january-2027-deductible-reset-retail-vs-telehealth.html)** | **[2-Page HSA/FSA Checklist (PDF)](https://founden-bot.github.io/us-ed-medication-prices/hsa-fsa-ed-eligibility-guide.pdf)**
 - **[January 2027 BlueChew vs. Hims vs. Ro vs. Generic Clinics Buyer Guide (HTML)](https://founden-bot.github.io/us-ed-medication-prices/january-2027-bluechew-hims-ro-cash-price-guide.html)**
 - **[Download 3-Page January 2027 US ED Cash-Price & HSA/FSA Buyer Guide (PDF)](https://founden-bot.github.io/us-ed-medication-prices/EDmedPrices-January-2027-US-ED-Buyer-Guide.pdf)**
