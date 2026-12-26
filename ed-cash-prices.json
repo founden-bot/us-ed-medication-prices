@@ -4,7 +4,7 @@
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "attribution": "Prices: EDmedPrices.com (edmedprices.com), CC BY 4.0. Show EDmedPrices.com as the source with a link to the page given.",
   "updated_on": "2026-12-25",
-  "count": 511,
+  "count": 514,
   "prices": [
     {
       "seller": "Mark Cuban Cost Plus Drug Company",
@@ -8107,6 +8107,66 @@
       "seller_page": "https://edmedprices.com/providers/hims"
     },
     {
+      "seller": "Ascend Vitality",
+      "seller_slug": "ascend-vitality",
+      "product": "Compounded Sildenafil (503A Pharmacy)",
+      "medicine": "sildenafil",
+      "kind": "Compounded",
+      "compounded": true,
+      "strength": null,
+      "form": "tablet",
+      "doses": null,
+      "term_months": 1,
+      "prescription_included": true,
+      "price_per_dose_usd": null,
+      "price_per_month_usd": null,
+      "compared_cost": null,
+      "advertised_price": "from $43.12/mo",
+      "checked_on": "2026-12-25",
+      "source": "av-life.com/treatments/sildenafil",
+      "seller_page": "https://edmedprices.com/providers/ascend-vitality"
+    },
+    {
+      "seller": "Ascend Vitality",
+      "seller_slug": "ascend-vitality",
+      "product": "Compounded Tadalafil (503A Pharmacy)",
+      "medicine": "tadalafil",
+      "kind": "Compounded",
+      "compounded": true,
+      "strength": null,
+      "form": "tablet",
+      "doses": null,
+      "term_months": 1,
+      "prescription_included": true,
+      "price_per_dose_usd": null,
+      "price_per_month_usd": null,
+      "compared_cost": null,
+      "advertised_price": "from $43.12/mo",
+      "checked_on": "2026-12-25",
+      "source": "av-life.com/treatments/tadalafil",
+      "seller_page": "https://edmedprices.com/providers/ascend-vitality"
+    },
+    {
+      "seller": "Ascend Vitality",
+      "seller_slug": "ascend-vitality",
+      "product": "Quattro Sublingual (Sildenafil + Tadalafil + Vardenafil + Apomorphine)",
+      "medicine": "combination products",
+      "kind": "Compounded",
+      "compounded": true,
+      "strength": "4-in-1 single-use sublingual vials",
+      "form": "sublingual",
+      "doses": null,
+      "term_months": 1,
+      "prescription_included": true,
+      "price_per_dose_usd": null,
+      "price_per_month_usd": null,
+      "compared_cost": null,
+      "advertised_price": "from $79/mo",
+      "checked_on": "2026-12-25",
+      "source": "av-life.com/treatments/quattro",
+      "seller_page": "https://edmedprices.com/providers/ascend-vitality"
+    },
+    {
       "seller": "BiltRx",
       "seller_slug": "biltrx",
       "product": "Sildenafil (FDA-approved or compounded per prescription)",
@@ -8122,8 +8182,8 @@
       "price_per_month_usd": null,
       "compared_cost": null,
       "advertised_price": "from $84/mo",
-      "checked_on": "2026-12-11",
-      "source": "biltrx.com/product/sildenafil",
+      "checked_on": "2026-12-25",
+      "source": "biltrx.com/all-medications/sildenafil",
       "seller_page": "https://edmedprices.com/providers/biltrx"
     },
     {
@@ -8142,8 +8202,8 @@
       "price_per_month_usd": null,
       "compared_cost": null,
       "advertised_price": "from $84/mo",
-      "checked_on": "2026-12-11",
-      "source": "biltrx.com/product/tadalafil",
+      "checked_on": "2026-12-25",
+      "source": "biltrx.com/all-medications/tadalafil",
       "seller_page": "https://edmedprices.com/providers/biltrx"
     },
     {
@@ -8162,8 +8222,8 @@
       "price_per_month_usd": null,
       "compared_cost": null,
       "advertised_price": "from $535/mo",
-      "checked_on": "2026-12-11",
-      "source": "biltrx.com/product/viagra",
+      "checked_on": "2026-12-25",
+      "source": "biltrx.com/all-medications/viagra",
       "seller_page": "https://edmedprices.com/providers/biltrx"
     },
     {
