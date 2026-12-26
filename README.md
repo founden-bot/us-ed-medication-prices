@@ -1,6 +1,7 @@
 # US Erectile Dysfunction Medication Cash Prices & Telehealth Terms (December 2026, Verified 2026-12-25)
 
 ## January 2027 US ED Buyer Guide & HSA/FSA Audit (75 Priced ED Sellers (83 Total Cataloged), 486 ED Offers (511 Total), Dec 25, 2026)
+- **2027 True All-In Cost Per Dose (Medication + Consultation Fee + Shipping):** [Interactive 2027 True-Cost Calculator](https://edmedprices.com/prices/calculator) | [HTML Decision Table](https://founden-bot.github.io/us-ed-medication-prices/2027-true-cost-per-dose-consult-shipping.html) | [Live JSON Brief](https://edmedprices.com/data/ed-per-dose-2027.json) | [Live Markdown Brief](https://edmedprices.com/data/ed-per-dose-2027.md)
 
 - **[2027 Per-Dose US ED Cash Price Brief: Sildenafil, Tadalafil, Daily 5 mg & Chewables (HTML)](https://founden-bot.github.io/us-ed-medication-prices/2027-per-dose-ed-cash-prices.html)** | **[Live JSON](https://edmedprices.com/data/ed-per-dose-2027.json)** | **[Live Markdown](https://edmedprices.com/data/ed-per-dose-2027.md)** | **[Zenodo DOI 10.5281/zenodo.25648048](https://zenodo.org/records/25648048)**
 - **[2027 HSA/FSA & Insurance ED Medication Guide (27 Verified Sellers)](https://edmedprices.com/prices/hsa-fsa?utm_source=github&utm_medium=readme&utm_campaign=jan2027-hsa)** | **[2027 HSA/FSA Benchmark (MD)](https://founden-bot.github.io/us-ed-medication-prices/hsa-fsa-and-clinic-benchmark-2027.html)**
