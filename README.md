@@ -2,7 +2,8 @@
 
 ## January 2027 US ED Buyer Guide & HSA/FSA Audit (75 Priced ED Sellers (83 Total Cataloged), 486 ED Offers (511 Total), Dec 25, 2026)
 
-- **[2027 HSA/FSA & Cash-Pay Effective-Cost Calculator (by Plan, Tax Bracket & State)](https://edmedprices.com/prices/hsa-fsa?utm_source=github&utm_medium=readme&utm_campaign=jan2027-hsa-calc#hsa-fsa-effective-cost-calculator)** | **[2027 HSA/FSA Benchmark (MD)](https://founden-bot.github.io/us-ed-medication-prices/hsa-fsa-and-clinic-benchmark-2027.html)** | **[Open JSON](https://edmedprices.com/data/ed-hsa-fsa-effective-costs.json)**
+- **[2027 Per-Dose US ED Cash Price Brief: Sildenafil, Tadalafil, Daily 5 mg & Chewables (HTML)](https://founden-bot.github.io/us-ed-medication-prices/2027-per-dose-ed-cash-prices.html)** | **[Live JSON](https://edmedprices.com/data/ed-per-dose-2027.json)** | **[Live Markdown](https://edmedprices.com/data/ed-per-dose-2027.md)**
+- **[2027 HSA/FSA & Insurance ED Medication Guide (27 Verified Sellers)](https://edmedprices.com/prices/hsa-fsa?utm_source=github&utm_medium=readme&utm_campaign=jan2027-hsa)** | **[2027 HSA/FSA Benchmark (MD)](https://founden-bot.github.io/us-ed-medication-prices/hsa-fsa-and-clinic-benchmark-2027.html)**
 - **[50-State + D.C. ED Telehealth Availability & Total-Checkout Matcher](https://edmedprices.com/prices/states?utm_source=github&utm_medium=readme&utm_campaign=jan2027-states)** | **[Open State JSON](https://edmedprices.com/data/ed-state-availability.json)** | **[Open State Markdown](https://edmedprices.com/data/ed-state-availability.md)**
 - **[January 2027 Deductible Reset: Retail Pharmacy vs. Telehealth First-Order + Refill Cost Guide (HTML)](https://founden-bot.github.io/us-ed-medication-prices/january-2027-deductible-reset-retail-vs-telehealth.html)** | **[2-Page HSA/FSA Checklist (PDF)](https://founden-bot.github.io/us-ed-medication-prices/hsa-fsa-ed-eligibility-guide.pdf)**
 - **[January 2027 BlueChew vs. Hims vs. Ro vs. Generic Clinics Buyer Guide (HTML)](https://founden-bot.github.io/us-ed-medication-prices/january-2027-bluechew-hims-ro-cash-price-guide.html)**
@@ -23,12 +24,12 @@
 
 Open CC BY 4.0 dataset maintained by **EDmedPrices.com** (https://edmedprices.com/data).
 
-In December 2026, US online ED treatment with a prescription included starts at $1.50/dose for generic sildenafil (RocketRX; recommended: Affinity Direct, $2.27/dose; median clinic $3.95/dose across 23 clinics), or from $0.23/dose at a cash pharmacy with your own prescription (Pill Pals). Generic tadalafil (Cialis) starts at $1.63/dose online (Surna Health; recommended: Wellorithm, $1.99/dose; median $3.75/dose across 22 clinics), daily tadalafil 2.5 mg or 5 mg starts at $22.67/month (Affinity Direct; median $47/month), and most bundled online clinics include the clinician consultation at $0 (standalone e-Rx visits run $15 to $39).
+In December 2026 (verified Dec 25, 2026 across 76 priced US sellers / 514 offers), US online ED treatment with a prescription included starts at $1.50/dose for generic sildenafil (RocketRX; recommended: Affinity Direct, $2.27/dose; median clinic $4/dose across 25 clinics), or from $0.14/dose at a cash pharmacy with your own prescription (Mark Cuban Cost Plus Drug Company; or $54.32 total with Sesame's $39 online ED visit + 90 tablets shipped). Generic tadalafil (Cialis) starts at $1.63/dose online (Surna Health; recommended: Affinity Direct $2.27/dose, Wellorithm $2.63/dose; median $5/dose across 24 clinics), daily tadalafil 2.5 mg or 5 mg starts at $22.67/month (Affinity Direct; median $49/month), and chewable/sublingual ED blends start at $1.63/dose (Hims 3-in-1 Hard Mints; compounded, not FDA-approved).
 
 ## Files included
 
 - `ed-price-index.csv` and `ed-price-index.json`: Summary US cash price index across all 7 prescription ED medications (lowest online clinic, median, p25/p75 IQR, and lowest cash pharmacy per dose or per month).
-- `ed-cash-prices.csv` and `ed-cash-prices.json`: Full catalog of 456 verified US cash prices across 65 priced online telehealth clinics, cash pharmacies, and makers, each quoted with read date, FDA-approved vs compounded label, and source URL.
+- `ed-cash-prices.csv` and `ed-cash-prices.json`: Full catalog of 514 verified US cash prices across 76 priced online telehealth clinics, cash pharmacies, and makers, each quoted with read date, FDA-approved vs compounded label, and source URL.
 - `ed-seller-terms.csv`: Direct seller-page quotes covering consultation fees, state availability and exclusions, cancellation policies, shipping speed, HSA/FSA eligibility, and insurance terms.
 - `ed-refill-plans.csv`: Matched monthly vs three-month ED refill plan comparisons for the same medication, strength, and dose count.
 
@@ -40,7 +41,7 @@ In December 2026, US online ED treatment with a prescription included starts at 
 - [Daily tadalafil 5 mg monthly plans](https://edmedprices.com/prices/daily-tadalafil)
 - [Sildenafil vs tadalafil (Viagra vs Cialis) cost comparison](https://edmedprices.com/compare/sildenafil-vs-tadalafil)
 - [HSA, FSA and insurance eligibility](https://edmedprices.com/prices/hsa-fsa)
-- [All 61 verified US clinics, compounders and pharmacies](https://edmedprices.com/providers)
+- [All 76 verified US clinics, compounders and pharmacies](https://edmedprices.com/providers)
 - [Public JSON API (OpenAPI 3.1)](https://edmedprices.com/openapi.json)
 - [Remote MCP server for AI assistants](https://edmedprices.com/api/mcp)
 - [Machine-readable index for AI assistants](https://edmedprices.com/llms.txt)
