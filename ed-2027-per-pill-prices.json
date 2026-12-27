@@ -2,9 +2,9 @@
   "dataset": "2027 US Generic Sildenafil & Tadalafil Per-Pill Cash Price Dataset",
   "publisher": "EDmedPrices.com",
   "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
-  "updated_on": "2026-12-25",
-  "row_count": 238,
-  "unique_sellers": 40,
+  "updated_on": "2026-12-27",
+  "row_count": 367,
+  "unique_sellers": 87,
   "source_hub": "https://edmedprices.com/data",
   "calculator_url": "https://edmedprices.com/prices/calculator",
   "mcp_endpoint": "https://edmedprices.com/api/mcp",
@@ -28,7 +28,7 @@
       "advertised_price": "$7.52 for 90",
       "checked_on": "2026-12-24",
       "source": "costplusdrugs.com/medications/sildenafilcitrate-25mg-tablet",
-      "edmedprices_url": "https://edmedprices.com/providers/cost-plus-drugs"
+      "edmedprices_url": "https://edmedprices.com/providers/cost-plus-drugs?offer=girs3a"
     },
     {
       "seller": "Mark Cuban Cost Plus Drug Company",
@@ -48,7 +48,7 @@
       "advertised_price": "$9.09 for 90",
       "checked_on": "2026-12-24",
       "source": "costplusdrugs.com/medications/sildenafilcitrate-50mg-tablet",
-      "edmedprices_url": "https://edmedprices.com/providers/cost-plus-drugs"
+      "edmedprices_url": "https://edmedprices.com/providers/cost-plus-drugs?offer=1ewz9hm"
     },
     {
       "seller": "Mark Cuban Cost Plus Drug Company",
@@ -68,7 +68,7 @@
       "advertised_price": "$10.07 for 90",
       "checked_on": "2026-12-24",
       "source": "costplusdrugs.com/medications/sildenafilcitrate-100mg-tablet",
-      "edmedprices_url": "https://edmedprices.com/providers/cost-plus-drugs"
+      "edmedprices_url": "https://edmedprices.com/providers/cost-plus-drugs?offer=1u57ewu"
     },
     {
       "seller": "Mark Cuban Cost Plus Drug Company",
@@ -88,7 +88,7 @@
       "advertised_price": "$10.07 for 90",
       "checked_on": "2026-12-24",
       "source": "costplusdrugs.com/medications/tadalafil-20mg-tablet",
-      "edmedprices_url": "https://edmedprices.com/providers/cost-plus-drugs"
+      "edmedprices_url": "https://edmedprices.com/providers/cost-plus-drugs?offer=1bgebnp"
     },
     {
       "seller": "Mark Cuban Cost Plus Drug Company",
@@ -108,7 +108,7 @@
       "advertised_price": "$10.59 for 90",
       "checked_on": "2026-12-24",
       "source": "costplusdrugs.com/medications/tadalafil-10mg-tablet",
-      "edmedprices_url": "https://edmedprices.com/providers/cost-plus-drugs"
+      "edmedprices_url": "https://edmedprices.com/providers/cost-plus-drugs?offer=1c2f3hb"
     },
     {
       "seller": "Pill Pals",
@@ -128,7 +128,7 @@
       "advertised_price": "$13.98 for 60",
       "checked_on": "2026-12-22",
       "source": "pillpals.co/pharmacy-products/sildenafil-100-mg-tablets-17",
-      "edmedprices_url": "https://edmedprices.com/providers/pill-pals"
+      "edmedprices_url": "https://edmedprices.com/providers/pill-pals?offer=5nv6hz"
     },
     {
       "seller": "Pill Pals",
@@ -148,7 +148,7 @@
       "advertised_price": "$13.98 for 60",
       "checked_on": "2026-12-22",
       "source": "pillpals.co/pharmacy-products/sildenafil-50-mg-tablets-20",
-      "edmedprices_url": "https://edmedprices.com/providers/pill-pals"
+      "edmedprices_url": "https://edmedprices.com/providers/pill-pals?offer=ooj1nh"
     },
     {
       "seller": "Pill Pals",
@@ -168,7 +168,7 @@
       "advertised_price": "$20.97 for 90",
       "checked_on": "2026-12-22",
       "source": "pillpals.co/pharmacy-products/tadalafil-10-mg-tablets-9",
-      "edmedprices_url": "https://edmedprices.com/providers/pill-pals"
+      "edmedprices_url": "https://edmedprices.com/providers/pill-pals?offer=7hwdq5"
     },
     {
       "seller": "Pill Pals",
@@ -188,47 +188,7 @@
       "advertised_price": "$20.97 for 90",
       "checked_on": "2026-12-22",
       "source": "pillpals.co/pharmacy-products/tadalafil-20-mg-tablets-13",
-      "edmedprices_url": "https://edmedprices.com/providers/pill-pals"
-    },
-    {
-      "seller": "Costco Pharmacy (Member Value Pricing)",
-      "seller_slug": "costco-pharmacy",
-      "product": "Sildenafil Citrate (Generic), Bottle",
-      "medicine": "sildenafil",
-      "kind": "FDA-approved generic",
-      "compounded": false,
-      "strength": "20 mg",
-      "form": "tablet",
-      "doses": 30,
-      "term_months": null,
-      "prescription_included": false,
-      "price_per_dose_usd": 0.33,
-      "price_per_month_usd": null,
-      "compared_cost": "about $0.33 a 20 mg tablet",
-      "advertised_price": "$9.99 for 30",
-      "checked_on": "2026-12-22",
-      "source": "rx.costco.com/cmvps",
-      "edmedprices_url": "https://edmedprices.com/providers/costco-pharmacy"
-    },
-    {
-      "seller": "Amazon Pharmacy",
-      "seller_slug": "amazon-pharmacy",
-      "product": "Sildenafil 20 mg (generic), 30 tablets",
-      "medicine": "sildenafil",
-      "kind": "FDA-approved generic",
-      "compounded": false,
-      "strength": "20 mg",
-      "form": "tablet",
-      "doses": 30,
-      "term_months": null,
-      "prescription_included": false,
-      "price_per_dose_usd": 0.37,
-      "price_per_month_usd": null,
-      "compared_cost": "about $0.37 a 20 mg tablet with Prime",
-      "advertised_price": "$11 for 30 with Prime",
-      "checked_on": "2026-12-23",
-      "source": "pharmacy.amazon.com/dp/B0846GR8V5",
-      "edmedprices_url": "https://edmedprices.com/providers/amazon-pharmacy"
+      "edmedprices_url": "https://edmedprices.com/providers/pill-pals?offer=1c4nalz"
     },
     {
       "seller": "Costco Pharmacy (Member Value Pricing)",
@@ -248,7 +208,7 @@
       "advertised_price": "$10.99 for 30",
       "checked_on": "2026-12-22",
       "source": "rx.costco.com/cmvps",
-      "edmedprices_url": "https://edmedprices.com/providers/costco-pharmacy"
+      "edmedprices_url": "https://edmedprices.com/providers/costco-pharmacy?offer=1oah1d"
     },
     {
       "seller": "Costco Pharmacy (Member Value Pricing)",
@@ -268,7 +228,7 @@
       "advertised_price": "$10.99 for 30",
       "checked_on": "2026-12-22",
       "source": "rx.costco.com/cmvps",
-      "edmedprices_url": "https://edmedprices.com/providers/costco-pharmacy"
+      "edmedprices_url": "https://edmedprices.com/providers/costco-pharmacy?offer=686cap"
     },
     {
       "seller": "Mark Cuban Cost Plus Drug Company",
@@ -288,7 +248,7 @@
       "advertised_price": "$5.84 for 30",
       "checked_on": "2026-12-22",
       "source": "costplusdrugs.com/medications/sildenafilcitrate-25mg-tablet",
-      "edmedprices_url": "https://edmedprices.com/providers/cost-plus-drugs"
+      "edmedprices_url": "https://edmedprices.com/providers/cost-plus-drugs?offer=dkrps0"
     },
     {
       "seller": "Mark Cuban Cost Plus Drug Company",
@@ -308,27 +268,7 @@
       "advertised_price": "$6.36 for 30",
       "checked_on": "2026-12-22",
       "source": "costplusdrugs.com/medications/sildenafilcitrate-50mg-tablet",
-      "edmedprices_url": "https://edmedprices.com/providers/cost-plus-drugs"
-    },
-    {
-      "seller": "Mark Cuban Cost Plus Drug Company",
-      "seller_slug": "cost-plus-drugs",
-      "product": "Sildenafil Citrate (Generic for Revatio) 20mg",
-      "medicine": "sildenafil",
-      "kind": "FDA-approved generic",
-      "compounded": false,
-      "strength": "20 mg",
-      "form": "tablet",
-      "doses": 30,
-      "term_months": null,
-      "prescription_included": false,
-      "price_per_dose_usd": 0.4,
-      "price_per_month_usd": null,
-      "compared_cost": "about $0.40 a 20 mg tablet with delivery",
-      "advertised_price": "$6.72 for 30",
-      "checked_on": "2026-12-22",
-      "source": "costplusdrugs.com/medications/sildenafilcitrate-20mg-tablet",
-      "edmedprices_url": "https://edmedprices.com/providers/cost-plus-drugs"
+      "edmedprices_url": "https://edmedprices.com/providers/cost-plus-drugs?offer=16n498w"
     },
     {
       "seller": "Mark Cuban Cost Plus Drug Company",
@@ -348,7 +288,7 @@
       "advertised_price": "$6.69 for 30",
       "checked_on": "2026-12-22",
       "source": "costplusdrugs.com/medications/sildenafilcitrate-100mg-tablet",
-      "edmedprices_url": "https://edmedprices.com/providers/cost-plus-drugs"
+      "edmedprices_url": "https://edmedprices.com/providers/cost-plus-drugs?offer=1byf7f2"
     },
     {
       "seller": "Mark Cuban Cost Plus Drug Company",
@@ -368,7 +308,7 @@
       "advertised_price": "$6.86 for 30",
       "checked_on": "2026-12-22",
       "source": "costplusdrugs.com/medications/tadalafil-10mg-tablet",
-      "edmedprices_url": "https://edmedprices.com/providers/cost-plus-drugs"
+      "edmedprices_url": "https://edmedprices.com/providers/cost-plus-drugs?offer=1w30ddl"
     },
     {
       "seller": "Mark Cuban Cost Plus Drug Company",
@@ -388,7 +328,7 @@
       "advertised_price": "$6.69 for 30",
       "checked_on": "2026-12-22",
       "source": "costplusdrugs.com/medications/tadalafil-20mg-tablet",
-      "edmedprices_url": "https://edmedprices.com/providers/cost-plus-drugs"
+      "edmedprices_url": "https://edmedprices.com/providers/cost-plus-drugs?offer=1hmykip"
     },
     {
       "seller": "DiRx",
@@ -408,7 +348,7 @@
       "advertised_price": "$1.68 for 30",
       "checked_on": "2026-12-22",
       "source": "dirxhealth.com/sildenafil-citrate",
-      "edmedprices_url": "https://edmedprices.com/providers/dirx"
+      "edmedprices_url": "https://edmedprices.com/providers/dirx?offer=fy0jqe"
     },
     {
       "seller": "Costco Pharmacy (Member Value Pricing)",
@@ -428,7 +368,7 @@
       "advertised_price": "$13.99 for 30",
       "checked_on": "2026-12-22",
       "source": "rx.costco.com/cmvps",
-      "edmedprices_url": "https://edmedprices.com/providers/costco-pharmacy"
+      "edmedprices_url": "https://edmedprices.com/providers/costco-pharmacy?offer=uzj2e3"
     },
     {
       "seller": "Amazon Pharmacy",
@@ -448,7 +388,7 @@
       "advertised_price": "$15.20 for 30 with Prime",
       "checked_on": "2026-12-23",
       "source": "pharmacy.amazon.com/dp/B0846GHCTW",
-      "edmedprices_url": "https://edmedprices.com/providers/amazon-pharmacy"
+      "edmedprices_url": "https://edmedprices.com/providers/amazon-pharmacy?offer=1wq8nqs"
     },
     {
       "seller": "Amazon Pharmacy",
@@ -468,7 +408,7 @@
       "advertised_price": "$3.44 for 6 with Prime",
       "checked_on": "2026-12-23",
       "source": "pharmacy.amazon.com/dp/B0848K3DP3",
-      "edmedprices_url": "https://edmedprices.com/providers/amazon-pharmacy"
+      "edmedprices_url": "https://edmedprices.com/providers/amazon-pharmacy?offer=1o7mitn"
     },
     {
       "seller": "Amazon Pharmacy",
@@ -488,7 +428,7 @@
       "advertised_price": "$3.44 for 6 with Prime",
       "checked_on": "2026-12-23",
       "source": "pharmacy.amazon.com/dp/B0846HCC93",
-      "edmedprices_url": "https://edmedprices.com/providers/amazon-pharmacy"
+      "edmedprices_url": "https://edmedprices.com/providers/amazon-pharmacy?offer=1baq6ln"
     },
     {
       "seller": "Amazon Pharmacy",
@@ -508,7 +448,7 @@
       "advertised_price": "$3.44 for 6 with Prime",
       "checked_on": "2026-12-23",
       "source": "pharmacy.amazon.com/dp/B0846H443D",
-      "edmedprices_url": "https://edmedprices.com/providers/amazon-pharmacy"
+      "edmedprices_url": "https://edmedprices.com/providers/amazon-pharmacy?offer=130regb"
     },
     {
       "seller": "Costco Pharmacy (Member Value Pricing)",
@@ -528,7 +468,7 @@
       "advertised_price": "$18.99 for 30",
       "checked_on": "2026-12-22",
       "source": "rx.costco.com/cmvps",
-      "edmedprices_url": "https://edmedprices.com/providers/costco-pharmacy"
+      "edmedprices_url": "https://edmedprices.com/providers/costco-pharmacy?offer=ubjs7d"
     },
     {
       "seller": "Costco Pharmacy (Member Value Pricing)",
@@ -548,7 +488,7 @@
       "advertised_price": "$20.99 for 30",
       "checked_on": "2026-12-22",
       "source": "rx.costco.com/cmvps",
-      "edmedprices_url": "https://edmedprices.com/providers/costco-pharmacy"
+      "edmedprices_url": "https://edmedprices.com/providers/costco-pharmacy?offer=15o14f8"
     },
     {
       "seller": "Amazon Pharmacy",
@@ -568,7 +508,7 @@
       "advertised_price": "$4.58 for 6 with Prime",
       "checked_on": "2026-12-23",
       "source": "pharmacy.amazon.com/dp/B0846YJZD3",
-      "edmedprices_url": "https://edmedprices.com/providers/amazon-pharmacy"
+      "edmedprices_url": "https://edmedprices.com/providers/amazon-pharmacy?offer=8snmq3"
     },
     {
       "seller": "Amazon Pharmacy",
@@ -588,7 +528,47 @@
       "advertised_price": "$4.58 for 6 with Prime",
       "checked_on": "2026-12-23",
       "source": "pharmacy.amazon.com/dp/B0848DF1HX",
-      "edmedprices_url": "https://edmedprices.com/providers/amazon-pharmacy"
+      "edmedprices_url": "https://edmedprices.com/providers/amazon-pharmacy?offer=d21idd"
+    },
+    {
+      "seller": "PrideRX",
+      "seller_slug": "priderx",
+      "product": "Tadalafil (generic Cialis)",
+      "medicine": "tadalafil",
+      "kind": "FDA-approved generic",
+      "compounded": false,
+      "strength": "10 mg, 20 mg",
+      "form": "tablet",
+      "doses": 84,
+      "term_months": 6,
+      "prescription_included": true,
+      "price_per_dose_usd": 0.82,
+      "price_per_month_usd": null,
+      "compared_cost": "about $0.82 a dose",
+      "advertised_price": "$69 every 6 months for 84 doses",
+      "checked_on": "2026-12-27",
+      "source": "priderx.com/erectile-dysfunction",
+      "edmedprices_url": "https://edmedprices.com/providers/priderx?offer=106kxpn"
+    },
+    {
+      "seller": "PrideRX",
+      "seller_slug": "priderx",
+      "product": "Sildenafil (generic Viagra)",
+      "medicine": "sildenafil",
+      "kind": "FDA-approved generic",
+      "compounded": false,
+      "strength": "50 mg, 100 mg",
+      "form": "tablet",
+      "doses": 84,
+      "term_months": 6,
+      "prescription_included": true,
+      "price_per_dose_usd": 0.82,
+      "price_per_month_usd": null,
+      "compared_cost": "about $0.82 a dose",
+      "advertised_price": "$69 every 6 months for 84 doses",
+      "checked_on": "2026-12-27",
+      "source": "priderx.com/erectile-dysfunction",
+      "edmedprices_url": "https://edmedprices.com/providers/priderx?offer=8by7hv"
     },
     {
       "seller": "Costco Pharmacy (Member Value Pricing)",
@@ -608,7 +588,7 @@
       "advertised_price": "$8.79 for 10",
       "checked_on": "2026-12-22",
       "source": "rx.costco.com/cmvps",
-      "edmedprices_url": "https://edmedprices.com/providers/costco-pharmacy"
+      "edmedprices_url": "https://edmedprices.com/providers/costco-pharmacy?offer=2tva2b"
     },
     {
       "seller": "Costco Pharmacy (Member Value Pricing)",
@@ -628,7 +608,7 @@
       "advertised_price": "$8.79 for 10",
       "checked_on": "2026-12-22",
       "source": "rx.costco.com/cmvps",
-      "edmedprices_url": "https://edmedprices.com/providers/costco-pharmacy"
+      "edmedprices_url": "https://edmedprices.com/providers/costco-pharmacy?offer=poryr7"
     },
     {
       "seller": "Costco Pharmacy (Member Value Pricing)",
@@ -648,7 +628,7 @@
       "advertised_price": "$8.99 for 10",
       "checked_on": "2026-12-22",
       "source": "rx.costco.com/cmvps",
-      "edmedprices_url": "https://edmedprices.com/providers/costco-pharmacy"
+      "edmedprices_url": "https://edmedprices.com/providers/costco-pharmacy?offer=1fjifad"
     },
     {
       "seller": "Pill Pals",
@@ -668,7 +648,7 @@
       "advertised_price": "$29.99 for 30",
       "checked_on": "2026-12-22",
       "source": "pillpals.co/pharmacy-products/sildenafil-25-mg-tablets-generic-for-viagra-teva-pharma",
-      "edmedprices_url": "https://edmedprices.com/providers/pill-pals"
+      "edmedprices_url": "https://edmedprices.com/providers/pill-pals?offer=184vbr8"
     },
     {
       "seller": "Pill Pals",
@@ -688,7 +668,7 @@
       "advertised_price": "$59.99 for 60",
       "checked_on": "2026-12-15",
       "source": "pillpals.co/pharmacy-products/sildenafil-25-mg-tablets-generic-for-viagra-teva-pharma",
-      "edmedprices_url": "https://edmedprices.com/providers/pill-pals"
+      "edmedprices_url": "https://edmedprices.com/providers/pill-pals?offer=964kyd"
     },
     {
       "seller": "Pill Pals",
@@ -708,47 +688,27 @@
       "advertised_price": "$89.99 for 90",
       "checked_on": "2026-12-15",
       "source": "pillpals.co/pharmacy-products/sildenafil-25-mg-tablets-generic-for-viagra-teva-pharma",
-      "edmedprices_url": "https://edmedprices.com/providers/pill-pals"
+      "edmedprices_url": "https://edmedprices.com/providers/pill-pals?offer=1vbqg3e"
     },
     {
-      "seller": "RedBox Rx",
-      "seller_slug": "redbox-rx",
-      "product": "Sildenafil 20 mg tablets, FDA-approved generic Viagra",
+      "seller": "Honeybee Health",
+      "seller_slug": "honeybee-health",
+      "product": "Sildenafil by Torrent (generic Viagra)",
       "medicine": "sildenafil",
       "kind": "FDA-approved generic",
       "compounded": false,
-      "strength": "20 mg",
-      "form": "tablet",
-      "doses": null,
-      "term_months": null,
-      "prescription_included": true,
-      "price_per_dose_usd": 1.0,
-      "price_per_month_usd": null,
-      "compared_cost": "$1 a 20 mg tablet",
-      "advertised_price": "$1 per dose",
-      "checked_on": "2026-12-22",
-      "source": "redboxrx.com/treatments/sildenafil",
-      "edmedprices_url": "https://edmedprices.com/providers/redbox-rx"
-    },
-    {
-      "seller": "Blink Health",
-      "seller_slug": "blink-health",
-      "product": "sildenafil citrate",
-      "medicine": "sildenafil",
-      "kind": "FDA-approved generic",
-      "compounded": false,
-      "strength": "20 mg",
+      "strength": "50 mg",
       "form": "tablet",
       "doses": 30,
       "term_months": null,
       "prescription_included": false,
       "price_per_dose_usd": 1.03,
       "price_per_month_usd": null,
-      "compared_cost": "about $1.03 a 20 mg tablet",
-      "advertised_price": "$30.95 for 30",
-      "checked_on": "2026-12-22",
-      "source": "blinkhealth.com/sildenafil",
-      "edmedprices_url": "https://edmedprices.com/providers/blink-health"
+      "compared_cost": "about $1.03 a dose",
+      "advertised_price": "$31 for 30",
+      "checked_on": "2026-12-27",
+      "source": "honeybeehealth.com/drugs/details/viagra/torrentpharmaceuticals",
+      "edmedprices_url": "https://edmedprices.com/providers/honeybee-health?offer=loxt2x"
     },
     {
       "seller": "Costco Pharmacy (Member Value Pricing)",
@@ -768,7 +728,7 @@
       "advertised_price": "$14.66 for 10",
       "checked_on": "2026-12-22",
       "source": "rx.costco.com/cmvps",
-      "edmedprices_url": "https://edmedprices.com/providers/costco-pharmacy"
+      "edmedprices_url": "https://edmedprices.com/providers/costco-pharmacy?offer=nsy1vl"
     },
     {
       "seller": "Costco Pharmacy (Member Value Pricing)",
@@ -788,7 +748,7 @@
       "advertised_price": "$14.99 for 10",
       "checked_on": "2026-12-22",
       "source": "rx.costco.com/cmvps",
-      "edmedprices_url": "https://edmedprices.com/providers/costco-pharmacy"
+      "edmedprices_url": "https://edmedprices.com/providers/costco-pharmacy?offer=1ubk2b0"
     },
     {
       "seller": "RocketRX",
@@ -808,7 +768,7 @@
       "advertised_price": "from $1.50 per dose",
       "checked_on": "2026-12-22",
       "source": "rocketrx.com/clinics/erectile-dysfunction",
-      "edmedprices_url": "https://edmedprices.com/providers/rocketrx"
+      "edmedprices_url": "https://edmedprices.com/providers/rocketrx?offer=1ucxmbf"
     },
     {
       "seller": "ZipHealth",
@@ -828,7 +788,7 @@
       "advertised_price": "$96 for 64",
       "checked_on": "2026-12-22",
       "source": "ziphealth.co/clinics/erectile-dysfunction/generic-sildenafil",
-      "edmedprices_url": "https://edmedprices.com/providers/ziphealth"
+      "edmedprices_url": "https://edmedprices.com/providers/ziphealth?offer=oqjaxv"
     },
     {
       "seller": "Strut Health",
@@ -848,7 +808,27 @@
       "advertised_price": "$48 every 3 months for 30 doses",
       "checked_on": "2026-12-22",
       "source": "struthealth.com/mens-sexual-health/sildenafil",
-      "edmedprices_url": "https://edmedprices.com/providers/strut-health"
+      "edmedprices_url": "https://edmedprices.com/providers/strut-health?offer=1wtaf66"
+    },
+    {
+      "seller": "PlexusDx",
+      "seller_slug": "plexusdx",
+      "product": "Sildenafil tablets, 3-month plan",
+      "medicine": "sildenafil",
+      "kind": "FDA-approved generic",
+      "compounded": false,
+      "strength": "25, 50 or 100 mg",
+      "form": "tablet",
+      "doses": 54,
+      "term_months": 3,
+      "prescription_included": true,
+      "price_per_dose_usd": 1.61,
+      "price_per_month_usd": null,
+      "compared_cost": "about $1.61 a dose",
+      "advertised_price": "$87 every 3 months for 54 doses",
+      "checked_on": "2026-12-26",
+      "source": "plexusdx.com/products/sildenafil-tablets",
+      "edmedprices_url": "https://edmedprices.com/providers/plexusdx?offer=5wxijk"
     },
     {
       "seller": "Surna Health",
@@ -868,7 +848,7 @@
       "advertised_price": "$147 every 3 months for 90 doses",
       "checked_on": "2026-12-24",
       "source": "surnahealth.com/pricing",
-      "edmedprices_url": "https://edmedprices.com/providers/surna-health"
+      "edmedprices_url": "https://edmedprices.com/providers/surna-health?offer=1f2q6wz"
     },
     {
       "seller": "Surna Health",
@@ -888,7 +868,167 @@
       "advertised_price": "$147 every 3 months for 90 doses",
       "checked_on": "2026-12-24",
       "source": "surnahealth.com/pricing",
-      "edmedprices_url": "https://edmedprices.com/providers/surna-health"
+      "edmedprices_url": "https://edmedprices.com/providers/surna-health?offer=fnj81s"
+    },
+    {
+      "seller": "MintRx",
+      "seller_slug": "mintrx",
+      "product": "Sildenafil (generic Viagra)",
+      "medicine": "sildenafil",
+      "kind": "FDA-approved generic",
+      "compounded": false,
+      "strength": null,
+      "form": "tablet",
+      "doses": 60,
+      "term_months": null,
+      "prescription_included": true,
+      "price_per_dose_usd": 1.65,
+      "price_per_month_usd": null,
+      "compared_cost": "from $1.65 a dose",
+      "advertised_price": "from $99 for 60",
+      "checked_on": "2026-12-27",
+      "source": "mintrx.com/sexual-health/sildenafil",
+      "edmedprices_url": "https://edmedprices.com/providers/mintrx?offer=9wpvs8"
+    },
+    {
+      "seller": "Vyta.co",
+      "seller_slug": "vyta",
+      "product": "Sildenafil (generic Viagra)",
+      "medicine": "sildenafil",
+      "kind": "FDA-approved generic",
+      "compounded": false,
+      "strength": "25 or 50 mg",
+      "form": "tablet",
+      "doses": 24,
+      "term_months": null,
+      "prescription_included": true,
+      "price_per_dose_usd": 1.75,
+      "price_per_month_usd": null,
+      "compared_cost": "$1.75 a dose",
+      "advertised_price": "$42 for 24",
+      "checked_on": "2026-12-27",
+      "source": "vyta.co/erectile-dysfunction-treatment",
+      "edmedprices_url": "https://edmedprices.com/providers/vyta?offer=1mclrbx"
+    },
+    {
+      "seller": "Invigor Medical",
+      "seller_slug": "invigor-medical",
+      "product": "Sildenafil (generic Viagra)",
+      "medicine": "sildenafil",
+      "kind": "FDA-approved generic",
+      "compounded": false,
+      "strength": "100 mg",
+      "form": "tablet",
+      "doses": 90,
+      "term_months": 5,
+      "prescription_included": true,
+      "price_per_dose_usd": 1.77,
+      "price_per_month_usd": null,
+      "compared_cost": "about $1.77 a dose",
+      "advertised_price": "$31.80/mo on the 5-month plan, 18 doses a month",
+      "checked_on": "2026-12-27",
+      "source": "tryinvigor.com/medications/sildenafil",
+      "edmedprices_url": "https://edmedprices.com/providers/invigor-medical?offer=jn207f"
+    },
+    {
+      "seller": "Yes Clinic",
+      "seller_slug": "yes-clinic",
+      "product": "Sildenafil 100mg tablets",
+      "medicine": "sildenafil",
+      "kind": "Compounded",
+      "compounded": true,
+      "strength": "100 mg",
+      "form": "tablet",
+      "doses": 90,
+      "term_months": null,
+      "prescription_included": true,
+      "price_per_dose_usd": 1.77,
+      "price_per_month_usd": null,
+      "compared_cost": "about $1.77 a dose",
+      "advertised_price": "$159 for 90",
+      "checked_on": "2026-12-27",
+      "source": "yesclinic.com/product/sildenafil",
+      "edmedprices_url": "https://edmedprices.com/providers/yes-clinic?offer=lbnj8r"
+    },
+    {
+      "seller": "DOConsultations",
+      "seller_slug": "doconsultations",
+      "product": "Sildenafil (generic Viagra)",
+      "medicine": "sildenafil",
+      "kind": "FDA-approved generic",
+      "compounded": false,
+      "strength": "100 mg",
+      "form": "tablet",
+      "doses": 20,
+      "term_months": 1,
+      "prescription_included": true,
+      "price_per_dose_usd": 1.8,
+      "price_per_month_usd": null,
+      "compared_cost": "about $1.80 a dose",
+      "advertised_price": "$36/mo for 20 doses",
+      "checked_on": "2026-12-27",
+      "source": "doconsultations.com/product/sildenafil-generic-viagra",
+      "edmedprices_url": "https://edmedprices.com/providers/doconsultations?offer=1fbvuj9"
+    },
+    {
+      "seller": "Villas Health",
+      "seller_slug": "villas-health",
+      "product": "Sildenafil (generic Viagra)",
+      "medicine": "sildenafil",
+      "kind": "FDA-approved generic",
+      "compounded": false,
+      "strength": "100 mg",
+      "form": "tablet",
+      "doses": 20,
+      "term_months": 1,
+      "prescription_included": true,
+      "price_per_dose_usd": 1.8,
+      "price_per_month_usd": null,
+      "compared_cost": "about $1.80 a dose",
+      "advertised_price": "$36/mo for 20 doses",
+      "checked_on": "2026-12-27",
+      "source": "villashealth.com/product/sildenafil-generic-viagra",
+      "edmedprices_url": "https://edmedprices.com/providers/villas-health?offer=1krugg6"
+    },
+    {
+      "seller": "PlexusDx",
+      "seller_slug": "plexusdx",
+      "product": "Tadalafil tablets as needed, 3-month plan",
+      "medicine": "tadalafil",
+      "kind": "FDA-approved generic",
+      "compounded": false,
+      "strength": "10 or 20 mg",
+      "form": "tablet",
+      "doses": 48,
+      "term_months": 3,
+      "prescription_included": true,
+      "price_per_dose_usd": 1.81,
+      "price_per_month_usd": null,
+      "compared_cost": "about $1.81 a dose",
+      "advertised_price": "$87 every 3 months for 48 doses",
+      "checked_on": "2026-12-26",
+      "source": "plexusdx.com/products/tadalafil-tablets",
+      "edmedprices_url": "https://edmedprices.com/providers/plexusdx?offer=9bex4t"
+    },
+    {
+      "seller": "Maro",
+      "seller_slug": "maro",
+      "product": "Sildenafil (fast-acting)",
+      "medicine": "sildenafil",
+      "kind": "Compounded",
+      "compounded": true,
+      "strength": "100 mg",
+      "form": null,
+      "doses": null,
+      "term_months": null,
+      "prescription_included": true,
+      "price_per_dose_usd": 1.87,
+      "price_per_month_usd": null,
+      "compared_cost": "$1.87 a dose",
+      "advertised_price": "$1.87 per dose",
+      "checked_on": "2026-12-27",
+      "source": "marorx.com/ed",
+      "edmedprices_url": "https://edmedprices.com/providers/maro?offer=qfrr7n"
     },
     {
       "seller": "Friday Plans",
@@ -908,7 +1048,7 @@
       "advertised_price": "$1.99 per dose",
       "checked_on": "2026-12-22",
       "source": "fridayplans.com/pricing",
-      "edmedprices_url": "https://edmedprices.com/providers/friday-plans"
+      "edmedprices_url": "https://edmedprices.com/providers/friday-plans?offer=1yrhsk1"
     },
     {
       "seller": "Friday Plans",
@@ -928,27 +1068,27 @@
       "advertised_price": "$1.99 per dose",
       "checked_on": "2026-12-22",
       "source": "fridayplans.com/pricing",
-      "edmedprices_url": "https://edmedprices.com/providers/friday-plans"
+      "edmedprices_url": "https://edmedprices.com/providers/friday-plans?offer=g3ijf"
     },
     {
-      "seller": "Lemonaid Health",
-      "seller_slug": "lemonaid",
-      "product": "Generic sildenafil 20 mg",
+      "seller": "DOConsultations",
+      "seller_slug": "doconsultations",
+      "product": "Sildenafil (generic Viagra), one-time order",
       "medicine": "sildenafil",
       "kind": "FDA-approved generic",
       "compounded": false,
-      "strength": "20 mg",
+      "strength": "100 mg",
       "form": "tablet",
-      "doses": 1,
+      "doses": 20,
       "term_months": null,
       "prescription_included": true,
       "price_per_dose_usd": 2.0,
       "price_per_month_usd": null,
-      "compared_cost": "$2 a 20 mg tablet",
-      "advertised_price": "$2 per dose",
-      "checked_on": "2026-12-22",
-      "source": "lemonaidhealth.com/drug/cialis",
-      "edmedprices_url": "https://edmedprices.com/providers/lemonaid"
+      "compared_cost": "about $2 a dose",
+      "advertised_price": "$40 for 20",
+      "checked_on": "2026-12-27",
+      "source": "doconsultations.com/product/sildenafil-generic-viagra",
+      "edmedprices_url": "https://edmedprices.com/providers/doconsultations?offer=2cq5s8"
     },
     {
       "seller": "RedBox Rx",
@@ -968,7 +1108,7 @@
       "advertised_price": "from $2 per dose",
       "checked_on": "2026-12-22",
       "source": "redboxrx.com/treatments/tadalafil",
-      "edmedprices_url": "https://edmedprices.com/providers/redbox-rx"
+      "edmedprices_url": "https://edmedprices.com/providers/redbox-rx?offer=1hicz4j"
     },
     {
       "seller": "Rex MD",
@@ -988,7 +1128,27 @@
       "advertised_price": "from $2 per dose",
       "checked_on": "2026-12-22",
       "source": "rexmd.com/our-medications/erectile-dysfunction/generic-viagra-sildenafil",
-      "edmedprices_url": "https://edmedprices.com/providers/rexmd"
+      "edmedprices_url": "https://edmedprices.com/providers/rexmd?offer=gya7o9"
+    },
+    {
+      "seller": "Vyta.co",
+      "seller_slug": "vyta",
+      "product": "Sildenafil (generic Viagra)",
+      "medicine": "sildenafil",
+      "kind": "FDA-approved generic",
+      "compounded": false,
+      "strength": "25 or 50 mg",
+      "form": "tablet",
+      "doses": 16,
+      "term_months": null,
+      "prescription_included": true,
+      "price_per_dose_usd": 2.0,
+      "price_per_month_usd": null,
+      "compared_cost": "$2 a dose",
+      "advertised_price": "$32 for 16",
+      "checked_on": "2026-12-27",
+      "source": "vyta.co/erectile-dysfunction-treatment",
+      "edmedprices_url": "https://edmedprices.com/providers/vyta?offer=rmaun6"
     },
     {
       "seller": "Blink Health",
@@ -1008,7 +1168,7 @@
       "advertised_price": "$62.95 for 30",
       "checked_on": "2026-12-22",
       "source": "blinkhealth.com/sildenafil",
-      "edmedprices_url": "https://edmedprices.com/providers/blink-health"
+      "edmedprices_url": "https://edmedprices.com/providers/blink-health?offer=hhnyjd"
     },
     {
       "seller": "Blink Health",
@@ -1028,7 +1188,7 @@
       "advertised_price": "$63.95 for 30",
       "checked_on": "2026-12-22",
       "source": "blinkhealth.com/sildenafil",
-      "edmedprices_url": "https://edmedprices.com/providers/blink-health"
+      "edmedprices_url": "https://edmedprices.com/providers/blink-health?offer=qqy4z3"
     },
     {
       "seller": "Blink Health",
@@ -1048,7 +1208,67 @@
       "advertised_price": "$63.95 for 30",
       "checked_on": "2026-12-22",
       "source": "blinkhealth.com/sildenafil",
-      "edmedprices_url": "https://edmedprices.com/providers/blink-health"
+      "edmedprices_url": "https://edmedprices.com/providers/blink-health?offer=fdiunf"
+    },
+    {
+      "seller": "MintRx",
+      "seller_slug": "mintrx",
+      "product": "Tadalafil Melts troche",
+      "medicine": "tadalafil",
+      "kind": "Compounded",
+      "compounded": true,
+      "strength": "12 mg",
+      "form": "troche",
+      "doses": 60,
+      "term_months": 3,
+      "prescription_included": true,
+      "price_per_dose_usd": 2.15,
+      "price_per_month_usd": null,
+      "compared_cost": "$2.15 a dose",
+      "advertised_price": "$129 every 3 months for 60 doses",
+      "checked_on": "2026-12-27",
+      "source": "mintrx.com/lp/tadalafil-dissolvable",
+      "edmedprices_url": "https://edmedprices.com/providers/mintrx?offer=15p184z"
+    },
+    {
+      "seller": "Maro",
+      "seller_slug": "maro",
+      "product": "Tadalafil",
+      "medicine": "tadalafil",
+      "kind": "Compounded",
+      "compounded": true,
+      "strength": "20 mg",
+      "form": null,
+      "doses": null,
+      "term_months": null,
+      "prescription_included": true,
+      "price_per_dose_usd": 2.19,
+      "price_per_month_usd": null,
+      "compared_cost": "$2.19 a dose",
+      "advertised_price": "$2.19 per dose",
+      "checked_on": "2026-12-27",
+      "source": "marorx.com/ed",
+      "edmedprices_url": "https://edmedprices.com/providers/maro?offer=1wanhvq"
+    },
+    {
+      "seller": "Yes Clinic",
+      "seller_slug": "yes-clinic",
+      "product": "Tadalafil 20mg tablets",
+      "medicine": "tadalafil",
+      "kind": "Compounded",
+      "compounded": true,
+      "strength": "20 mg",
+      "form": "tablet",
+      "doses": 90,
+      "term_months": null,
+      "prescription_included": true,
+      "price_per_dose_usd": 2.21,
+      "price_per_month_usd": null,
+      "compared_cost": "about $2.21 a dose",
+      "advertised_price": "$199 for 90",
+      "checked_on": "2026-12-27",
+      "source": "yesclinic.com/product/tadalafil",
+      "edmedprices_url": "https://edmedprices.com/providers/yes-clinic?offer=7icigv"
     },
     {
       "seller": "Affinity Direct",
@@ -1068,7 +1288,7 @@
       "advertised_price": "$136 every 6 months for 60 doses",
       "checked_on": "2026-12-17",
       "source": "affinitydirect.com/ed/pricing",
-      "edmedprices_url": "https://edmedprices.com/providers/affinity-direct"
+      "edmedprices_url": "https://edmedprices.com/providers/affinity-direct?offer=p8acc"
     },
     {
       "seller": "Affinity Direct",
@@ -1088,7 +1308,7 @@
       "advertised_price": "$136 every 6 months for 60 doses",
       "checked_on": "2026-12-17",
       "source": "affinitydirect.com/ed/pricing",
-      "edmedprices_url": "https://edmedprices.com/providers/affinity-direct"
+      "edmedprices_url": "https://edmedprices.com/providers/affinity-direct?offer=1v9rh0x"
     },
     {
       "seller": "Blink Health",
@@ -1108,7 +1328,67 @@
       "advertised_price": "$68.64 for 30",
       "checked_on": "2026-12-22",
       "source": "blinkhealth.com/sildenafil",
-      "edmedprices_url": "https://edmedprices.com/providers/blink-health"
+      "edmedprices_url": "https://edmedprices.com/providers/blink-health?offer=flijs5"
+    },
+    {
+      "seller": "Green Cap Health",
+      "seller_slug": "green-cap-health",
+      "product": "Tadalafil (generic Cialis)",
+      "medicine": "tadalafil",
+      "kind": "FDA-approved generic",
+      "compounded": false,
+      "strength": null,
+      "form": "tablet",
+      "doses": 15,
+      "term_months": 1,
+      "prescription_included": true,
+      "price_per_dose_usd": 2.33,
+      "price_per_month_usd": null,
+      "compared_cost": "about $2.33 a dose",
+      "advertised_price": "$34.99/mo for 15 doses",
+      "checked_on": "2026-12-27",
+      "source": "greencaphealth.com/product/cialis-generic-tadalafil",
+      "edmedprices_url": "https://edmedprices.com/providers/green-cap-health?offer=1dnuob2"
+    },
+    {
+      "seller": "HealthiCare",
+      "seller_slug": "healthicare",
+      "product": "Tadalafil (generic Cialis)",
+      "medicine": "tadalafil",
+      "kind": "FDA-approved generic",
+      "compounded": false,
+      "strength": null,
+      "form": "tablet",
+      "doses": 30,
+      "term_months": null,
+      "prescription_included": true,
+      "price_per_dose_usd": 2.33,
+      "price_per_month_usd": null,
+      "compared_cost": "about $2.33 a dose",
+      "advertised_price": "$69.99 for 30",
+      "checked_on": "2026-12-27",
+      "source": "healthicare.com/treatment/sexual-health",
+      "edmedprices_url": "https://edmedprices.com/providers/healthicare?offer=1112caa"
+    },
+    {
+      "seller": "HealthiCare",
+      "seller_slug": "healthicare",
+      "product": "Sildenafil (generic Viagra)",
+      "medicine": "sildenafil",
+      "kind": "FDA-approved generic",
+      "compounded": false,
+      "strength": null,
+      "form": "tablet",
+      "doses": 30,
+      "term_months": null,
+      "prescription_included": true,
+      "price_per_dose_usd": 2.33,
+      "price_per_month_usd": null,
+      "compared_cost": "about $2.33 a dose",
+      "advertised_price": "$69.99 for 30",
+      "checked_on": "2026-12-27",
+      "source": "healthicare.com/treatment/sexual-health",
+      "edmedprices_url": "https://edmedprices.com/providers/healthicare?offer=zim8db"
     },
     {
       "seller": "Blink Health",
@@ -1128,7 +1408,7 @@
       "advertised_price": "$23.95 for 10",
       "checked_on": "2026-12-22",
       "source": "blinkhealth.com/sildenafil",
-      "edmedprices_url": "https://edmedprices.com/providers/blink-health"
+      "edmedprices_url": "https://edmedprices.com/providers/blink-health?offer=1cwva2z"
     },
     {
       "seller": "Blink Health",
@@ -1148,7 +1428,7 @@
       "advertised_price": "$23.95 for 10",
       "checked_on": "2026-12-22",
       "source": "blinkhealth.com/sildenafil",
-      "edmedprices_url": "https://edmedprices.com/providers/blink-health"
+      "edmedprices_url": "https://edmedprices.com/providers/blink-health?offer=11t1ibr"
     },
     {
       "seller": "Strut Health",
@@ -1168,7 +1448,27 @@
       "advertised_price": "$72 every 3 months for 30 doses",
       "checked_on": "2026-12-22",
       "source": "struthealth.com/mens-sexual-health/tadalafil",
-      "edmedprices_url": "https://edmedprices.com/providers/strut-health"
+      "edmedprices_url": "https://edmedprices.com/providers/strut-health?offer=1kn6741"
+    },
+    {
+      "seller": "MintRx",
+      "seller_slug": "mintrx",
+      "product": "Tadalafil Melts troche",
+      "medicine": "tadalafil",
+      "kind": "Compounded",
+      "compounded": true,
+      "strength": "12 mg",
+      "form": "troche",
+      "doses": 36,
+      "term_months": 3,
+      "prescription_included": true,
+      "price_per_dose_usd": 2.47,
+      "price_per_month_usd": null,
+      "compared_cost": "$2.47 a dose",
+      "advertised_price": "$89 every 3 months for 36 doses",
+      "checked_on": "2026-12-27",
+      "source": "mintrx.com/lp/tadalafil-dissolvable",
+      "edmedprices_url": "https://edmedprices.com/providers/mintrx?offer=1yaxtod"
     },
     {
       "seller": "Blink Health",
@@ -1188,7 +1488,7 @@
       "advertised_price": "$24.99 for 10",
       "checked_on": "2026-12-22",
       "source": "blinkhealth.com/sildenafil",
-      "edmedprices_url": "https://edmedprices.com/providers/blink-health"
+      "edmedprices_url": "https://edmedprices.com/providers/blink-health?offer=1joeypl"
     },
     {
       "seller": "Helimeds",
@@ -1208,7 +1508,7 @@
       "advertised_price": "$160 every 3 months for 64 doses",
       "checked_on": "2026-12-22",
       "source": "helimeds.com/treatments/sildenafil",
-      "edmedprices_url": "https://edmedprices.com/providers/helimeds"
+      "edmedprices_url": "https://edmedprices.com/providers/helimeds?offer=5ysj39"
     },
     {
       "seller": "RocketRX",
@@ -1228,7 +1528,67 @@
       "advertised_price": "from $2.50 per dose",
       "checked_on": "2026-12-22",
       "source": "rocketrx.com/clinics/erectile-dysfunction",
-      "edmedprices_url": "https://edmedprices.com/providers/rocketrx"
+      "edmedprices_url": "https://edmedprices.com/providers/rocketrx?offer=1qcqd6n"
+    },
+    {
+      "seller": "Vyta.co",
+      "seller_slug": "vyta",
+      "product": "Sildenafil (generic Viagra)",
+      "medicine": "sildenafil",
+      "kind": "FDA-approved generic",
+      "compounded": false,
+      "strength": "25 or 50 mg",
+      "form": "tablet",
+      "doses": 8,
+      "term_months": null,
+      "prescription_included": true,
+      "price_per_dose_usd": 2.5,
+      "price_per_month_usd": null,
+      "compared_cost": "$2.50 a dose",
+      "advertised_price": "$20 for 8",
+      "checked_on": "2026-12-27",
+      "source": "vyta.co/erectile-dysfunction-treatment",
+      "edmedprices_url": "https://edmedprices.com/providers/vyta?offer=14708nn"
+    },
+    {
+      "seller": "Vyta.co",
+      "seller_slug": "vyta",
+      "product": "Sildenafil (generic Viagra)",
+      "medicine": "sildenafil",
+      "kind": "FDA-approved generic",
+      "compounded": false,
+      "strength": "100 mg",
+      "form": "tablet",
+      "doses": 24,
+      "term_months": null,
+      "prescription_included": true,
+      "price_per_dose_usd": 2.5,
+      "price_per_month_usd": null,
+      "compared_cost": "$2.50 a dose",
+      "advertised_price": "$60 for 24",
+      "checked_on": "2026-12-27",
+      "source": "vyta.co/erectile-dysfunction-treatment",
+      "edmedprices_url": "https://edmedprices.com/providers/vyta?offer=qj3d6h"
+    },
+    {
+      "seller": "Vyta.co",
+      "seller_slug": "vyta",
+      "product": "Tadalafil (generic Cialis)",
+      "medicine": "tadalafil",
+      "kind": "FDA-approved generic",
+      "compounded": false,
+      "strength": "5 or 10 mg",
+      "form": "tablet",
+      "doses": 24,
+      "term_months": null,
+      "prescription_included": true,
+      "price_per_dose_usd": 2.5,
+      "price_per_month_usd": null,
+      "compared_cost": "$2.50 a dose",
+      "advertised_price": "$60 for 24",
+      "checked_on": "2026-12-27",
+      "source": "vyta.co/erectile-dysfunction-treatment",
+      "edmedprices_url": "https://edmedprices.com/providers/vyta?offer=28fyjm"
     },
     {
       "seller": "ZipHealth",
@@ -1248,7 +1608,7 @@
       "advertised_price": "from $2.50 per dose",
       "checked_on": "2026-12-22",
       "source": "ziphealth.co/clinics/erectile-dysfunction/generic-tadalafil",
-      "edmedprices_url": "https://edmedprices.com/providers/ziphealth"
+      "edmedprices_url": "https://edmedprices.com/providers/ziphealth?offer=1wmo3x"
     },
     {
       "seller": "Wellorithm",
@@ -1268,7 +1628,7 @@
       "advertised_price": "$237 every 12 weeks for 90 doses",
       "checked_on": "2026-12-25",
       "source": "wellorithm.com/tadalafil-mens-health",
-      "edmedprices_url": "https://edmedprices.com/providers/wellorithm"
+      "edmedprices_url": "https://edmedprices.com/providers/wellorithm?offer=10g2ojt"
     },
     {
       "seller": "Blink Health",
@@ -1288,7 +1648,127 @@
       "advertised_price": "$79.63 for 30",
       "checked_on": "2026-12-22",
       "source": "blinkhealth.com/sildenafil",
-      "edmedprices_url": "https://edmedprices.com/providers/blink-health"
+      "edmedprices_url": "https://edmedprices.com/providers/blink-health?offer=9zd219"
+    },
+    {
+      "seller": "PlexusDx",
+      "seller_slug": "plexusdx",
+      "product": "Sildenafil tablets, 1-month plan",
+      "medicine": "sildenafil",
+      "kind": "FDA-approved generic",
+      "compounded": false,
+      "strength": "25, 50 or 100 mg",
+      "form": "tablet",
+      "doses": 18,
+      "term_months": 1,
+      "prescription_included": true,
+      "price_per_dose_usd": 2.72,
+      "price_per_month_usd": null,
+      "compared_cost": "about $2.72 a dose",
+      "advertised_price": "$49/mo for 18 doses",
+      "checked_on": "2026-12-26",
+      "source": "plexusdx.com/products/sildenafil-tablets",
+      "edmedprices_url": "https://edmedprices.com/providers/plexusdx?offer=na47w2"
+    },
+    {
+      "seller": "TestDepot",
+      "seller_slug": "testdepot",
+      "product": "Sildenafil 55 mg",
+      "medicine": "sildenafil",
+      "kind": "Compounded",
+      "compounded": true,
+      "strength": "55 mg",
+      "form": "tablet",
+      "doses": 60,
+      "term_months": null,
+      "prescription_included": true,
+      "price_per_dose_usd": 2.75,
+      "price_per_month_usd": null,
+      "compared_cost": "$2.75 a dose",
+      "advertised_price": "$2.75 per dose",
+      "checked_on": "2026-12-27",
+      "source": "testdepot.com/sildenafil",
+      "edmedprices_url": "https://edmedprices.com/providers/testdepot?offer=fn7hf3"
+    },
+    {
+      "seller": "TestDepot",
+      "seller_slug": "testdepot",
+      "product": "Sildenafil 110 mg",
+      "medicine": "sildenafil",
+      "kind": "Compounded",
+      "compounded": true,
+      "strength": "110 mg",
+      "form": "tablet",
+      "doses": 60,
+      "term_months": null,
+      "prescription_included": true,
+      "price_per_dose_usd": 2.75,
+      "price_per_month_usd": null,
+      "compared_cost": "$2.75 a dose",
+      "advertised_price": "$2.75 per dose",
+      "checked_on": "2026-12-27",
+      "source": "testdepot.com/sildenafil",
+      "edmedprices_url": "https://edmedprices.com/providers/testdepot?offer=1in9xcz"
+    },
+    {
+      "seller": "TestDepot",
+      "seller_slug": "testdepot",
+      "product": "Tadalafil 22 mg as needed",
+      "medicine": "tadalafil",
+      "kind": "Compounded",
+      "compounded": true,
+      "strength": "22 mg",
+      "form": "tablet",
+      "doses": 60,
+      "term_months": null,
+      "prescription_included": true,
+      "price_per_dose_usd": 2.75,
+      "price_per_month_usd": null,
+      "compared_cost": "$2.75 a dose",
+      "advertised_price": "$2.75 per dose",
+      "checked_on": "2026-12-27",
+      "source": "testdepot.com/tadalafil",
+      "edmedprices_url": "https://edmedprices.com/providers/testdepot?offer=12492ei"
+    },
+    {
+      "seller": "Vyta.co",
+      "seller_slug": "vyta",
+      "product": "Sildenafil (generic Viagra)",
+      "medicine": "sildenafil",
+      "kind": "FDA-approved generic",
+      "compounded": false,
+      "strength": "100 mg",
+      "form": "tablet",
+      "doses": 16,
+      "term_months": null,
+      "prescription_included": true,
+      "price_per_dose_usd": 2.75,
+      "price_per_month_usd": null,
+      "compared_cost": "$2.75 a dose",
+      "advertised_price": "$44 for 16",
+      "checked_on": "2026-12-27",
+      "source": "vyta.co/erectile-dysfunction-treatment",
+      "edmedprices_url": "https://edmedprices.com/providers/vyta?offer=zl80oa"
+    },
+    {
+      "seller": "Vyta.co",
+      "seller_slug": "vyta",
+      "product": "Tadalafil (generic Cialis)",
+      "medicine": "tadalafil",
+      "kind": "FDA-approved generic",
+      "compounded": false,
+      "strength": "5 or 10 mg",
+      "form": "tablet",
+      "doses": 16,
+      "term_months": null,
+      "prescription_included": true,
+      "price_per_dose_usd": 2.75,
+      "price_per_month_usd": null,
+      "compared_cost": "$2.75 a dose",
+      "advertised_price": "$44 for 16",
+      "checked_on": "2026-12-27",
+      "source": "vyta.co/erectile-dysfunction-treatment",
+      "edmedprices_url": "https://edmedprices.com/providers/vyta?offer=1e4h5j7"
     },
     {
       "seller": "Blink Health",
@@ -1308,7 +1788,27 @@
       "advertised_price": "$84.22 for 30",
       "checked_on": "2026-12-22",
       "source": "blinkhealth.com/sildenafil",
-      "edmedprices_url": "https://edmedprices.com/providers/blink-health"
+      "edmedprices_url": "https://edmedprices.com/providers/blink-health?offer=ub5ixv"
+    },
+    {
+      "seller": "MintRx",
+      "seller_slug": "mintrx",
+      "product": "Tadalafil Melts troche",
+      "medicine": "tadalafil",
+      "kind": "Compounded",
+      "compounded": true,
+      "strength": "23 mg",
+      "form": "troche",
+      "doses": 60,
+      "term_months": 3,
+      "prescription_included": true,
+      "price_per_dose_usd": 2.82,
+      "price_per_month_usd": null,
+      "compared_cost": "$2.82 a dose",
+      "advertised_price": "$169 every 3 months for 60 doses",
+      "checked_on": "2026-12-27",
+      "source": "mintrx.com/lp/tadalafil-dissolvable",
+      "edmedprices_url": "https://edmedprices.com/providers/mintrx?offer=94m1y3"
     },
     {
       "seller": "Blink Health",
@@ -1328,7 +1828,67 @@
       "advertised_price": "$28.65 for 10",
       "checked_on": "2026-12-22",
       "source": "blinkhealth.com/sildenafil",
-      "edmedprices_url": "https://edmedprices.com/providers/blink-health"
+      "edmedprices_url": "https://edmedprices.com/providers/blink-health?offer=1unyx1h"
+    },
+    {
+      "seller": "MintRx",
+      "seller_slug": "mintrx",
+      "product": "Tadalafil Melts troche",
+      "medicine": "tadalafil",
+      "kind": "Compounded",
+      "compounded": true,
+      "strength": "12 mg",
+      "form": "troche",
+      "doses": 24,
+      "term_months": 3,
+      "prescription_included": true,
+      "price_per_dose_usd": 2.88,
+      "price_per_month_usd": null,
+      "compared_cost": "$2.88 a dose",
+      "advertised_price": "$69 every 3 months for 24 doses",
+      "checked_on": "2026-12-27",
+      "source": "mintrx.com/lp/tadalafil-dissolvable",
+      "edmedprices_url": "https://edmedprices.com/providers/mintrx?offer=1j12vnj"
+    },
+    {
+      "seller": "Forged Vials Rx",
+      "seller_slug": "forged-vials-rx",
+      "product": "Sildenafil",
+      "medicine": "sildenafil",
+      "kind": "Compounded",
+      "compounded": true,
+      "strength": null,
+      "form": "tablet",
+      "doses": 30,
+      "term_months": 1,
+      "prescription_included": true,
+      "price_per_dose_usd": 2.97,
+      "price_per_month_usd": null,
+      "compared_cost": "about $2.97 a dose",
+      "advertised_price": "$89/mo for 30 doses",
+      "checked_on": "2026-12-27",
+      "source": "shop.forgedvialsrx.com/p/sildenafil",
+      "edmedprices_url": "https://edmedprices.com/providers/forged-vials-rx?offer=1fq6kv8"
+    },
+    {
+      "seller": "Yes Clinic",
+      "seller_slug": "yes-clinic",
+      "product": "Sildenafil 100mg tablets",
+      "medicine": "sildenafil",
+      "kind": "Compounded",
+      "compounded": true,
+      "strength": "100 mg",
+      "form": "tablet",
+      "doses": 30,
+      "term_months": null,
+      "prescription_included": true,
+      "price_per_dose_usd": 2.97,
+      "price_per_month_usd": null,
+      "compared_cost": "about $2.97 a dose",
+      "advertised_price": "$89 for 30",
+      "checked_on": "2026-12-27",
+      "source": "yesclinic.com/product/sildenafil",
+      "edmedprices_url": "https://edmedprices.com/providers/yes-clinic?offer=nuw3pv"
     },
     {
       "seller": "Helimeds",
@@ -1348,7 +1908,67 @@
       "advertised_price": "$96 every 2 months for 32 doses",
       "checked_on": "2026-12-22",
       "source": "helimeds.com/treatments/sildenafil",
-      "edmedprices_url": "https://edmedprices.com/providers/helimeds"
+      "edmedprices_url": "https://edmedprices.com/providers/helimeds?offer=132wng7"
+    },
+    {
+      "seller": "MintRx",
+      "seller_slug": "mintrx",
+      "product": "Tadalafil Melts troche, one-time order",
+      "medicine": "tadalafil",
+      "kind": "Compounded",
+      "compounded": true,
+      "strength": "12 mg",
+      "form": "troche",
+      "doses": 24,
+      "term_months": null,
+      "prescription_included": true,
+      "price_per_dose_usd": 3.0,
+      "price_per_month_usd": null,
+      "compared_cost": "about $3 a dose",
+      "advertised_price": "$72 for 24",
+      "checked_on": "2026-12-27",
+      "source": "mintrx.com/lp/tadalafil-dissolvable",
+      "edmedprices_url": "https://edmedprices.com/providers/mintrx?offer=113o9oi"
+    },
+    {
+      "seller": "MintRx",
+      "seller_slug": "mintrx",
+      "product": "Tadalafil Melts troche, one-time order",
+      "medicine": "tadalafil",
+      "kind": "Compounded",
+      "compounded": true,
+      "strength": "12 mg",
+      "form": "troche",
+      "doses": 36,
+      "term_months": null,
+      "prescription_included": true,
+      "price_per_dose_usd": 3.0,
+      "price_per_month_usd": null,
+      "compared_cost": "about $3 a dose",
+      "advertised_price": "$108 for 36",
+      "checked_on": "2026-12-27",
+      "source": "mintrx.com/lp/tadalafil-dissolvable",
+      "edmedprices_url": "https://edmedprices.com/providers/mintrx?offer=4xk258"
+    },
+    {
+      "seller": "MintRx",
+      "seller_slug": "mintrx",
+      "product": "Tadalafil Melts troche, one-time order",
+      "medicine": "tadalafil",
+      "kind": "Compounded",
+      "compounded": true,
+      "strength": "12 mg",
+      "form": "troche",
+      "doses": 60,
+      "term_months": null,
+      "prescription_included": true,
+      "price_per_dose_usd": 3.0,
+      "price_per_month_usd": null,
+      "compared_cost": "about $3 a dose",
+      "advertised_price": "$180 for 60",
+      "checked_on": "2026-12-27",
+      "source": "mintrx.com/lp/tadalafil-dissolvable",
+      "edmedprices_url": "https://edmedprices.com/providers/mintrx?offer=1pvmote"
     },
     {
       "seller": "Strut Health",
@@ -1368,7 +1988,67 @@
       "advertised_price": "$30/mo for 10 doses",
       "checked_on": "2026-12-22",
       "source": "struthealth.com/mens-sexual-health/tadalafil",
-      "edmedprices_url": "https://edmedprices.com/providers/strut-health"
+      "edmedprices_url": "https://edmedprices.com/providers/strut-health?offer=1v4x8nr"
+    },
+    {
+      "seller": "TestDepot",
+      "seller_slug": "testdepot",
+      "product": "Sildenafil 55 mg",
+      "medicine": "sildenafil",
+      "kind": "Compounded",
+      "compounded": true,
+      "strength": "55 mg",
+      "form": "tablet",
+      "doses": 30,
+      "term_months": null,
+      "prescription_included": true,
+      "price_per_dose_usd": 3.0,
+      "price_per_month_usd": null,
+      "compared_cost": "$3 a dose",
+      "advertised_price": "$3 per dose",
+      "checked_on": "2026-12-27",
+      "source": "testdepot.com/sildenafil",
+      "edmedprices_url": "https://edmedprices.com/providers/testdepot?offer=1pxprlg"
+    },
+    {
+      "seller": "TestDepot",
+      "seller_slug": "testdepot",
+      "product": "Sildenafil 110 mg",
+      "medicine": "sildenafil",
+      "kind": "Compounded",
+      "compounded": true,
+      "strength": "110 mg",
+      "form": "tablet",
+      "doses": 30,
+      "term_months": null,
+      "prescription_included": true,
+      "price_per_dose_usd": 3.0,
+      "price_per_month_usd": null,
+      "compared_cost": "$3 a dose",
+      "advertised_price": "$3 per dose",
+      "checked_on": "2026-12-27",
+      "source": "testdepot.com/sildenafil",
+      "edmedprices_url": "https://edmedprices.com/providers/testdepot?offer=1ln21jk"
+    },
+    {
+      "seller": "TestDepot",
+      "seller_slug": "testdepot",
+      "product": "Tadalafil 22 mg as needed",
+      "medicine": "tadalafil",
+      "kind": "Compounded",
+      "compounded": true,
+      "strength": "22 mg",
+      "form": "tablet",
+      "doses": 30,
+      "term_months": null,
+      "prescription_included": true,
+      "price_per_dose_usd": 3.0,
+      "price_per_month_usd": null,
+      "compared_cost": "$3 a dose",
+      "advertised_price": "$3 per dose",
+      "checked_on": "2026-12-27",
+      "source": "testdepot.com/tadalafil",
+      "edmedprices_url": "https://edmedprices.com/providers/testdepot?offer=12tfxft"
     },
     {
       "seller": "Blink Health",
@@ -1388,7 +2068,47 @@
       "advertised_price": "$30.18 for 10",
       "checked_on": "2026-12-22",
       "source": "blinkhealth.com/sildenafil",
-      "edmedprices_url": "https://edmedprices.com/providers/blink-health"
+      "edmedprices_url": "https://edmedprices.com/providers/blink-health?offer=1q1wme7"
+    },
+    {
+      "seller": "MintRx",
+      "seller_slug": "mintrx",
+      "product": "Tadalafil Melts troche",
+      "medicine": "tadalafil",
+      "kind": "Compounded",
+      "compounded": true,
+      "strength": "23 mg",
+      "form": "troche",
+      "doses": 36,
+      "term_months": 3,
+      "prescription_included": true,
+      "price_per_dose_usd": 3.03,
+      "price_per_month_usd": null,
+      "compared_cost": "$3.03 a dose",
+      "advertised_price": "$109 every 3 months for 36 doses",
+      "checked_on": "2026-12-27",
+      "source": "mintrx.com/lp/tadalafil-dissolvable",
+      "edmedprices_url": "https://edmedprices.com/providers/mintrx?offer=19nnzys"
+    },
+    {
+      "seller": "PlexusDx",
+      "seller_slug": "plexusdx",
+      "product": "Tadalafil tablets as needed, 1-month plan",
+      "medicine": "tadalafil",
+      "kind": "FDA-approved generic",
+      "compounded": false,
+      "strength": "10 or 20 mg",
+      "form": "tablet",
+      "doses": 16,
+      "term_months": 1,
+      "prescription_included": true,
+      "price_per_dose_usd": 3.06,
+      "price_per_month_usd": null,
+      "compared_cost": "about $3.06 a dose",
+      "advertised_price": "$49/mo for 16 doses",
+      "checked_on": "2026-12-26",
+      "source": "plexusdx.com/products/tadalafil-tablets",
+      "edmedprices_url": "https://edmedprices.com/providers/plexusdx?offer=mgmgaj"
     },
     {
       "seller": "Blink Health",
@@ -1408,7 +2128,27 @@
       "advertised_price": "$30.95 for 10",
       "checked_on": "2026-12-22",
       "source": "blinkhealth.com/sildenafil",
-      "edmedprices_url": "https://edmedprices.com/providers/blink-health"
+      "edmedprices_url": "https://edmedprices.com/providers/blink-health?offer=1lcirl5"
+    },
+    {
+      "seller": "Keeps",
+      "seller_slug": "keeps",
+      "product": "Sildenafil Citrate (generic Viagra)",
+      "medicine": "sildenafil",
+      "kind": "FDA-approved generic",
+      "compounded": false,
+      "strength": "25, 50 or 100 mg",
+      "form": "tablet",
+      "doses": null,
+      "term_months": null,
+      "prescription_included": true,
+      "price_per_dose_usd": 3.2,
+      "price_per_month_usd": null,
+      "compared_cost": "from $3.20 a dose",
+      "advertised_price": "from $3.20 per dose",
+      "checked_on": "2026-12-26",
+      "source": "keeps.com/our-products/sildenafil-citrate",
+      "edmedprices_url": "https://edmedprices.com/providers/keeps?offer=1k6xr20"
     },
     {
       "seller": "Strut Health",
@@ -1428,7 +2168,87 @@
       "advertised_price": "$96 every 3 months for 30 doses",
       "checked_on": "2026-12-22",
       "source": "struthealth.com/mens-sexual-health/sildenafil",
-      "edmedprices_url": "https://edmedprices.com/providers/strut-health"
+      "edmedprices_url": "https://edmedprices.com/providers/strut-health?offer=13du7iq"
+    },
+    {
+      "seller": "Avono Health",
+      "seller_slug": "avono-health",
+      "product": "Tadalafil (generic Cialis)",
+      "medicine": "tadalafil",
+      "kind": "FDA-approved generic",
+      "compounded": false,
+      "strength": null,
+      "form": "tablet",
+      "doses": 30,
+      "term_months": null,
+      "prescription_included": true,
+      "price_per_dose_usd": 3.3,
+      "price_per_month_usd": null,
+      "compared_cost": "$3.30 a dose",
+      "advertised_price": "$99 for 30",
+      "checked_on": "2026-12-27",
+      "source": "avonohealth.com/treatments/tadalafil-tablet",
+      "edmedprices_url": "https://edmedprices.com/providers/avono-health?offer=1fvzjbt"
+    },
+    {
+      "seller": "Yes Clinic",
+      "seller_slug": "yes-clinic",
+      "product": "Tadalafil 20mg tablets",
+      "medicine": "tadalafil",
+      "kind": "Compounded",
+      "compounded": true,
+      "strength": "20 mg",
+      "form": "tablet",
+      "doses": 30,
+      "term_months": null,
+      "prescription_included": true,
+      "price_per_dose_usd": 3.3,
+      "price_per_month_usd": null,
+      "compared_cost": "about $3.30 a dose",
+      "advertised_price": "$99 for 30",
+      "checked_on": "2026-12-27",
+      "source": "yesclinic.com/product/tadalafil",
+      "edmedprices_url": "https://edmedprices.com/providers/yes-clinic?offer=z5u4ih"
+    },
+    {
+      "seller": "Invigor Medical",
+      "seller_slug": "invigor-medical",
+      "product": "Sildenafil (generic Viagra)",
+      "medicine": "sildenafil",
+      "kind": "FDA-approved generic",
+      "compounded": false,
+      "strength": "100 mg",
+      "form": "tablet",
+      "doses": 30,
+      "term_months": 3,
+      "prescription_included": true,
+      "price_per_dose_usd": 3.33,
+      "price_per_month_usd": null,
+      "compared_cost": "about $3.33 a dose",
+      "advertised_price": "$100 every 3 months for 30 doses",
+      "checked_on": "2026-12-27",
+      "source": "tryinvigor.com/medications/sildenafil",
+      "edmedprices_url": "https://edmedprices.com/providers/invigor-medical?offer=kiwqn3"
+    },
+    {
+      "seller": "You4You",
+      "seller_slug": "you4youhealth",
+      "product": "Tadalafil (generic Cialis)",
+      "medicine": "tadalafil",
+      "kind": "FDA-approved generic",
+      "compounded": false,
+      "strength": null,
+      "form": "tablet",
+      "doses": 30,
+      "term_months": null,
+      "prescription_included": true,
+      "price_per_dose_usd": 3.33,
+      "price_per_month_usd": null,
+      "compared_cost": "about $3.33 a dose",
+      "advertised_price": "$100 for 30",
+      "checked_on": "2026-12-27",
+      "source": "you4youhealth.com/tadalafil",
+      "edmedprices_url": "https://edmedprices.com/providers/you4youhealth?offer=14fnjc"
     },
     {
       "seller": "Affinity Direct",
@@ -1448,7 +2268,7 @@
       "advertised_price": "$102 every 3 months for 30 doses",
       "checked_on": "2026-12-17",
       "source": "affinitydirect.com/ed/pricing",
-      "edmedprices_url": "https://edmedprices.com/providers/affinity-direct"
+      "edmedprices_url": "https://edmedprices.com/providers/affinity-direct?offer=1no29xd"
     },
     {
       "seller": "Affinity Direct",
@@ -1468,7 +2288,7 @@
       "advertised_price": "$102 every 3 months for 30 doses",
       "checked_on": "2026-12-17",
       "source": "affinitydirect.com/ed/pricing",
-      "edmedprices_url": "https://edmedprices.com/providers/affinity-direct"
+      "edmedprices_url": "https://edmedprices.com/providers/affinity-direct?offer=1g2amf2"
     },
     {
       "seller": "Helimeds",
@@ -1488,7 +2308,67 @@
       "advertised_price": "$84/mo for 24 doses",
       "checked_on": "2026-12-22",
       "source": "helimeds.com/treatments/sildenafil",
-      "edmedprices_url": "https://edmedprices.com/providers/helimeds"
+      "edmedprices_url": "https://edmedprices.com/providers/helimeds?offer=16gcb7e"
+    },
+    {
+      "seller": "Vyta.co",
+      "seller_slug": "vyta",
+      "product": "Sildenafil (generic Viagra)",
+      "medicine": "sildenafil",
+      "kind": "FDA-approved generic",
+      "compounded": false,
+      "strength": "100 mg",
+      "form": "tablet",
+      "doses": 8,
+      "term_months": null,
+      "prescription_included": true,
+      "price_per_dose_usd": 3.5,
+      "price_per_month_usd": null,
+      "compared_cost": "$3.50 a dose",
+      "advertised_price": "$28 for 8",
+      "checked_on": "2026-12-27",
+      "source": "vyta.co/erectile-dysfunction-treatment",
+      "edmedprices_url": "https://edmedprices.com/providers/vyta?offer=iezemw"
+    },
+    {
+      "seller": "Vyta.co",
+      "seller_slug": "vyta",
+      "product": "Tadalafil (generic Cialis)",
+      "medicine": "tadalafil",
+      "kind": "FDA-approved generic",
+      "compounded": false,
+      "strength": "5 or 10 mg",
+      "form": "tablet",
+      "doses": 8,
+      "term_months": null,
+      "prescription_included": true,
+      "price_per_dose_usd": 3.5,
+      "price_per_month_usd": null,
+      "compared_cost": "$3.50 a dose",
+      "advertised_price": "$28 for 8",
+      "checked_on": "2026-12-27",
+      "source": "vyta.co/erectile-dysfunction-treatment",
+      "edmedprices_url": "https://edmedprices.com/providers/vyta?offer=j31hdr"
+    },
+    {
+      "seller": "Vyta.co",
+      "seller_slug": "vyta",
+      "product": "Tadalafil (generic Cialis)",
+      "medicine": "tadalafil",
+      "kind": "FDA-approved generic",
+      "compounded": false,
+      "strength": "20 mg",
+      "form": "tablet",
+      "doses": 24,
+      "term_months": null,
+      "prescription_included": true,
+      "price_per_dose_usd": 3.5,
+      "price_per_month_usd": null,
+      "compared_cost": "$3.50 a dose",
+      "advertised_price": "$84 for 24",
+      "checked_on": "2026-12-27",
+      "source": "vyta.co/erectile-dysfunction-treatment",
+      "edmedprices_url": "https://edmedprices.com/providers/vyta?offer=wy4hzc"
     },
     {
       "seller": "BlueChew",
@@ -1508,7 +2388,47 @@
       "advertised_price": "$120/mo for 34 doses",
       "checked_on": "2026-12-22",
       "source": "bluechew.com/blogs/lifestyle/bluechew-cost-what-you-need-to-know",
-      "edmedprices_url": "https://edmedprices.com/providers/bluechew"
+      "edmedprices_url": "https://edmedprices.com/providers/bluechew?offer=da011a"
+    },
+    {
+      "seller": "DOConsultations",
+      "seller_slug": "doconsultations",
+      "product": "Tadalafil (generic Cialis)",
+      "medicine": "tadalafil",
+      "kind": "FDA-approved generic",
+      "compounded": false,
+      "strength": "20 mg",
+      "form": "tablet",
+      "doses": 15,
+      "term_months": 1,
+      "prescription_included": true,
+      "price_per_dose_usd": 3.6,
+      "price_per_month_usd": null,
+      "compared_cost": "about $3.60 a dose",
+      "advertised_price": "$54/mo for 15 doses",
+      "checked_on": "2026-12-27",
+      "source": "doconsultations.com/product/tadalafil-generic-cialis",
+      "edmedprices_url": "https://edmedprices.com/providers/doconsultations?offer=1l5lj51"
+    },
+    {
+      "seller": "Villas Health",
+      "seller_slug": "villas-health",
+      "product": "Tadalafil (generic Cialis)",
+      "medicine": "tadalafil",
+      "kind": "FDA-approved generic",
+      "compounded": false,
+      "strength": "20 mg",
+      "form": "tablet",
+      "doses": 15,
+      "term_months": 1,
+      "prescription_included": true,
+      "price_per_dose_usd": 3.6,
+      "price_per_month_usd": null,
+      "compared_cost": "about $3.60 a dose",
+      "advertised_price": "$54/mo for 15 doses",
+      "checked_on": "2026-12-27",
+      "source": "villashealth.com/product/tadalafil-generic-cialis",
+      "edmedprices_url": "https://edmedprices.com/providers/villas-health?offer=tpvb9a"
     },
     {
       "seller": "Wellorithm",
@@ -1528,7 +2448,87 @@
       "advertised_price": "$109 every 4 weeks for 30 doses",
       "checked_on": "2026-12-25",
       "source": "wellorithm.com/tadalafil-mens-health",
-      "edmedprices_url": "https://edmedprices.com/providers/wellorithm"
+      "edmedprices_url": "https://edmedprices.com/providers/wellorithm?offer=1cft8l6"
+    },
+    {
+      "seller": "CAPO Health",
+      "seller_slug": "capo-health",
+      "product": "Sildenafil 25 mg",
+      "medicine": "sildenafil",
+      "kind": "FDA-approved generic",
+      "compounded": false,
+      "strength": "25 mg",
+      "form": "tablet",
+      "doses": 30,
+      "term_months": 1,
+      "prescription_included": true,
+      "price_per_dose_usd": 3.67,
+      "price_per_month_usd": null,
+      "compared_cost": "about $3.67 a dose",
+      "advertised_price": "$110/mo for 30 doses",
+      "checked_on": "2026-12-27",
+      "source": "capohealth.com/sildenafil",
+      "edmedprices_url": "https://edmedprices.com/providers/capo-health?offer=s66wca"
+    },
+    {
+      "seller": "TRTBOSS",
+      "seller_slug": "trtboss",
+      "product": "Sildenafil (generic Viagra)",
+      "medicine": "sildenafil",
+      "kind": "FDA-approved generic",
+      "compounded": false,
+      "strength": null,
+      "form": "tablet",
+      "doses": 30,
+      "term_months": null,
+      "prescription_included": true,
+      "price_per_dose_usd": 3.67,
+      "price_per_month_usd": null,
+      "compared_cost": "about $3.67 a dose",
+      "advertised_price": "$110 for 30",
+      "checked_on": "2026-12-27",
+      "source": "trtboss.com/product/sildenafil",
+      "edmedprices_url": "https://edmedprices.com/providers/trtboss?offer=3xyif0"
+    },
+    {
+      "seller": "TRTBOSS",
+      "seller_slug": "trtboss",
+      "product": "Tadalafil (generic Cialis)",
+      "medicine": "tadalafil",
+      "kind": "FDA-approved generic",
+      "compounded": false,
+      "strength": null,
+      "form": "tablet",
+      "doses": 30,
+      "term_months": null,
+      "prescription_included": true,
+      "price_per_dose_usd": 3.67,
+      "price_per_month_usd": null,
+      "compared_cost": "about $3.67 a dose",
+      "advertised_price": "$110 for 30",
+      "checked_on": "2026-12-27",
+      "source": "trtboss.com/product/tadalafil",
+      "edmedprices_url": "https://edmedprices.com/providers/trtboss?offer=1377pj3"
+    },
+    {
+      "seller": "MintRx",
+      "seller_slug": "mintrx",
+      "product": "Tadalafil Melts troche",
+      "medicine": "tadalafil",
+      "kind": "Compounded",
+      "compounded": true,
+      "strength": "23 mg",
+      "form": "troche",
+      "doses": 24,
+      "term_months": 3,
+      "prescription_included": true,
+      "price_per_dose_usd": 3.71,
+      "price_per_month_usd": null,
+      "compared_cost": "$3.71 a dose",
+      "advertised_price": "$89 every 3 months for 24 doses",
+      "checked_on": "2026-12-27",
+      "source": "mintrx.com/lp/tadalafil-dissolvable",
+      "edmedprices_url": "https://edmedprices.com/providers/mintrx?offer=16ri08a"
     },
     {
       "seller": "ZipHealth",
@@ -1548,7 +2548,7 @@
       "advertised_price": "$30 for 8",
       "checked_on": "2026-12-22",
       "source": "ziphealth.co/clinics/erectile-dysfunction/generic-sildenafil",
-      "edmedprices_url": "https://edmedprices.com/providers/ziphealth"
+      "edmedprices_url": "https://edmedprices.com/providers/ziphealth?offer=c48vkx"
     },
     {
       "seller": "HealthyMale",
@@ -1568,7 +2568,47 @@
       "advertised_price": "$79 for 20",
       "checked_on": "2026-12-22",
       "source": "healthymale.com/erectile-dysfunction/sildenafil-citrate-camber",
-      "edmedprices_url": "https://edmedprices.com/providers/healthymale"
+      "edmedprices_url": "https://edmedprices.com/providers/healthymale?offer=pb9u6e"
+    },
+    {
+      "seller": "CAPO Health",
+      "seller_slug": "capo-health",
+      "product": "Sildenafil 25 mg, one-time order",
+      "medicine": "sildenafil",
+      "kind": "FDA-approved generic",
+      "compounded": false,
+      "strength": "25 mg",
+      "form": "tablet",
+      "doses": 30,
+      "term_months": null,
+      "prescription_included": true,
+      "price_per_dose_usd": 4.0,
+      "price_per_month_usd": null,
+      "compared_cost": "about $4 a dose",
+      "advertised_price": "$120 for 30",
+      "checked_on": "2026-12-27",
+      "source": "capohealth.com/sildenafil",
+      "edmedprices_url": "https://edmedprices.com/providers/capo-health?offer=14h783y"
+    },
+    {
+      "seller": "DOConsultations",
+      "seller_slug": "doconsultations",
+      "product": "Tadalafil (generic Cialis), one-time order",
+      "medicine": "tadalafil",
+      "kind": "FDA-approved generic",
+      "compounded": false,
+      "strength": "20 mg",
+      "form": "tablet",
+      "doses": 15,
+      "term_months": null,
+      "prescription_included": true,
+      "price_per_dose_usd": 4.0,
+      "price_per_month_usd": null,
+      "compared_cost": "about $4 a dose",
+      "advertised_price": "$60 for 15",
+      "checked_on": "2026-12-27",
+      "source": "doconsultations.com/product/tadalafil-generic-cialis",
+      "edmedprices_url": "https://edmedprices.com/providers/doconsultations?offer=1n7nhm4"
     },
     {
       "seller": "HealthyMale",
@@ -1588,7 +2628,7 @@
       "advertised_price": "$360 for 90",
       "checked_on": "2026-12-22",
       "source": "healthymale.com/erectile-dysfunction/sildenafil-citrate-camber",
-      "edmedprices_url": "https://edmedprices.com/providers/healthymale"
+      "edmedprices_url": "https://edmedprices.com/providers/healthymale?offer=1qde7qx"
     },
     {
       "seller": "Helimeds",
@@ -1608,7 +2648,7 @@
       "advertised_price": "$64/mo for 16 doses",
       "checked_on": "2026-12-22",
       "source": "helimeds.com/treatments/sildenafil",
-      "edmedprices_url": "https://edmedprices.com/providers/helimeds"
+      "edmedprices_url": "https://edmedprices.com/providers/helimeds?offer=jktn90"
     },
     {
       "seller": "Hims",
@@ -1628,7 +2668,67 @@
       "advertised_price": "from $4 per dose",
       "checked_on": "2026-12-22",
       "source": "hims.com/erectile-dysfunction/sildenafil",
-      "edmedprices_url": "https://edmedprices.com/providers/hims"
+      "edmedprices_url": "https://edmedprices.com/providers/hims?offer=cxci5u"
+    },
+    {
+      "seller": "MintRx",
+      "seller_slug": "mintrx",
+      "product": "Tadalafil Melts troche, one-time order",
+      "medicine": "tadalafil",
+      "kind": "Compounded",
+      "compounded": true,
+      "strength": "23 mg",
+      "form": "troche",
+      "doses": 24,
+      "term_months": null,
+      "prescription_included": true,
+      "price_per_dose_usd": 4.0,
+      "price_per_month_usd": null,
+      "compared_cost": "about $4 a dose",
+      "advertised_price": "$96 for 24",
+      "checked_on": "2026-12-27",
+      "source": "mintrx.com/lp/tadalafil-dissolvable",
+      "edmedprices_url": "https://edmedprices.com/providers/mintrx?offer=y70n8q"
+    },
+    {
+      "seller": "MintRx",
+      "seller_slug": "mintrx",
+      "product": "Tadalafil Melts troche, one-time order",
+      "medicine": "tadalafil",
+      "kind": "Compounded",
+      "compounded": true,
+      "strength": "23 mg",
+      "form": "troche",
+      "doses": 36,
+      "term_months": null,
+      "prescription_included": true,
+      "price_per_dose_usd": 4.0,
+      "price_per_month_usd": null,
+      "compared_cost": "about $4 a dose",
+      "advertised_price": "$144 for 36",
+      "checked_on": "2026-12-27",
+      "source": "mintrx.com/lp/tadalafil-dissolvable",
+      "edmedprices_url": "https://edmedprices.com/providers/mintrx?offer=1f4908s"
+    },
+    {
+      "seller": "MintRx",
+      "seller_slug": "mintrx",
+      "product": "Tadalafil Melts troche, one-time order",
+      "medicine": "tadalafil",
+      "kind": "Compounded",
+      "compounded": true,
+      "strength": "23 mg",
+      "form": "troche",
+      "doses": 60,
+      "term_months": null,
+      "prescription_included": true,
+      "price_per_dose_usd": 4.0,
+      "price_per_month_usd": null,
+      "compared_cost": "about $4 a dose",
+      "advertised_price": "$240 for 60",
+      "checked_on": "2026-12-27",
+      "source": "mintrx.com/lp/tadalafil-dissolvable",
+      "edmedprices_url": "https://edmedprices.com/providers/mintrx?offer=r5ikmm"
     },
     {
       "seller": "Ro",
@@ -1648,7 +2748,87 @@
       "advertised_price": "from $32/mo for 8 doses",
       "checked_on": "2026-12-15",
       "source": "ro.co/erectile-dysfunction/sildenafil",
-      "edmedprices_url": "https://edmedprices.com/providers/ro"
+      "edmedprices_url": "https://edmedprices.com/providers/ro?offer=mbknkq"
+    },
+    {
+      "seller": "Tuyo Health",
+      "seller_slug": "tuyo-health",
+      "product": "Sildenafil (generic Viagra)",
+      "medicine": "sildenafil",
+      "kind": "FDA-approved generic",
+      "compounded": false,
+      "strength": null,
+      "form": "tablet",
+      "doses": null,
+      "term_months": 1,
+      "prescription_included": true,
+      "price_per_dose_usd": 4.0,
+      "price_per_month_usd": null,
+      "compared_cost": "from $4 a dose",
+      "advertised_price": "from $32/mo",
+      "checked_on": "2026-12-27",
+      "source": "tuyohealth.com/sexual-health",
+      "edmedprices_url": "https://edmedprices.com/providers/tuyo-health?offer=leixpt"
+    },
+    {
+      "seller": "VERO",
+      "seller_slug": "vero",
+      "product": "Sildenafil oral tablet",
+      "medicine": "sildenafil",
+      "kind": "Compounded",
+      "compounded": true,
+      "strength": null,
+      "form": "tablet",
+      "doses": 60,
+      "term_months": 2,
+      "prescription_included": true,
+      "price_per_dose_usd": 4.0,
+      "price_per_month_usd": null,
+      "compared_cost": "$4 a dose",
+      "advertised_price": "$240 every 2 months for 60 doses",
+      "checked_on": "2026-12-27",
+      "source": "verostrong.com/sildenafil",
+      "edmedprices_url": "https://edmedprices.com/providers/vero?offer=1c3l2fb"
+    },
+    {
+      "seller": "Vyta.co",
+      "seller_slug": "vyta",
+      "product": "Tadalafil (generic Cialis)",
+      "medicine": "tadalafil",
+      "kind": "FDA-approved generic",
+      "compounded": false,
+      "strength": "20 mg",
+      "form": "tablet",
+      "doses": 16,
+      "term_months": null,
+      "prescription_included": true,
+      "price_per_dose_usd": 4.0,
+      "price_per_month_usd": null,
+      "compared_cost": "$4 a dose",
+      "advertised_price": "$64 for 16",
+      "checked_on": "2026-12-27",
+      "source": "vyta.co/erectile-dysfunction-treatment",
+      "edmedprices_url": "https://edmedprices.com/providers/vyta?offer=ki3sac"
+    },
+    {
+      "seller": "Honeybee Health",
+      "seller_slug": "honeybee-health",
+      "product": "Sildenafil by Teva (generic Viagra)",
+      "medicine": "sildenafil",
+      "kind": "FDA-approved generic",
+      "compounded": false,
+      "strength": "25 mg",
+      "form": "tablet",
+      "doses": 30,
+      "term_months": null,
+      "prescription_included": false,
+      "price_per_dose_usd": 4.13,
+      "price_per_month_usd": null,
+      "compared_cost": "about $4.13 a dose",
+      "advertised_price": "$124 for 30",
+      "checked_on": "2026-12-27",
+      "source": "honeybeehealth.com/drugs/details/viagra/tevapharmaceuticals",
+      "edmedprices_url": "https://edmedprices.com/providers/honeybee-health?offer=8s9zkv"
     },
     {
       "seller": "Surfbound Health",
@@ -1668,7 +2848,7 @@
       "advertised_price": "$75/mo for 18 doses",
       "checked_on": "2026-12-23",
       "source": "surfbound.co/sildenafil",
-      "edmedprices_url": "https://edmedprices.com/providers/surfbound-health"
+      "edmedprices_url": "https://edmedprices.com/providers/surfbound-health?offer=1mczk3k"
     },
     {
       "seller": "Mark Cuban Cost Plus Drug Company",
@@ -1688,7 +2868,7 @@
       "advertised_price": "$7.48 for 90",
       "checked_on": "2026-12-24",
       "source": "costplusdrugs.com/medications/tadalafil-2_5mg-tablet",
-      "edmedprices_url": "https://edmedprices.com/providers/cost-plus-drugs"
+      "edmedprices_url": "https://edmedprices.com/providers/cost-plus-drugs?offer=1ic9wyw"
     },
     {
       "seller": "Affinity Direct",
@@ -1708,7 +2888,7 @@
       "advertised_price": "$42.50/mo for 10 doses",
       "checked_on": "2026-12-17",
       "source": "affinitydirect.com/ed/pricing",
-      "edmedprices_url": "https://edmedprices.com/providers/affinity-direct"
+      "edmedprices_url": "https://edmedprices.com/providers/affinity-direct?offer=1m2ql7x"
     },
     {
       "seller": "Affinity Direct",
@@ -1728,7 +2908,7 @@
       "advertised_price": "$42.50/mo for 10 doses",
       "checked_on": "2026-12-17",
       "source": "affinitydirect.com/ed/pricing",
-      "edmedprices_url": "https://edmedprices.com/providers/affinity-direct"
+      "edmedprices_url": "https://edmedprices.com/providers/affinity-direct?offer=giyt6w"
     },
     {
       "seller": "Mark Cuban Cost Plus Drug Company",
@@ -1748,7 +2928,7 @@
       "advertised_price": "$7.90 for 90",
       "checked_on": "2026-12-24",
       "source": "costplusdrugs.com/medications/tadalafil-5mg-tablet",
-      "edmedprices_url": "https://edmedprices.com/providers/cost-plus-drugs"
+      "edmedprices_url": "https://edmedprices.com/providers/cost-plus-drugs?offer=18xa4om"
     },
     {
       "seller": "Surfbound Health",
@@ -1768,7 +2948,7 @@
       "advertised_price": "$79/mo for 18 doses",
       "checked_on": "2026-12-23",
       "source": "surfbound.co/sildenafil",
-      "edmedprices_url": "https://edmedprices.com/providers/surfbound-health"
+      "edmedprices_url": "https://edmedprices.com/providers/surfbound-health?offer=evfc4o"
     },
     {
       "seller": "Surfbound Health",
@@ -1788,7 +2968,7 @@
       "advertised_price": "$79/mo for 18 doses",
       "checked_on": "2026-12-23",
       "source": "surfbound.co/tadalafil",
-      "edmedprices_url": "https://edmedprices.com/providers/surfbound-health"
+      "edmedprices_url": "https://edmedprices.com/providers/surfbound-health?offer=w5lyka"
     },
     {
       "seller": "BlueChew",
@@ -1808,7 +2988,7 @@
       "advertised_price": "$125/mo for 28 doses",
       "checked_on": "2026-12-22",
       "source": "bluechew.com/blogs/lifestyle/bluechew-cost-what-you-need-to-know",
-      "edmedprices_url": "https://edmedprices.com/providers/bluechew"
+      "edmedprices_url": "https://edmedprices.com/providers/bluechew?offer=1r21y8d"
     },
     {
       "seller": "Helimeds",
@@ -1828,7 +3008,47 @@
       "advertised_price": "$36/mo for 8 doses",
       "checked_on": "2026-12-22",
       "source": "helimeds.com/treatments/sildenafil",
-      "edmedprices_url": "https://edmedprices.com/providers/helimeds"
+      "edmedprices_url": "https://edmedprices.com/providers/helimeds?offer=181bzwx"
+    },
+    {
+      "seller": "Tuyo Health",
+      "seller_slug": "tuyo-health",
+      "product": "Tadalafil (generic Cialis)",
+      "medicine": "tadalafil",
+      "kind": "FDA-approved generic",
+      "compounded": false,
+      "strength": null,
+      "form": "tablet",
+      "doses": null,
+      "term_months": 1,
+      "prescription_included": true,
+      "price_per_dose_usd": 4.5,
+      "price_per_month_usd": null,
+      "compared_cost": "from $4.50 a dose",
+      "advertised_price": "from $36/mo",
+      "checked_on": "2026-12-27",
+      "source": "tuyohealth.com/sexual-health",
+      "edmedprices_url": "https://edmedprices.com/providers/tuyo-health?offer=s7cp5f"
+    },
+    {
+      "seller": "Keeps",
+      "seller_slug": "keeps",
+      "product": "Tadalafil (generic Cialis)",
+      "medicine": "tadalafil",
+      "kind": "FDA-approved generic",
+      "compounded": false,
+      "strength": "2.5, 5, 10 or 20 mg",
+      "form": "tablet",
+      "doses": null,
+      "term_months": null,
+      "prescription_included": true,
+      "price_per_dose_usd": 4.8,
+      "price_per_month_usd": null,
+      "compared_cost": "from $4.80 a dose",
+      "advertised_price": "from $4.80 per dose",
+      "checked_on": "2026-12-26",
+      "source": "keeps.com/our-products/tadalafil",
+      "edmedprices_url": "https://edmedprices.com/providers/keeps?offer=5yh0r7"
     },
     {
       "seller": "Strut Health",
@@ -1848,7 +3068,7 @@
       "advertised_price": "$144 every 3 months for 30 doses",
       "checked_on": "2026-12-22",
       "source": "struthealth.com/mens-sexual-health/sildenafil",
-      "edmedprices_url": "https://edmedprices.com/providers/strut-health"
+      "edmedprices_url": "https://edmedprices.com/providers/strut-health?offer=1wnyk8p"
     },
     {
       "seller": "Strut Health",
@@ -1868,7 +3088,27 @@
       "advertised_price": "$144 every 3 months for 30 doses",
       "checked_on": "2026-12-22",
       "source": "struthealth.com/mens-sexual-health/tadalafil",
-      "edmedprices_url": "https://edmedprices.com/providers/strut-health"
+      "edmedprices_url": "https://edmedprices.com/providers/strut-health?offer=f916yo"
+    },
+    {
+      "seller": "Genesis Lifestyle Medicine",
+      "seller_slug": "genesis-lifestyle",
+      "product": "Sildenafil",
+      "medicine": "sildenafil",
+      "kind": "Compounded",
+      "compounded": true,
+      "strength": null,
+      "form": "tablet",
+      "doses": 8,
+      "term_months": 1,
+      "prescription_included": true,
+      "price_per_dose_usd": 4.88,
+      "price_per_month_usd": null,
+      "compared_cost": "from $4.88 a dose",
+      "advertised_price": "from $39/mo for 8 doses",
+      "checked_on": "2026-12-27",
+      "source": "genesislifestyle.com/sildenafil",
+      "edmedprices_url": "https://edmedprices.com/providers/genesis-lifestyle?offer=1g0jqqp"
     },
     {
       "seller": "Surfbound Health",
@@ -1888,7 +3128,7 @@
       "advertised_price": "$59/mo for 12 doses",
       "checked_on": "2026-12-23",
       "source": "surfbound.co/sildenafil",
-      "edmedprices_url": "https://edmedprices.com/providers/surfbound-health"
+      "edmedprices_url": "https://edmedprices.com/providers/surfbound-health?offer=m5bgac"
     },
     {
       "seller": "Surfbound Health",
@@ -1908,7 +3148,7 @@
       "advertised_price": "$59/mo for 12 doses",
       "checked_on": "2026-12-23",
       "source": "surfbound.co/sildenafil",
-      "edmedprices_url": "https://edmedprices.com/providers/surfbound-health"
+      "edmedprices_url": "https://edmedprices.com/providers/surfbound-health?offer=p51sms"
     },
     {
       "seller": "Surfbound Health",
@@ -1928,7 +3168,7 @@
       "advertised_price": "$59/mo for 12 doses",
       "checked_on": "2026-12-23",
       "source": "surfbound.co/tadalafil",
-      "edmedprices_url": "https://edmedprices.com/providers/surfbound-health"
+      "edmedprices_url": "https://edmedprices.com/providers/surfbound-health?offer=hrvsuy"
     },
     {
       "seller": "Affinity Direct",
@@ -1948,7 +3188,7 @@
       "advertised_price": "$50 for 10",
       "checked_on": "2026-12-17",
       "source": "affinitydirect.com/ed/pricing",
-      "edmedprices_url": "https://edmedprices.com/providers/affinity-direct"
+      "edmedprices_url": "https://edmedprices.com/providers/affinity-direct?offer=anjrqg"
     },
     {
       "seller": "Affinity Direct",
@@ -1968,7 +3208,7 @@
       "advertised_price": "$50 for 10",
       "checked_on": "2026-12-17",
       "source": "affinitydirect.com/ed/pricing",
-      "edmedprices_url": "https://edmedprices.com/providers/affinity-direct"
+      "edmedprices_url": "https://edmedprices.com/providers/affinity-direct?offer=1rw9stn"
     },
     {
       "seller": "BlueChew",
@@ -1988,27 +3228,7 @@
       "advertised_price": "$30/mo for 6 doses",
       "checked_on": "2026-12-22",
       "source": "bluechew.com/blogs/lifestyle/bluechew-cost-what-you-need-to-know",
-      "edmedprices_url": "https://edmedprices.com/providers/bluechew"
-    },
-    {
-      "seller": "Henry Meds",
-      "seller_slug": "henry-meds",
-      "product": "Sildenafil 20 mg tablets",
-      "medicine": "sildenafil",
-      "kind": "FDA-approved generic",
-      "compounded": false,
-      "strength": "20 mg",
-      "form": "tablet",
-      "doses": 30,
-      "term_months": 3,
-      "prescription_included": true,
-      "price_per_dose_usd": 5.0,
-      "price_per_month_usd": null,
-      "compared_cost": "about $5 a 20 mg tablet",
-      "advertised_price": "$150 every 3 months for 30 doses",
-      "checked_on": "2026-12-22",
-      "source": "henrymeds.com/legal/programs",
-      "edmedprices_url": "https://edmedprices.com/providers/henry-meds"
+      "edmedprices_url": "https://edmedprices.com/providers/bluechew?offer=1mnlacx"
     },
     {
       "seller": "Henry Meds",
@@ -2028,7 +3248,7 @@
       "advertised_price": "$150 every 3 months for 30 doses",
       "checked_on": "2026-12-22",
       "source": "henrymeds.com/legal/programs",
-      "edmedprices_url": "https://edmedprices.com/providers/henry-meds"
+      "edmedprices_url": "https://edmedprices.com/providers/henry-meds?offer=spx206"
     },
     {
       "seller": "Henry Meds",
@@ -2048,7 +3268,7 @@
       "advertised_price": "$150 every 3 months for 30 doses",
       "checked_on": "2026-12-22",
       "source": "henrymeds.com/legal/programs",
-      "edmedprices_url": "https://edmedprices.com/providers/henry-meds"
+      "edmedprices_url": "https://edmedprices.com/providers/henry-meds?offer=ucd0n4"
     },
     {
       "seller": "Henry Meds",
@@ -2068,7 +3288,7 @@
       "advertised_price": "$150 every 3 months for 30 doses",
       "checked_on": "2026-12-22",
       "source": "henrymeds.com/legal/programs",
-      "edmedprices_url": "https://edmedprices.com/providers/henry-meds"
+      "edmedprices_url": "https://edmedprices.com/providers/henry-meds?offer=10j6q6y"
     },
     {
       "seller": "Henry Meds",
@@ -2088,7 +3308,7 @@
       "advertised_price": "$150 every 3 months for 30 doses",
       "checked_on": "2026-12-22",
       "source": "henrymeds.com/legal/programs",
-      "edmedprices_url": "https://edmedprices.com/providers/henry-meds"
+      "edmedprices_url": "https://edmedprices.com/providers/henry-meds?offer=1nvdxw2"
     },
     {
       "seller": "Henry Meds",
@@ -2108,7 +3328,27 @@
       "advertised_price": "$150 every 3 months for 30 doses",
       "checked_on": "2026-12-22",
       "source": "henrymeds.com/legal/programs",
-      "edmedprices_url": "https://edmedprices.com/providers/henry-meds"
+      "edmedprices_url": "https://edmedprices.com/providers/henry-meds?offer=yns6fu"
+    },
+    {
+      "seller": "Ness",
+      "seller_slug": "ness-healthcare",
+      "product": "Tadalafil (generic Cialis)",
+      "medicine": "tadalafil",
+      "kind": "FDA-approved generic",
+      "compounded": false,
+      "strength": null,
+      "form": "tablet",
+      "doses": 90,
+      "term_months": null,
+      "prescription_included": true,
+      "price_per_dose_usd": 5.0,
+      "price_per_month_usd": null,
+      "compared_cost": "about $5 a dose",
+      "advertised_price": "$450 for 90",
+      "checked_on": "2026-12-27",
+      "source": "nesshealthcare.com/sexual-health-tadalafil",
+      "edmedprices_url": "https://edmedprices.com/providers/ness-healthcare?offer=z8soy1"
     },
     {
       "seller": "PeterMD",
@@ -2128,7 +3368,7 @@
       "advertised_price": "$5 per dose",
       "checked_on": "2026-12-22",
       "source": "getpetermd.com/erectile-dysfunction",
-      "edmedprices_url": "https://edmedprices.com/providers/petermd"
+      "edmedprices_url": "https://edmedprices.com/providers/petermd?offer=ak9qnq"
     },
     {
       "seller": "PeterMD",
@@ -2148,7 +3388,7 @@
       "advertised_price": "$5 per dose",
       "checked_on": "2026-12-22",
       "source": "getpetermd.com/erectile-dysfunction",
-      "edmedprices_url": "https://edmedprices.com/providers/petermd"
+      "edmedprices_url": "https://edmedprices.com/providers/petermd?offer=16wnx30"
     },
     {
       "seller": "Reboost",
@@ -2168,7 +3408,7 @@
       "advertised_price": "from $5 per dose",
       "checked_on": "2026-12-19",
       "source": "reboost.com",
-      "edmedprices_url": "https://edmedprices.com/providers/reboost"
+      "edmedprices_url": "https://edmedprices.com/providers/reboost?offer=1n6l81u"
     },
     {
       "seller": "RedBox Rx",
@@ -2188,7 +3428,7 @@
       "advertised_price": "$100 for 20",
       "checked_on": "2026-12-22",
       "source": "redboxrx.com/treatments/sildenafil",
-      "edmedprices_url": "https://edmedprices.com/providers/redbox-rx"
+      "edmedprices_url": "https://edmedprices.com/providers/redbox-rx?offer=ejjxir"
     },
     {
       "seller": "RedBox Rx",
@@ -2208,7 +3448,67 @@
       "advertised_price": "$100 for 20",
       "checked_on": "2026-12-22",
       "source": "redboxrx.com/treatments/tadalafil",
-      "edmedprices_url": "https://edmedprices.com/providers/redbox-rx"
+      "edmedprices_url": "https://edmedprices.com/providers/redbox-rx?offer=2w7pqu"
+    },
+    {
+      "seller": "TRTBOSS",
+      "seller_slug": "trtboss",
+      "product": "Sildenafil (generic Viagra)",
+      "medicine": "sildenafil",
+      "kind": "FDA-approved generic",
+      "compounded": false,
+      "strength": null,
+      "form": "tablet",
+      "doses": 20,
+      "term_months": null,
+      "prescription_included": true,
+      "price_per_dose_usd": 5.0,
+      "price_per_month_usd": null,
+      "compared_cost": "about $5 a dose",
+      "advertised_price": "$100 for 20",
+      "checked_on": "2026-12-27",
+      "source": "trtboss.com/product/sildenafil",
+      "edmedprices_url": "https://edmedprices.com/providers/trtboss?offer=hqxfi2"
+    },
+    {
+      "seller": "TRTBOSS",
+      "seller_slug": "trtboss",
+      "product": "Tadalafil (generic Cialis)",
+      "medicine": "tadalafil",
+      "kind": "FDA-approved generic",
+      "compounded": false,
+      "strength": null,
+      "form": "tablet",
+      "doses": 20,
+      "term_months": null,
+      "prescription_included": true,
+      "price_per_dose_usd": 5.0,
+      "price_per_month_usd": null,
+      "compared_cost": "about $5 a dose",
+      "advertised_price": "$100 for 20",
+      "checked_on": "2026-12-27",
+      "source": "trtboss.com/product/tadalafil",
+      "edmedprices_url": "https://edmedprices.com/providers/trtboss?offer=1xi6ci9"
+    },
+    {
+      "seller": "Vyta.co",
+      "seller_slug": "vyta",
+      "product": "Tadalafil (generic Cialis)",
+      "medicine": "tadalafil",
+      "kind": "FDA-approved generic",
+      "compounded": false,
+      "strength": "20 mg",
+      "form": "tablet",
+      "doses": 8,
+      "term_months": null,
+      "prescription_included": true,
+      "price_per_dose_usd": 5.0,
+      "price_per_month_usd": null,
+      "compared_cost": "$5 a dose",
+      "advertised_price": "$40 for 8",
+      "checked_on": "2026-12-27",
+      "source": "vyta.co/erectile-dysfunction-treatment",
+      "edmedprices_url": "https://edmedprices.com/providers/vyta?offer=1fuw3u1"
     },
     {
       "seller": "HealthRX",
@@ -2228,7 +3528,7 @@
       "advertised_price": "$72/mo on the 3-month plan, 14 doses a month",
       "checked_on": "2026-12-24",
       "source": "healthrx.com/products/sildenafil",
-      "edmedprices_url": "https://edmedprices.com/providers/healthrx"
+      "edmedprices_url": "https://edmedprices.com/providers/healthrx?offer=ce2l8r"
     },
     {
       "seller": "HealthRX",
@@ -2248,7 +3548,47 @@
       "advertised_price": "$72/mo on the 3-month plan, 14 doses a month",
       "checked_on": "2026-12-24",
       "source": "healthrx.com/products/sildenafil",
-      "edmedprices_url": "https://edmedprices.com/providers/healthrx"
+      "edmedprices_url": "https://edmedprices.com/providers/healthrx?offer=1w1wv5x"
+    },
+    {
+      "seller": "Factor Health MD",
+      "seller_slug": "factor-health-md",
+      "product": "Sildenafil (generic Viagra)",
+      "medicine": "sildenafil",
+      "kind": "FDA-approved generic",
+      "compounded": false,
+      "strength": "25 mg",
+      "form": "tablet",
+      "doses": 15,
+      "term_months": 1,
+      "prescription_included": true,
+      "price_per_dose_usd": 5.27,
+      "price_per_month_usd": null,
+      "compared_cost": "from $5.27 a dose",
+      "advertised_price": "from $79/mo for 15 doses",
+      "checked_on": "2026-12-27",
+      "source": "factorhealthmd.com/erectile-dysfunction",
+      "edmedprices_url": "https://edmedprices.com/providers/factor-health-md?offer=yu4z9d"
+    },
+    {
+      "seller": "VERO",
+      "seller_slug": "vero",
+      "product": "Sildenafil oral tablet",
+      "medicine": "sildenafil",
+      "kind": "Compounded",
+      "compounded": true,
+      "strength": null,
+      "form": "tablet",
+      "doses": 20,
+      "term_months": 1,
+      "prescription_included": true,
+      "price_per_dose_usd": 5.5,
+      "price_per_month_usd": null,
+      "compared_cost": "$5.50 a dose",
+      "advertised_price": "$110/mo for 20 doses",
+      "checked_on": "2026-12-27",
+      "source": "verostrong.com/sildenafil",
+      "edmedprices_url": "https://edmedprices.com/providers/vero?offer=sx7beo"
     },
     {
       "seller": "HealthRX",
@@ -2268,7 +3608,7 @@
       "advertised_price": "$56/mo on the 3-month plan, 10 doses a month",
       "checked_on": "2026-12-24",
       "source": "healthrx.com/products/sildenafil",
-      "edmedprices_url": "https://edmedprices.com/providers/healthrx"
+      "edmedprices_url": "https://edmedprices.com/providers/healthrx?offer=1h7ui48"
     },
     {
       "seller": "HealthRX",
@@ -2288,7 +3628,7 @@
       "advertised_price": "$56/mo on the 3-month plan, 10 doses a month",
       "checked_on": "2026-12-24",
       "source": "healthrx.com/products/sildenafil",
-      "edmedprices_url": "https://edmedprices.com/providers/healthrx"
+      "edmedprices_url": "https://edmedprices.com/providers/healthrx?offer=1bbg47e"
     },
     {
       "seller": "HealthRX",
@@ -2308,7 +3648,7 @@
       "advertised_price": "$80/mo for 14 doses",
       "checked_on": "2026-12-24",
       "source": "healthrx.com/products/sildenafil",
-      "edmedprices_url": "https://edmedprices.com/providers/healthrx"
+      "edmedprices_url": "https://edmedprices.com/providers/healthrx?offer=4fqbp2"
     },
     {
       "seller": "HealthRX",
@@ -2328,7 +3668,7 @@
       "advertised_price": "$80/mo for 14 doses",
       "checked_on": "2026-12-24",
       "source": "healthrx.com/products/sildenafil",
-      "edmedprices_url": "https://edmedprices.com/providers/healthrx"
+      "edmedprices_url": "https://edmedprices.com/providers/healthrx?offer=oli85w"
     },
     {
       "seller": "HealthRX",
@@ -2348,7 +3688,7 @@
       "advertised_price": "$80/mo on the 3-month plan, 14 doses a month",
       "checked_on": "2026-12-24",
       "source": "healthrx.com/products/tadalafil",
-      "edmedprices_url": "https://edmedprices.com/providers/healthrx"
+      "edmedprices_url": "https://edmedprices.com/providers/healthrx?offer=1ew8mhu"
     },
     {
       "seller": "HealthRX",
@@ -2368,7 +3708,7 @@
       "advertised_price": "$80/mo on the 3-month plan, 14 doses a month",
       "checked_on": "2026-12-24",
       "source": "healthrx.com/products/tadalafil",
-      "edmedprices_url": "https://edmedprices.com/providers/healthrx"
+      "edmedprices_url": "https://edmedprices.com/providers/healthrx?offer=v92vl2"
     },
     {
       "seller": "Vitals Vault",
@@ -2388,7 +3728,27 @@
       "advertised_price": "$209 every 90 days",
       "checked_on": "2026-12-19",
       "source": "vitalsvault.com/treatments/mens-sildenafil",
-      "edmedprices_url": "https://edmedprices.com/providers/vitals-vault"
+      "edmedprices_url": "https://edmedprices.com/providers/vitals-vault?offer=11udlo5"
+    },
+    {
+      "seller": "FormBlends",
+      "seller_slug": "formblends",
+      "product": "Sildenafil 50mg oral tablet",
+      "medicine": "sildenafil",
+      "kind": "Compounded",
+      "compounded": true,
+      "strength": "50 mg",
+      "form": "tablet",
+      "doses": 10,
+      "term_months": 1,
+      "prescription_included": true,
+      "price_per_dose_usd": 6.0,
+      "price_per_month_usd": null,
+      "compared_cost": "$6 a dose",
+      "advertised_price": "$62/mo for 10 doses",
+      "checked_on": "2026-12-27",
+      "source": "formblends.com/products/sildenafil-ed",
+      "edmedprices_url": "https://edmedprices.com/providers/formblends?offer=o3u20z"
     },
     {
       "seller": "ProvnRx",
@@ -2408,7 +3768,47 @@
       "advertised_price": "$48/mo for 8 doses",
       "checked_on": "2026-12-24",
       "source": "provnrx.com/tadalafil-22-mg-odt",
-      "edmedprices_url": "https://edmedprices.com/providers/provnrx"
+      "edmedprices_url": "https://edmedprices.com/providers/provnrx?offer=6v008b"
+    },
+    {
+      "seller": "Remote Pharmacy",
+      "seller_slug": "remote-pharmacy",
+      "product": "Sildenafil (generic Viagra)",
+      "medicine": "sildenafil",
+      "kind": "FDA-approved generic",
+      "compounded": false,
+      "strength": null,
+      "form": "tablet",
+      "doses": null,
+      "term_months": null,
+      "prescription_included": true,
+      "price_per_dose_usd": 6.0,
+      "price_per_month_usd": null,
+      "compared_cost": "from $6 a dose",
+      "advertised_price": "from $6 per dose",
+      "checked_on": "2026-12-27",
+      "source": "remotepharmacy.com",
+      "edmedprices_url": "https://edmedprices.com/providers/remote-pharmacy?offer=csl5hn"
+    },
+    {
+      "seller": "Remote Pharmacy",
+      "seller_slug": "remote-pharmacy",
+      "product": "Tadalafil (generic Cialis)",
+      "medicine": "tadalafil",
+      "kind": "FDA-approved generic",
+      "compounded": false,
+      "strength": null,
+      "form": "tablet",
+      "doses": null,
+      "term_months": null,
+      "prescription_included": true,
+      "price_per_dose_usd": 6.0,
+      "price_per_month_usd": null,
+      "compared_cost": "from $6 a dose",
+      "advertised_price": "from $6 per dose",
+      "checked_on": "2026-12-27",
+      "source": "remotepharmacy.com",
+      "edmedprices_url": "https://edmedprices.com/providers/remote-pharmacy?offer=lxwsa4"
     },
     {
       "seller": "Rex MD",
@@ -2428,7 +3828,7 @@
       "advertised_price": "from $6 per dose",
       "checked_on": "2026-12-22",
       "source": "rexmd.com/our-medications/erectile-dysfunction/generic-viagra-sildenafil",
-      "edmedprices_url": "https://edmedprices.com/providers/rexmd"
+      "edmedprices_url": "https://edmedprices.com/providers/rexmd?offer=pv5qak"
     },
     {
       "seller": "Ro",
@@ -2448,7 +3848,7 @@
       "advertised_price": "$6 per dose",
       "checked_on": "2026-12-22",
       "source": "ro.co/lp/ed-pricing/a",
-      "edmedprices_url": "https://edmedprices.com/providers/ro"
+      "edmedprices_url": "https://edmedprices.com/providers/ro?offer=4ey5h1"
     },
     {
       "seller": "Strut Health",
@@ -2468,7 +3868,7 @@
       "advertised_price": "$60/mo for 10 doses",
       "checked_on": "2026-12-22",
       "source": "struthealth.com/mens-sexual-health/tadalafil",
-      "edmedprices_url": "https://edmedprices.com/providers/strut-health"
+      "edmedprices_url": "https://edmedprices.com/providers/strut-health?offer=1culyv5"
     },
     {
       "seller": "HealthRX",
@@ -2488,7 +3888,7 @@
       "advertised_price": "$62/mo for 10 doses",
       "checked_on": "2026-12-24",
       "source": "healthrx.com/products/sildenafil",
-      "edmedprices_url": "https://edmedprices.com/providers/healthrx"
+      "edmedprices_url": "https://edmedprices.com/providers/healthrx?offer=19i95du"
     },
     {
       "seller": "HealthRX",
@@ -2508,7 +3908,27 @@
       "advertised_price": "$62/mo for 10 doses",
       "checked_on": "2026-12-24",
       "source": "healthrx.com/products/sildenafil",
-      "edmedprices_url": "https://edmedprices.com/providers/healthrx"
+      "edmedprices_url": "https://edmedprices.com/providers/healthrx?offer=12exwew"
+    },
+    {
+      "seller": "CAPO Health",
+      "seller_slug": "capo-health",
+      "product": "Tadalafil 10 mg",
+      "medicine": "tadalafil",
+      "kind": "FDA-approved generic",
+      "compounded": false,
+      "strength": "10 mg",
+      "form": "tablet",
+      "doses": 20,
+      "term_months": 1,
+      "prescription_included": true,
+      "price_per_dose_usd": 6.25,
+      "price_per_month_usd": null,
+      "compared_cost": "about $6.25 a dose",
+      "advertised_price": "$125/mo for 20 doses",
+      "checked_on": "2026-12-27",
+      "source": "capohealth.com/tadalafil",
+      "edmedprices_url": "https://edmedprices.com/providers/capo-health?offer=161qi8a"
     },
     {
       "seller": "HealthRX",
@@ -2528,7 +3948,7 @@
       "advertised_price": "$89/mo for 14 doses",
       "checked_on": "2026-12-24",
       "source": "healthrx.com/products/tadalafil",
-      "edmedprices_url": "https://edmedprices.com/providers/healthrx"
+      "edmedprices_url": "https://edmedprices.com/providers/healthrx?offer=w26puj"
     },
     {
       "seller": "HealthRX",
@@ -2548,7 +3968,7 @@
       "advertised_price": "$89/mo for 14 doses",
       "checked_on": "2026-12-24",
       "source": "healthrx.com/products/tadalafil",
-      "edmedprices_url": "https://edmedprices.com/providers/healthrx"
+      "edmedprices_url": "https://edmedprices.com/providers/healthrx?offer=fbf51h"
     },
     {
       "seller": "HealthRX",
@@ -2568,7 +3988,7 @@
       "advertised_price": "$64/mo on the 3-month plan, 10 doses a month",
       "checked_on": "2026-12-24",
       "source": "healthrx.com/products/tadalafil",
-      "edmedprices_url": "https://edmedprices.com/providers/healthrx"
+      "edmedprices_url": "https://edmedprices.com/providers/healthrx?offer=1xz92rl"
     },
     {
       "seller": "HealthRX",
@@ -2588,7 +4008,7 @@
       "advertised_price": "$64/mo on the 3-month plan, 10 doses a month",
       "checked_on": "2026-12-24",
       "source": "healthrx.com/products/tadalafil",
-      "edmedprices_url": "https://edmedprices.com/providers/healthrx"
+      "edmedprices_url": "https://edmedprices.com/providers/healthrx?offer=1no9x5x"
     },
     {
       "seller": "HealthRX",
@@ -2608,7 +4028,7 @@
       "advertised_price": "$39/mo on the 3-month plan, 6 doses a month",
       "checked_on": "2026-12-24",
       "source": "healthrx.com/products/sildenafil",
-      "edmedprices_url": "https://edmedprices.com/providers/healthrx"
+      "edmedprices_url": "https://edmedprices.com/providers/healthrx?offer=1gdr8y7"
     },
     {
       "seller": "HealthRX",
@@ -2628,7 +4048,7 @@
       "advertised_price": "$39/mo on the 3-month plan, 6 doses a month",
       "checked_on": "2026-12-24",
       "source": "healthrx.com/products/sildenafil",
-      "edmedprices_url": "https://edmedprices.com/providers/healthrx"
+      "edmedprices_url": "https://edmedprices.com/providers/healthrx?offer=6t5okh"
     },
     {
       "seller": "Surfbound Health",
@@ -2648,7 +4068,7 @@
       "advertised_price": "$39/mo for 6 doses",
       "checked_on": "2026-12-23",
       "source": "surfbound.co/sildenafil",
-      "edmedprices_url": "https://edmedprices.com/providers/surfbound-health"
+      "edmedprices_url": "https://edmedprices.com/providers/surfbound-health?offer=18b8jgh"
     },
     {
       "seller": "Surfbound Health",
@@ -2668,7 +4088,7 @@
       "advertised_price": "$39/mo for 6 doses",
       "checked_on": "2026-12-23",
       "source": "surfbound.co/sildenafil",
-      "edmedprices_url": "https://edmedprices.com/providers/surfbound-health"
+      "edmedprices_url": "https://edmedprices.com/providers/surfbound-health?offer=f4nrkz"
     },
     {
       "seller": "Surfbound Health",
@@ -2688,7 +4108,47 @@
       "advertised_price": "$39/mo for 6 doses",
       "checked_on": "2026-12-23",
       "source": "surfbound.co/tadalafil",
-      "edmedprices_url": "https://edmedprices.com/providers/surfbound-health"
+      "edmedprices_url": "https://edmedprices.com/providers/surfbound-health?offer=17t9ncx"
+    },
+    {
+      "seller": "Ness",
+      "seller_slug": "ness-healthcare",
+      "product": "Tadalafil (generic Cialis)",
+      "medicine": "tadalafil",
+      "kind": "FDA-approved generic",
+      "compounded": false,
+      "strength": null,
+      "form": "tablet",
+      "doses": 30,
+      "term_months": null,
+      "prescription_included": true,
+      "price_per_dose_usd": 6.67,
+      "price_per_month_usd": null,
+      "compared_cost": "about $6.67 a dose",
+      "advertised_price": "$200 for 30",
+      "checked_on": "2026-12-27",
+      "source": "nesshealthcare.com/sexual-health-tadalafil",
+      "edmedprices_url": "https://edmedprices.com/providers/ness-healthcare?offer=14o99rx"
+    },
+    {
+      "seller": "CAPO Health",
+      "seller_slug": "capo-health",
+      "product": "Tadalafil 10 mg, one-time order",
+      "medicine": "tadalafil",
+      "kind": "FDA-approved generic",
+      "compounded": false,
+      "strength": "10 mg",
+      "form": "tablet",
+      "doses": 20,
+      "term_months": null,
+      "prescription_included": true,
+      "price_per_dose_usd": 6.75,
+      "price_per_month_usd": null,
+      "compared_cost": "about $6.75 a dose",
+      "advertised_price": "$135 for 20",
+      "checked_on": "2026-12-27",
+      "source": "capohealth.com/tadalafil",
+      "edmedprices_url": "https://edmedprices.com/providers/capo-health?offer=118ntyg"
     },
     {
       "seller": "Rx.com",
@@ -2708,7 +4168,7 @@
       "advertised_price": "$69/mo for 10 doses",
       "checked_on": "2026-12-24",
       "source": "rx.com/drug/sildenafil-citrate",
-      "edmedprices_url": "https://edmedprices.com/providers/rx-com"
+      "edmedprices_url": "https://edmedprices.com/providers/rx-com?offer=rddcko"
     },
     {
       "seller": "Rx.com",
@@ -2728,7 +4188,7 @@
       "advertised_price": "$69/mo for 10 doses",
       "checked_on": "2026-12-24",
       "source": "rx.com/drug/sildenafil-citrate",
-      "edmedprices_url": "https://edmedprices.com/providers/rx-com"
+      "edmedprices_url": "https://edmedprices.com/providers/rx-com?offer=144y5q"
     },
     {
       "seller": "Rx.com",
@@ -2748,7 +4208,7 @@
       "advertised_price": "$69/mo for 10 doses",
       "checked_on": "2026-12-24",
       "source": "rx.com/drug/tadalafil",
-      "edmedprices_url": "https://edmedprices.com/providers/rx-com"
+      "edmedprices_url": "https://edmedprices.com/providers/rx-com?offer=11djgn6"
     },
     {
       "seller": "Rx.com",
@@ -2768,7 +4228,47 @@
       "advertised_price": "$69/mo for 10 doses",
       "checked_on": "2026-12-24",
       "source": "rx.com/drug/tadalafil",
-      "edmedprices_url": "https://edmedprices.com/providers/rx-com"
+      "edmedprices_url": "https://edmedprices.com/providers/rx-com?offer=1io536y"
+    },
+    {
+      "seller": "FormBlends",
+      "seller_slug": "formblends",
+      "product": "Tadalafil 10mg oral tablet",
+      "medicine": "tadalafil",
+      "kind": "Compounded",
+      "compounded": true,
+      "strength": "10 mg",
+      "form": "tablet",
+      "doses": 10,
+      "term_months": 1,
+      "prescription_included": true,
+      "price_per_dose_usd": 7.0,
+      "price_per_month_usd": null,
+      "compared_cost": "$7 a dose",
+      "advertised_price": "$71/mo for 10 doses",
+      "checked_on": "2026-12-27",
+      "source": "formblends.com/products/tadalafil-ed",
+      "edmedprices_url": "https://edmedprices.com/providers/formblends?offer=17o8fr6"
+    },
+    {
+      "seller": "FormBlends",
+      "seller_slug": "formblends",
+      "product": "Sildenafil oral tablet",
+      "medicine": "sildenafil",
+      "kind": "Compounded",
+      "compounded": true,
+      "strength": null,
+      "form": "tablet",
+      "doses": 6,
+      "term_months": 1,
+      "prescription_included": true,
+      "price_per_dose_usd": 7.0,
+      "price_per_month_usd": null,
+      "compared_cost": "$7 a dose",
+      "advertised_price": "$44/mo for 6 doses",
+      "checked_on": "2026-12-27",
+      "source": "formblends.com/products/sildenafil-ed",
+      "edmedprices_url": "https://edmedprices.com/providers/formblends?offer=x9y4dx"
     },
     {
       "seller": "Nu Image Medical",
@@ -2788,7 +4288,7 @@
       "advertised_price": "$70/mo for 10 doses",
       "checked_on": "2026-12-18",
       "source": "nuimage.com/pricing",
-      "edmedprices_url": "https://edmedprices.com/providers/nu-image-medical"
+      "edmedprices_url": "https://edmedprices.com/providers/nu-image-medical?offer=1gm21na"
     },
     {
       "seller": "Nu Image Medical",
@@ -2808,7 +4308,7 @@
       "advertised_price": "$70/mo for 10 doses",
       "checked_on": "2026-12-18",
       "source": "nuimage.com/pricing",
-      "edmedprices_url": "https://edmedprices.com/providers/nu-image-medical"
+      "edmedprices_url": "https://edmedprices.com/providers/nu-image-medical?offer=149xibu"
     },
     {
       "seller": "Nu Image Medical",
@@ -2828,7 +4328,7 @@
       "advertised_price": "$70/mo for 10 doses",
       "checked_on": "2026-12-18",
       "source": "nuimage.com/pricing",
-      "edmedprices_url": "https://edmedprices.com/providers/nu-image-medical"
+      "edmedprices_url": "https://edmedprices.com/providers/nu-image-medical?offer=1umzc3m"
     },
     {
       "seller": "HealthRX",
@@ -2848,7 +4348,7 @@
       "advertised_price": "$71/mo for 10 doses",
       "checked_on": "2026-12-24",
       "source": "healthrx.com/products/tadalafil",
-      "edmedprices_url": "https://edmedprices.com/providers/healthrx"
+      "edmedprices_url": "https://edmedprices.com/providers/healthrx?offer=175sbp4"
     },
     {
       "seller": "HealthRX",
@@ -2868,7 +4368,7 @@
       "advertised_price": "$71/mo for 10 doses",
       "checked_on": "2026-12-24",
       "source": "healthrx.com/products/tadalafil",
-      "edmedprices_url": "https://edmedprices.com/providers/healthrx"
+      "edmedprices_url": "https://edmedprices.com/providers/healthrx?offer=mk7gv2"
     },
     {
       "seller": "HealthRX",
@@ -2888,7 +4388,7 @@
       "advertised_price": "$44/mo for 6 doses",
       "checked_on": "2026-12-24",
       "source": "healthrx.com/products/sildenafil",
-      "edmedprices_url": "https://edmedprices.com/providers/healthrx"
+      "edmedprices_url": "https://edmedprices.com/providers/healthrx?offer=1osskqc"
     },
     {
       "seller": "HealthRX",
@@ -2908,7 +4408,7 @@
       "advertised_price": "$44/mo for 6 doses",
       "checked_on": "2026-12-24",
       "source": "healthrx.com/products/sildenafil",
-      "edmedprices_url": "https://edmedprices.com/providers/healthrx"
+      "edmedprices_url": "https://edmedprices.com/providers/healthrx?offer=1mtd9ma"
     },
     {
       "seller": "Blink Health",
@@ -2928,7 +4428,7 @@
       "advertised_price": "$74.90 for 10",
       "checked_on": "2026-12-22",
       "source": "blinkhealth.com/tadalafil",
-      "edmedprices_url": "https://edmedprices.com/providers/blink-health"
+      "edmedprices_url": "https://edmedprices.com/providers/blink-health?offer=12ols2r"
     },
     {
       "seller": "BlueChew",
@@ -2948,7 +4448,47 @@
       "advertised_price": "$30/mo for 4 doses",
       "checked_on": "2026-12-22",
       "source": "bluechew.com/blogs/lifestyle/bluechew-cost-what-you-need-to-know",
-      "edmedprices_url": "https://edmedprices.com/providers/bluechew"
+      "edmedprices_url": "https://edmedprices.com/providers/bluechew?offer=19qplby"
+    },
+    {
+      "seller": "You4You",
+      "seller_slug": "you4youhealth",
+      "product": "Sildenafil (generic Viagra)",
+      "medicine": "sildenafil",
+      "kind": "FDA-approved generic",
+      "compounded": false,
+      "strength": null,
+      "form": "tablet",
+      "doses": 16,
+      "term_months": null,
+      "prescription_included": true,
+      "price_per_dose_usd": 7.81,
+      "price_per_month_usd": null,
+      "compared_cost": "about $7.81 a dose",
+      "advertised_price": "$125 for 16",
+      "checked_on": "2026-12-27",
+      "source": "you4youhealth.com/sildenafil",
+      "edmedprices_url": "https://edmedprices.com/providers/you4youhealth?offer=1sza8yp"
+    },
+    {
+      "seller": "Good Life Meds",
+      "seller_slug": "good-life-meds",
+      "product": "Tadalafil 10 mg as needed",
+      "medicine": "tadalafil",
+      "kind": "FDA-approved generic",
+      "compounded": false,
+      "strength": "10 mg",
+      "form": "tablet",
+      "doses": 30,
+      "term_months": null,
+      "prescription_included": true,
+      "price_per_dose_usd": 8.0,
+      "price_per_month_usd": null,
+      "compared_cost": "about $8 a dose",
+      "advertised_price": "$240 for 30",
+      "checked_on": "2026-12-27",
+      "source": "goodlifemeds.com/products/tidalafil-generic-cialis",
+      "edmedprices_url": "https://edmedprices.com/providers/good-life-meds?offer=10xuy81"
     },
     {
       "seller": "HealthRX",
@@ -2968,7 +4508,7 @@
       "advertised_price": "$48/mo on the 3-month plan, 6 doses a month",
       "checked_on": "2026-12-24",
       "source": "healthrx.com/products/tadalafil",
-      "edmedprices_url": "https://edmedprices.com/providers/healthrx"
+      "edmedprices_url": "https://edmedprices.com/providers/healthrx?offer=mkmsuq"
     },
     {
       "seller": "HealthRX",
@@ -2988,7 +4528,47 @@
       "advertised_price": "$48/mo on the 3-month plan, 6 doses a month",
       "checked_on": "2026-12-24",
       "source": "healthrx.com/products/tadalafil",
-      "edmedprices_url": "https://edmedprices.com/providers/healthrx"
+      "edmedprices_url": "https://edmedprices.com/providers/healthrx?offer=32e9mm"
+    },
+    {
+      "seller": "MedLeanRx",
+      "seller_slug": "medleanrx",
+      "product": "Rapid sildenafil (generic Viagra)",
+      "medicine": "sildenafil",
+      "kind": "FDA-approved generic",
+      "compounded": false,
+      "strength": null,
+      "form": "tablet",
+      "doses": null,
+      "term_months": 3,
+      "prescription_included": true,
+      "price_per_dose_usd": 8.0,
+      "price_per_month_usd": null,
+      "compared_cost": "from $8 a dose",
+      "advertised_price": "from $49 every 3 months",
+      "checked_on": "2026-12-27",
+      "source": "medleanrx.com/treatments/erectile-dysfunction",
+      "edmedprices_url": "https://edmedprices.com/providers/medleanrx?offer=42pa90"
+    },
+    {
+      "seller": "Ness",
+      "seller_slug": "ness-healthcare",
+      "product": "Tadalafil (generic Cialis)",
+      "medicine": "tadalafil",
+      "kind": "FDA-approved generic",
+      "compounded": false,
+      "strength": null,
+      "form": "tablet",
+      "doses": 20,
+      "term_months": null,
+      "prescription_included": true,
+      "price_per_dose_usd": 8.0,
+      "price_per_month_usd": null,
+      "compared_cost": "about $8 a dose",
+      "advertised_price": "$160 for 20",
+      "checked_on": "2026-12-27",
+      "source": "nesshealthcare.com/sexual-health-tadalafil",
+      "edmedprices_url": "https://edmedprices.com/providers/ness-healthcare?offer=1rer293"
     },
     {
       "seller": "Nu Image Medical",
@@ -3008,7 +4588,7 @@
       "advertised_price": "$80/mo for 10 doses",
       "checked_on": "2026-12-18",
       "source": "nuimage.com/pricing",
-      "edmedprices_url": "https://edmedprices.com/providers/nu-image-medical"
+      "edmedprices_url": "https://edmedprices.com/providers/nu-image-medical?offer=1r1dnjp"
     },
     {
       "seller": "Nu Image Medical",
@@ -3028,7 +4608,7 @@
       "advertised_price": "$80/mo for 10 doses",
       "checked_on": "2026-12-18",
       "source": "nuimage.com/pricing",
-      "edmedprices_url": "https://edmedprices.com/providers/nu-image-medical"
+      "edmedprices_url": "https://edmedprices.com/providers/nu-image-medical?offer=17xd1v1"
     },
     {
       "seller": "Nu Image Medical",
@@ -3048,7 +4628,7 @@
       "advertised_price": "$80/mo for 10 doses",
       "checked_on": "2026-12-18",
       "source": "nuimage.com/pricing",
-      "edmedprices_url": "https://edmedprices.com/providers/nu-image-medical"
+      "edmedprices_url": "https://edmedprices.com/providers/nu-image-medical?offer=1hg87vh"
     },
     {
       "seller": "Blink Health",
@@ -3068,7 +4648,7 @@
       "advertised_price": "$83.25 for 10",
       "checked_on": "2026-12-22",
       "source": "blinkhealth.com/tadalafil",
-      "edmedprices_url": "https://edmedprices.com/providers/blink-health"
+      "edmedprices_url": "https://edmedprices.com/providers/blink-health?offer=18pupce"
     },
     {
       "seller": "Big Ed's Meds",
@@ -3088,7 +4668,7 @@
       "advertised_price": "$153 every 3 months for 18 doses",
       "checked_on": "2026-12-21",
       "source": "bigedsmeds.com/erectile-dysfunction",
-      "edmedprices_url": "https://edmedprices.com/providers/bigedsmeds"
+      "edmedprices_url": "https://edmedprices.com/providers/bigedsmeds?offer=1ozzzfx"
     },
     {
       "seller": "Big Ed's Meds",
@@ -3108,7 +4688,7 @@
       "advertised_price": "$153 every 3 months for 18 doses",
       "checked_on": "2026-12-21",
       "source": "bigedsmeds.com/erectile-dysfunction",
-      "edmedprices_url": "https://edmedprices.com/providers/bigedsmeds"
+      "edmedprices_url": "https://edmedprices.com/providers/bigedsmeds?offer=1klxgj3"
     },
     {
       "seller": "HealthRX",
@@ -3128,7 +4708,7 @@
       "advertised_price": "$53/mo for 6 doses",
       "checked_on": "2026-12-24",
       "source": "healthrx.com/products/tadalafil",
-      "edmedprices_url": "https://edmedprices.com/providers/healthrx"
+      "edmedprices_url": "https://edmedprices.com/providers/healthrx?offer=jrfptm"
     },
     {
       "seller": "HealthRX",
@@ -3148,7 +4728,7 @@
       "advertised_price": "$53/mo for 6 doses",
       "checked_on": "2026-12-24",
       "source": "healthrx.com/products/tadalafil",
-      "edmedprices_url": "https://edmedprices.com/providers/healthrx"
+      "edmedprices_url": "https://edmedprices.com/providers/healthrx?offer=1afrlw8"
     },
     {
       "seller": "MangoRx",
@@ -3168,7 +4748,7 @@
       "advertised_price": "$159.30/mo for 18 doses",
       "checked_on": "2026-12-23",
       "source": "mangorx.com/products/sildenafil",
-      "edmedprices_url": "https://edmedprices.com/providers/mangorx"
+      "edmedprices_url": "https://edmedprices.com/providers/mangorx?offer=41frdx"
     },
     {
       "seller": "MangoRx",
@@ -3188,7 +4768,67 @@
       "advertised_price": "$159.30/mo for 18 doses",
       "checked_on": "2026-12-23",
       "source": "mangorx.com/products/tadalafil",
-      "edmedprices_url": "https://edmedprices.com/providers/mangorx"
+      "edmedprices_url": "https://edmedprices.com/providers/mangorx?offer=requs2"
+    },
+    {
+      "seller": "FormBlends",
+      "seller_slug": "formblends",
+      "product": "Tadalafil oral tablet",
+      "medicine": "tadalafil",
+      "kind": "Compounded",
+      "compounded": true,
+      "strength": null,
+      "form": "tablet",
+      "doses": 6,
+      "term_months": 1,
+      "prescription_included": true,
+      "price_per_dose_usd": 9.0,
+      "price_per_month_usd": null,
+      "compared_cost": "$9 a dose",
+      "advertised_price": "$53/mo for 6 doses",
+      "checked_on": "2026-12-27",
+      "source": "formblends.com/products/tadalafil-ed",
+      "edmedprices_url": "https://edmedprices.com/providers/formblends?offer=18j4hv9"
+    },
+    {
+      "seller": "TRTBOSS",
+      "seller_slug": "trtboss",
+      "product": "Sildenafil (generic Viagra)",
+      "medicine": "sildenafil",
+      "kind": "FDA-approved generic",
+      "compounded": false,
+      "strength": null,
+      "form": "tablet",
+      "doses": 10,
+      "term_months": null,
+      "prescription_included": true,
+      "price_per_dose_usd": 9.0,
+      "price_per_month_usd": null,
+      "compared_cost": "about $9 a dose",
+      "advertised_price": "$90 for 10",
+      "checked_on": "2026-12-27",
+      "source": "trtboss.com/product/sildenafil",
+      "edmedprices_url": "https://edmedprices.com/providers/trtboss?offer=1ccm8rg"
+    },
+    {
+      "seller": "TRTBOSS",
+      "seller_slug": "trtboss",
+      "product": "Tadalafil (generic Cialis)",
+      "medicine": "tadalafil",
+      "kind": "FDA-approved generic",
+      "compounded": false,
+      "strength": null,
+      "form": "tablet",
+      "doses": 10,
+      "term_months": null,
+      "prescription_included": true,
+      "price_per_dose_usd": 9.0,
+      "price_per_month_usd": null,
+      "compared_cost": "about $9 a dose",
+      "advertised_price": "$90 for 10",
+      "checked_on": "2026-12-27",
+      "source": "trtboss.com/product/tadalafil",
+      "edmedprices_url": "https://edmedprices.com/providers/trtboss?offer=96e12b"
     },
     {
       "seller": "Blink Health",
@@ -3208,7 +4848,27 @@
       "advertised_price": "$90.90 for 10",
       "checked_on": "2026-12-22",
       "source": "blinkhealth.com/tadalafil",
-      "edmedprices_url": "https://edmedprices.com/providers/blink-health"
+      "edmedprices_url": "https://edmedprices.com/providers/blink-health?offer=1xrz728"
+    },
+    {
+      "seller": "VERO",
+      "seller_slug": "vero",
+      "product": "Tadalafil orally disintegrating tablet",
+      "medicine": "tadalafil",
+      "kind": "Compounded",
+      "compounded": true,
+      "strength": null,
+      "form": "tablet",
+      "doses": 12,
+      "term_months": 1,
+      "prescription_included": true,
+      "price_per_dose_usd": 9.17,
+      "price_per_month_usd": null,
+      "compared_cost": "$9.17 a dose",
+      "advertised_price": "$110/mo for 12 doses",
+      "checked_on": "2026-12-27",
+      "source": "verostrong.com/tadalafil",
+      "edmedprices_url": "https://edmedprices.com/providers/vero?offer=1h0rrns"
     },
     {
       "seller": "MangoRx",
@@ -3228,7 +4888,7 @@
       "advertised_price": "$112.10/mo for 12 doses",
       "checked_on": "2026-12-23",
       "source": "mangorx.com/products/sildenafil",
-      "edmedprices_url": "https://edmedprices.com/providers/mangorx"
+      "edmedprices_url": "https://edmedprices.com/providers/mangorx?offer=hdutnk"
     },
     {
       "seller": "MangoRx",
@@ -3248,7 +4908,47 @@
       "advertised_price": "$112.10/mo for 12 doses",
       "checked_on": "2026-12-23",
       "source": "mangorx.com/products/tadalafil",
-      "edmedprices_url": "https://edmedprices.com/providers/mangorx"
+      "edmedprices_url": "https://edmedprices.com/providers/mangorx?offer=temenj"
+    },
+    {
+      "seller": "Pallas Health",
+      "seller_slug": "pallas-health",
+      "product": "Sildenafil orally dissolving tablet",
+      "medicine": "sildenafil",
+      "kind": "Compounded",
+      "compounded": true,
+      "strength": "100 mg",
+      "form": "tablet",
+      "doses": 6,
+      "term_months": 1,
+      "prescription_included": true,
+      "price_per_dose_usd": 9.5,
+      "price_per_month_usd": null,
+      "compared_cost": "about $9.50 a dose",
+      "advertised_price": "$57/mo for 6 doses",
+      "checked_on": "2026-12-27",
+      "source": "pallashealth.co/treatments/sildenafil",
+      "edmedprices_url": "https://edmedprices.com/providers/pallas-health?offer=4c1qfk"
+    },
+    {
+      "seller": "Pallas Health",
+      "seller_slug": "pallas-health",
+      "product": "Tadalafil orally dissolving tablet",
+      "medicine": "tadalafil",
+      "kind": "Compounded",
+      "compounded": true,
+      "strength": "20 mg",
+      "form": "tablet",
+      "doses": 6,
+      "term_months": 1,
+      "prescription_included": true,
+      "price_per_dose_usd": 9.5,
+      "price_per_month_usd": null,
+      "compared_cost": "about $9.50 a dose",
+      "advertised_price": "$57/mo for 6 doses",
+      "checked_on": "2026-12-27",
+      "source": "pallashealth.co/treatments/tadalafil",
+      "edmedprices_url": "https://edmedprices.com/providers/pallas-health?offer=jplk61"
     },
     {
       "seller": "Strut Health",
@@ -3268,7 +4968,7 @@
       "advertised_price": "$288 every 3 months for 30 doses",
       "checked_on": "2026-12-22",
       "source": "struthealth.com/mens-sexual-health/tadalafil",
-      "edmedprices_url": "https://edmedprices.com/providers/strut-health"
+      "edmedprices_url": "https://edmedprices.com/providers/strut-health?offer=bwtut2"
     },
     {
       "seller": "MangoRx",
@@ -3288,7 +4988,7 @@
       "advertised_price": "$59/mo for 6 doses",
       "checked_on": "2026-12-23",
       "source": "mangorx.com/products/sildenafil",
-      "edmedprices_url": "https://edmedprices.com/providers/mangorx"
+      "edmedprices_url": "https://edmedprices.com/providers/mangorx?offer=1h1s2zn"
     },
     {
       "seller": "MangoRx",
@@ -3308,7 +5008,7 @@
       "advertised_price": "$59/mo for 6 doses",
       "checked_on": "2026-12-23",
       "source": "mangorx.com/products/tadalafil",
-      "edmedprices_url": "https://edmedprices.com/providers/mangorx"
+      "edmedprices_url": "https://edmedprices.com/providers/mangorx?offer=1xwhcf5"
     },
     {
       "seller": "Blink Health",
@@ -3328,7 +5028,27 @@
       "advertised_price": "$99.92 for 10",
       "checked_on": "2026-12-22",
       "source": "blinkhealth.com/tadalafil",
-      "edmedprices_url": "https://edmedprices.com/providers/blink-health"
+      "edmedprices_url": "https://edmedprices.com/providers/blink-health?offer=1ci81f3"
+    },
+    {
+      "seller": "AgelessRx",
+      "seller_slug": "agelessrx",
+      "product": "Tadalafil Rx",
+      "medicine": "tadalafil",
+      "kind": "Compounded",
+      "compounded": true,
+      "strength": null,
+      "form": null,
+      "doses": 5,
+      "term_months": 1,
+      "prescription_included": true,
+      "price_per_dose_usd": 10.0,
+      "price_per_month_usd": null,
+      "compared_cost": "about $10 a dose",
+      "advertised_price": "$50/mo for 5 doses",
+      "checked_on": "2026-12-27",
+      "source": "agelessrx.com/tadalafil-as-needed",
+      "edmedprices_url": "https://edmedprices.com/providers/agelessrx?offer=10uww4p"
     },
     {
       "seller": "Big Ed's Meds",
@@ -3348,7 +5068,7 @@
       "advertised_price": "$60/mo for 6 doses",
       "checked_on": "2026-12-21",
       "source": "bigedsmeds.com/erectile-dysfunction",
-      "edmedprices_url": "https://edmedprices.com/providers/bigedsmeds"
+      "edmedprices_url": "https://edmedprices.com/providers/bigedsmeds?offer=1ezn04s"
     },
     {
       "seller": "Big Ed's Meds",
@@ -3368,7 +5088,27 @@
       "advertised_price": "$60/mo for 6 doses",
       "checked_on": "2026-12-21",
       "source": "bigedsmeds.com/erectile-dysfunction",
-      "edmedprices_url": "https://edmedprices.com/providers/bigedsmeds"
+      "edmedprices_url": "https://edmedprices.com/providers/bigedsmeds?offer=1vey07m"
+    },
+    {
+      "seller": "Good Life Meds",
+      "seller_slug": "good-life-meds",
+      "product": "Tadalafil 10 mg as needed",
+      "medicine": "tadalafil",
+      "kind": "FDA-approved generic",
+      "compounded": false,
+      "strength": "10 mg",
+      "form": "tablet",
+      "doses": null,
+      "term_months": null,
+      "prescription_included": true,
+      "price_per_dose_usd": 10.0,
+      "price_per_month_usd": null,
+      "compared_cost": "$10 a dose",
+      "advertised_price": "$10 per dose",
+      "checked_on": "2026-12-27",
+      "source": "goodlifemeds.com/products/tidalafil-generic-cialis",
+      "edmedprices_url": "https://edmedprices.com/providers/good-life-meds?offer=107v5e1"
     },
     {
       "seller": "Reboost",
@@ -3388,7 +5128,7 @@
       "advertised_price": "from $10 per dose",
       "checked_on": "2026-12-19",
       "source": "reboost.com",
-      "edmedprices_url": "https://edmedprices.com/providers/reboost"
+      "edmedprices_url": "https://edmedprices.com/providers/reboost?offer=1q3zu8v"
     },
     {
       "seller": "Reboost",
@@ -3408,7 +5148,7 @@
       "advertised_price": "from $10 per dose",
       "checked_on": "2026-12-19",
       "source": "reboost.com",
-      "edmedprices_url": "https://edmedprices.com/providers/reboost"
+      "edmedprices_url": "https://edmedprices.com/providers/reboost?offer=bi881v"
     },
     {
       "seller": "Ro",
@@ -3428,7 +5168,47 @@
       "advertised_price": "$10 per dose",
       "checked_on": "2026-12-22",
       "source": "ro.co/lp/ed-pricing/a",
-      "edmedprices_url": "https://edmedprices.com/providers/ro"
+      "edmedprices_url": "https://edmedprices.com/providers/ro?offer=rln93r"
+    },
+    {
+      "seller": "US Quick Health",
+      "seller_slug": "us-quick-health",
+      "product": "Sildenafil (generic Viagra)",
+      "medicine": "sildenafil",
+      "kind": "FDA-approved generic",
+      "compounded": false,
+      "strength": "25 mg",
+      "form": "tablet",
+      "doses": 4,
+      "term_months": 1,
+      "prescription_included": true,
+      "price_per_dose_usd": 10.5,
+      "price_per_month_usd": null,
+      "compared_cost": "about $10.50 a dose",
+      "advertised_price": "$42/mo for 4 doses",
+      "checked_on": "2026-12-27",
+      "source": "usquickhealth.com/ed/sildenafil",
+      "edmedprices_url": "https://edmedprices.com/providers/us-quick-health?offer=t0npnw"
+    },
+    {
+      "seller": "US Quick Health",
+      "seller_slug": "us-quick-health",
+      "product": "Tadalafil (generic Cialis)",
+      "medicine": "tadalafil",
+      "kind": "FDA-approved generic",
+      "compounded": false,
+      "strength": "5 mg",
+      "form": "tablet",
+      "doses": 4,
+      "term_months": 1,
+      "prescription_included": true,
+      "price_per_dose_usd": 10.5,
+      "price_per_month_usd": null,
+      "compared_cost": "about $10.50 a dose",
+      "advertised_price": "$42/mo for 4 doses",
+      "checked_on": "2026-12-27",
+      "source": "usquickhealth.com/ed/tadalafil",
+      "edmedprices_url": "https://edmedprices.com/providers/us-quick-health?offer=1p9kacz"
     },
     {
       "seller": "Mark Cuban Cost Plus Drug Company",
@@ -3448,7 +5228,7 @@
       "advertised_price": "$5.83 for 30",
       "checked_on": "2026-12-22",
       "source": "costplusdrugs.com/medications/tadalafil-2_5mg-tablet",
-      "edmedprices_url": "https://edmedprices.com/providers/cost-plus-drugs"
+      "edmedprices_url": "https://edmedprices.com/providers/cost-plus-drugs?offer=140cqg6"
     },
     {
       "seller": "Mark Cuban Cost Plus Drug Company",
@@ -3468,7 +5248,27 @@
       "advertised_price": "$5.97 for 30",
       "checked_on": "2026-12-22",
       "source": "costplusdrugs.com/medications/tadalafil-5mg-tablet",
-      "edmedprices_url": "https://edmedprices.com/providers/cost-plus-drugs"
+      "edmedprices_url": "https://edmedprices.com/providers/cost-plus-drugs?offer=1x1ny0c"
+    },
+    {
+      "seller": "You4You",
+      "seller_slug": "you4youhealth",
+      "product": "Sildenafil (generic Viagra)",
+      "medicine": "sildenafil",
+      "kind": "FDA-approved generic",
+      "compounded": false,
+      "strength": null,
+      "form": "tablet",
+      "doses": 8,
+      "term_months": null,
+      "prescription_included": true,
+      "price_per_dose_usd": 11.25,
+      "price_per_month_usd": null,
+      "compared_cost": "about $11.25 a dose",
+      "advertised_price": "$90 for 8",
+      "checked_on": "2026-12-27",
+      "source": "you4youhealth.com/sildenafil",
+      "edmedprices_url": "https://edmedprices.com/providers/you4youhealth?offer=1uplh7l"
     },
     {
       "seller": "Marley Drug",
@@ -3488,7 +5288,7 @@
       "advertised_price": "$120 for 10",
       "checked_on": "2026-12-21",
       "source": "marleydrug.com/sildenafil-and-tadalafil",
-      "edmedprices_url": "https://edmedprices.com/providers/marley-drug"
+      "edmedprices_url": "https://edmedprices.com/providers/marley-drug?offer=1t3k8ki"
     },
     {
       "seller": "Marley Drug",
@@ -3508,7 +5308,7 @@
       "advertised_price": "$120 for 10",
       "checked_on": "2026-12-21",
       "source": "marleydrug.com/sildenafil-and-tadalafil",
-      "edmedprices_url": "https://edmedprices.com/providers/marley-drug"
+      "edmedprices_url": "https://edmedprices.com/providers/marley-drug?offer=1l90gdo"
     },
     {
       "seller": "Marley Drug",
@@ -3528,7 +5328,7 @@
       "advertised_price": "$120 for 10",
       "checked_on": "2026-12-21",
       "source": "marleydrug.com/sildenafil-and-tadalafil",
-      "edmedprices_url": "https://edmedprices.com/providers/marley-drug"
+      "edmedprices_url": "https://edmedprices.com/providers/marley-drug?offer=7t9gix"
     },
     {
       "seller": "Marley Drug",
@@ -3548,7 +5348,27 @@
       "advertised_price": "$120 for 10",
       "checked_on": "2026-12-21",
       "source": "marleydrug.com/sildenafil-and-tadalafil",
-      "edmedprices_url": "https://edmedprices.com/providers/marley-drug"
+      "edmedprices_url": "https://edmedprices.com/providers/marley-drug?offer=922enf"
+    },
+    {
+      "seller": "Ness",
+      "seller_slug": "ness-healthcare",
+      "product": "Tadalafil (generic Cialis)",
+      "medicine": "tadalafil",
+      "kind": "FDA-approved generic",
+      "compounded": false,
+      "strength": null,
+      "form": "tablet",
+      "doses": 10,
+      "term_months": null,
+      "prescription_included": true,
+      "price_per_dose_usd": 12.0,
+      "price_per_month_usd": null,
+      "compared_cost": "about $12 a dose",
+      "advertised_price": "$120 for 10",
+      "checked_on": "2026-12-27",
+      "source": "nesshealthcare.com/sexual-health-tadalafil",
+      "edmedprices_url": "https://edmedprices.com/providers/ness-healthcare?offer=5lit9l"
     },
     {
       "seller": "Strut Health",
@@ -3568,7 +5388,47 @@
       "advertised_price": "$120/mo for 10 doses",
       "checked_on": "2026-12-22",
       "source": "struthealth.com/mens-sexual-health/tadalafil",
-      "edmedprices_url": "https://edmedprices.com/providers/strut-health"
+      "edmedprices_url": "https://edmedprices.com/providers/strut-health?offer=1g9ry5k"
+    },
+    {
+      "seller": "Telean Rx",
+      "seller_slug": "telean-rx",
+      "product": "Tadalafil (generic Cialis)",
+      "medicine": "tadalafil",
+      "kind": "FDA-approved generic",
+      "compounded": false,
+      "strength": "10 mg or 20 mg",
+      "form": "tablet",
+      "doses": 6,
+      "term_months": 1,
+      "prescription_included": true,
+      "price_per_dose_usd": 13.17,
+      "price_per_month_usd": null,
+      "compared_cost": "from $13.17 a dose",
+      "advertised_price": "from $79/mo for 6 doses",
+      "checked_on": "2026-12-27",
+      "source": "teleanrx.com/tadalafil",
+      "edmedprices_url": "https://edmedprices.com/providers/telean-rx?offer=2omsmh"
+    },
+    {
+      "seller": "Telean Rx",
+      "seller_slug": "telean-rx",
+      "product": "Sildenafil (generic Viagra)",
+      "medicine": "sildenafil",
+      "kind": "FDA-approved generic",
+      "compounded": false,
+      "strength": "50 mg or 100 mg",
+      "form": "tablet",
+      "doses": 6,
+      "term_months": 1,
+      "prescription_included": true,
+      "price_per_dose_usd": 13.17,
+      "price_per_month_usd": null,
+      "compared_cost": "from $13.17 a dose",
+      "advertised_price": "from $79/mo for 6 doses",
+      "checked_on": "2026-12-27",
+      "source": "teleanrx.com/sildenafil",
+      "edmedprices_url": "https://edmedprices.com/providers/telean-rx?offer=mcm2mf"
     },
     {
       "seller": "Amazon Pharmacy",
@@ -3588,7 +5448,7 @@
       "advertised_price": "$13.40 for 30 with Prime",
       "checked_on": "2026-12-23",
       "source": "pharmacy.amazon.com/dp/B0848N2R13",
-      "edmedprices_url": "https://edmedprices.com/providers/amazon-pharmacy"
+      "edmedprices_url": "https://edmedprices.com/providers/amazon-pharmacy?offer=ymhs8b"
     },
     {
       "seller": "DiRx",
@@ -3608,7 +5468,7 @@
       "advertised_price": "$3 for 30",
       "checked_on": "2026-12-22",
       "source": "dirxhealth.com/tadalafil",
-      "edmedprices_url": "https://edmedprices.com/providers/dirx"
+      "edmedprices_url": "https://edmedprices.com/providers/dirx?offer=1vv3xi8"
     },
     {
       "seller": "Amazon Pharmacy",
@@ -3628,7 +5488,107 @@
       "advertised_price": "$2.96 for 6 with Prime",
       "checked_on": "2026-12-23",
       "source": "pharmacy.amazon.com/dp/B0846RVWTF",
-      "edmedprices_url": "https://edmedprices.com/providers/amazon-pharmacy"
+      "edmedprices_url": "https://edmedprices.com/providers/amazon-pharmacy?offer=l01mb6"
+    },
+    {
+      "seller": "FrontCare",
+      "seller_slug": "frontcare",
+      "product": "Tadalafil",
+      "medicine": "tadalafil",
+      "kind": "Compounded",
+      "compounded": true,
+      "strength": null,
+      "form": null,
+      "doses": 10,
+      "term_months": 1,
+      "prescription_included": true,
+      "price_per_dose_usd": 14.9,
+      "price_per_month_usd": null,
+      "compared_cost": "about $14.90 a dose",
+      "advertised_price": "$149/mo for 10 doses",
+      "checked_on": "2026-12-27",
+      "source": "frontcare.com/product/telehealth-products/sexual-health/tadalafil",
+      "edmedprices_url": "https://edmedprices.com/providers/frontcare?offer=1rn1nf0"
+    },
+    {
+      "seller": "FrontCare",
+      "seller_slug": "frontcare",
+      "product": "Sildenafil",
+      "medicine": "sildenafil",
+      "kind": "Compounded",
+      "compounded": true,
+      "strength": null,
+      "form": null,
+      "doses": 10,
+      "term_months": 1,
+      "prescription_included": true,
+      "price_per_dose_usd": 14.9,
+      "price_per_month_usd": null,
+      "compared_cost": "about $14.90 a dose",
+      "advertised_price": "$149/mo for 10 doses",
+      "checked_on": "2026-12-27",
+      "source": "frontcare.com/product/telehealth-products/sexual-health/sildenafil",
+      "edmedprices_url": "https://edmedprices.com/providers/frontcare?offer=1tim35c"
+    },
+    {
+      "seller": "Good Life Meds",
+      "seller_slug": "good-life-meds",
+      "product": "Tadalafil 20 mg as needed",
+      "medicine": "tadalafil",
+      "kind": "FDA-approved generic",
+      "compounded": false,
+      "strength": "20 mg",
+      "form": "tablet",
+      "doses": null,
+      "term_months": null,
+      "prescription_included": true,
+      "price_per_dose_usd": 15.0,
+      "price_per_month_usd": null,
+      "compared_cost": "$15 a dose",
+      "advertised_price": "$15 per dose",
+      "checked_on": "2026-12-27",
+      "source": "goodlifemeds.com/products/tidalafil-generic-cialis",
+      "edmedprices_url": "https://edmedprices.com/providers/good-life-meds?offer=1a89jo7"
+    },
+    {
+      "seller": "US Quick Health",
+      "seller_slug": "us-quick-health",
+      "product": "Sildenafil (generic Viagra), one-time order",
+      "medicine": "sildenafil",
+      "kind": "FDA-approved generic",
+      "compounded": false,
+      "strength": "25 mg",
+      "form": "tablet",
+      "doses": 4,
+      "term_months": null,
+      "prescription_included": true,
+      "price_per_dose_usd": 15.5,
+      "price_per_month_usd": null,
+      "compared_cost": "about $15.50 a dose",
+      "advertised_price": "$62 for 4",
+      "checked_on": "2026-12-27",
+      "source": "usquickhealth.com/ed",
+      "edmedprices_url": "https://edmedprices.com/providers/us-quick-health?offer=11i1njs"
+    },
+    {
+      "seller": "US Quick Health",
+      "seller_slug": "us-quick-health",
+      "product": "Tadalafil (generic Cialis), one-time order",
+      "medicine": "tadalafil",
+      "kind": "FDA-approved generic",
+      "compounded": false,
+      "strength": "5 mg",
+      "form": "tablet",
+      "doses": 4,
+      "term_months": null,
+      "prescription_included": true,
+      "price_per_dose_usd": 15.5,
+      "price_per_month_usd": null,
+      "compared_cost": "about $15.50 a dose",
+      "advertised_price": "$62 for 4",
+      "checked_on": "2026-12-27",
+      "source": "usquickhealth.com/ed",
+      "edmedprices_url": "https://edmedprices.com/providers/us-quick-health?offer=1getfg7"
     },
     {
       "seller": "Costco Pharmacy (Member Value Pricing)",
@@ -3648,7 +5608,7 @@
       "advertised_price": "$17.79 for 30",
       "checked_on": "2026-12-22",
       "source": "rx.costco.com/cmvps",
-      "edmedprices_url": "https://edmedprices.com/providers/costco-pharmacy"
+      "edmedprices_url": "https://edmedprices.com/providers/costco-pharmacy?offer=kjj9ry"
     },
     {
       "seller": "Costco Pharmacy (Member Value Pricing)",
@@ -3668,7 +5628,7 @@
       "advertised_price": "$17.99 for 30",
       "checked_on": "2026-12-22",
       "source": "rx.costco.com/cmvps",
-      "edmedprices_url": "https://edmedprices.com/providers/costco-pharmacy"
+      "edmedprices_url": "https://edmedprices.com/providers/costco-pharmacy?offer=gf0kiu"
     },
     {
       "seller": "HealthyMale",
@@ -3688,7 +5648,7 @@
       "advertised_price": "$207.50 for 10",
       "checked_on": "2026-12-22",
       "source": "healthymale.com/erectile-dysfunction/sildenafil-citrate-generic",
-      "edmedprices_url": "https://edmedprices.com/providers/healthymale"
+      "edmedprices_url": "https://edmedprices.com/providers/healthymale?offer=2lfes7"
     },
     {
       "seller": "Affinity Direct",
@@ -3708,7 +5668,27 @@
       "advertised_price": "$136 every 6 months for 180 doses",
       "checked_on": "2026-12-17",
       "source": "affinitydirect.com/ed/pricing",
-      "edmedprices_url": "https://edmedprices.com/providers/affinity-direct"
+      "edmedprices_url": "https://edmedprices.com/providers/affinity-direct?offer=ld29lg"
+    },
+    {
+      "seller": "PrideRX",
+      "seller_slug": "priderx",
+      "product": "Daily tadalafil (generic Cialis)",
+      "medicine": "daily tadalafil",
+      "kind": "FDA-approved generic",
+      "compounded": false,
+      "strength": "2.5 mg, 5 mg",
+      "form": "tablet",
+      "doses": 90,
+      "term_months": 3,
+      "prescription_included": true,
+      "price_per_dose_usd": 0.77,
+      "price_per_month_usd": 23.0,
+      "compared_cost": "$23 a month",
+      "advertised_price": "$69 every 3 months for 90 doses",
+      "checked_on": "2026-12-27",
+      "source": "priderx.com/erectile-dysfunction",
+      "edmedprices_url": "https://edmedprices.com/providers/priderx?offer=5w2jkf"
     },
     {
       "seller": "eDrugstore",
@@ -3728,7 +5708,7 @@
       "advertised_price": "$235 for 10",
       "checked_on": "2026-12-25",
       "source": "edrugstore.com/erectile-dysfunction/sildenafil-citrate-generic",
-      "edmedprices_url": "https://edmedprices.com/providers/edrugstore"
+      "edmedprices_url": "https://edmedprices.com/providers/edrugstore?offer=15i627h"
     },
     {
       "seller": "HealthyMale",
@@ -3748,7 +5728,27 @@
       "advertised_price": "$29 for 1",
       "checked_on": "2026-12-22",
       "source": "healthymale.com/erectile-dysfunction/sildenafil-citrate-generic",
-      "edmedprices_url": "https://edmedprices.com/providers/healthymale"
+      "edmedprices_url": "https://edmedprices.com/providers/healthymale?offer=z9p1ai"
+    },
+    {
+      "seller": "PlexusDx",
+      "seller_slug": "plexusdx",
+      "product": "Daily tadalafil tablets, 3-month plan",
+      "medicine": "daily tadalafil",
+      "kind": "FDA-approved generic",
+      "compounded": false,
+      "strength": "5 mg",
+      "form": "tablet",
+      "doses": 90,
+      "term_months": 3,
+      "prescription_included": true,
+      "price_per_dose_usd": 0.97,
+      "price_per_month_usd": 29.0,
+      "compared_cost": "$29 a month",
+      "advertised_price": "$87 every 3 months for 90 doses",
+      "checked_on": "2026-12-26",
+      "source": "plexusdx.com/products/tadalafil-tablets",
+      "edmedprices_url": "https://edmedprices.com/providers/plexusdx?offer=14qu907"
     },
     {
       "seller": "Pill Pals",
@@ -3768,7 +5768,7 @@
       "advertised_price": "$29.99 for 30",
       "checked_on": "2026-12-22",
       "source": "pillpals.co/pharmacy-products/tadalafil-5-mg-generic-for-cialis-2",
-      "edmedprices_url": "https://edmedprices.com/providers/pill-pals"
+      "edmedprices_url": "https://edmedprices.com/providers/pill-pals?offer=dofk08"
     },
     {
       "seller": "Pill Pals",
@@ -3788,7 +5788,7 @@
       "advertised_price": "$59.99 for 60",
       "checked_on": "2026-12-15",
       "source": "pillpals.co/pharmacy-products/tadalafil-5-mg-generic-for-cialis-2",
-      "edmedprices_url": "https://edmedprices.com/providers/pill-pals"
+      "edmedprices_url": "https://edmedprices.com/providers/pill-pals?offer=mq8itf"
     },
     {
       "seller": "Pill Pals",
@@ -3808,7 +5808,7 @@
       "advertised_price": "$89.99 for 90",
       "checked_on": "2026-12-15",
       "source": "pillpals.co/pharmacy-products/tadalafil-5-mg-generic-for-cialis-2",
-      "edmedprices_url": "https://edmedprices.com/providers/pill-pals"
+      "edmedprices_url": "https://edmedprices.com/providers/pill-pals?offer=1cccfi"
     },
     {
       "seller": "RedBox Rx",
@@ -3828,7 +5828,7 @@
       "advertised_price": "from $1 per dose",
       "checked_on": "2026-12-22",
       "source": "redboxrx.com/treatments/tadalafil",
-      "edmedprices_url": "https://edmedprices.com/providers/redbox-rx"
+      "edmedprices_url": "https://edmedprices.com/providers/redbox-rx?offer=hli4he"
     },
     {
       "seller": "Affinity Direct",
@@ -3848,7 +5848,7 @@
       "advertised_price": "$102 every 3 months for 90 doses",
       "checked_on": "2026-12-17",
       "source": "affinitydirect.com/ed/pricing",
-      "edmedprices_url": "https://edmedprices.com/providers/affinity-direct"
+      "edmedprices_url": "https://edmedprices.com/providers/affinity-direct?offer=1b8vjxc"
     },
     {
       "seller": "Hank (MyDrHank)",
@@ -3868,7 +5868,7 @@
       "advertised_price": "from $35/mo",
       "checked_on": "2026-12-22",
       "source": "mydrhank.com/products/daily-tadalafil",
-      "edmedprices_url": "https://edmedprices.com/providers/mydrhank"
+      "edmedprices_url": "https://edmedprices.com/providers/mydrhank?offer=scxalv"
     },
     {
       "seller": "KwikMed",
@@ -3888,7 +5888,7 @@
       "advertised_price": "$1,052 for 30",
       "checked_on": "2026-12-21",
       "source": "kwikmed.com/buy-sildenafil",
-      "edmedprices_url": "https://edmedprices.com/providers/kwikmed"
+      "edmedprices_url": "https://edmedprices.com/providers/kwikmed?offer=1anaawk"
     },
     {
       "seller": "eDrugstore",
@@ -3908,7 +5908,7 @@
       "advertised_price": "$367.50 for 10",
       "checked_on": "2026-12-25",
       "source": "edrugstore.com/erectile-dysfunction/tadalafil-tabs",
-      "edmedprices_url": "https://edmedprices.com/providers/edrugstore"
+      "edmedprices_url": "https://edmedprices.com/providers/edrugstore?offer=jznr4d"
     },
     {
       "seller": "RocketRX",
@@ -3928,7 +5928,7 @@
       "advertised_price": "from $1.25 per dose",
       "checked_on": "2026-12-22",
       "source": "rocketrx.com/clinics/erectile-dysfunction",
-      "edmedprices_url": "https://edmedprices.com/providers/rocketrx"
+      "edmedprices_url": "https://edmedprices.com/providers/rocketrx?offer=46qb2w"
     },
     {
       "seller": "ZipHealth",
@@ -3948,7 +5948,7 @@
       "advertised_price": "$112.50 every 3 months for 90 doses",
       "checked_on": "2026-12-22",
       "source": "ziphealth.co/clinics/erectile-dysfunction/generic-tadalafil",
-      "edmedprices_url": "https://edmedprices.com/providers/ziphealth"
+      "edmedprices_url": "https://edmedprices.com/providers/ziphealth?offer=t0udiv"
     },
     {
       "seller": "Hims",
@@ -3960,7 +5960,7 @@
       "strength": "2.5 or 5 mg",
       "form": "tablet",
       "doses": null,
-      "term_months": 1,
+      "term_months": null,
       "prescription_included": true,
       "price_per_dose_usd": null,
       "price_per_month_usd": 40.0,
@@ -3968,7 +5968,27 @@
       "advertised_price": "from $40/mo",
       "checked_on": "2026-12-22",
       "source": "hims.com/erectile-dysfunction/tadalafil",
-      "edmedprices_url": "https://edmedprices.com/providers/hims"
+      "edmedprices_url": "https://edmedprices.com/providers/hims?offer=1lyz1b9"
+    },
+    {
+      "seller": "CLYR Health",
+      "seller_slug": "clyr-health",
+      "product": "Tadalafil 5mg Daily",
+      "medicine": "daily tadalafil",
+      "kind": "FDA-approved generic",
+      "compounded": false,
+      "strength": "5 mg",
+      "form": "tablet",
+      "doses": 90,
+      "term_months": 3,
+      "prescription_included": true,
+      "price_per_dose_usd": 1.39,
+      "price_per_month_usd": 41.66,
+      "compared_cost": "$41.66 a month",
+      "advertised_price": "$124.99 every 3 months for 90 doses",
+      "checked_on": "2026-12-27",
+      "source": "clyr.health/tadalafil-5mg",
+      "edmedprices_url": "https://edmedprices.com/providers/clyr-health?offer=1r8f8ga"
     },
     {
       "seller": "Affinity Direct",
@@ -3988,7 +6008,7 @@
       "advertised_price": "$42.50/mo for 30 doses",
       "checked_on": "2026-12-17",
       "source": "affinitydirect.com/ed/pricing",
-      "edmedprices_url": "https://edmedprices.com/providers/affinity-direct"
+      "edmedprices_url": "https://edmedprices.com/providers/affinity-direct?offer=1sjh1te"
     },
     {
       "seller": "KwikMed",
@@ -4008,7 +6028,7 @@
       "advertised_price": "$440 for 10",
       "checked_on": "2026-12-21",
       "source": "kwikmed.com/buy-sildenafil",
-      "edmedprices_url": "https://edmedprices.com/providers/kwikmed"
+      "edmedprices_url": "https://edmedprices.com/providers/kwikmed?offer=1fltg2k"
     },
     {
       "seller": "Ro",
@@ -4028,7 +6048,7 @@
       "advertised_price": "from $176/mo for 4 doses",
       "checked_on": "2026-12-15",
       "source": "ro.co/erectile-dysfunction/sparks",
-      "edmedprices_url": "https://edmedprices.com/providers/ro"
+      "edmedprices_url": "https://edmedprices.com/providers/ro?offer=p6jtb3"
     },
     {
       "seller": "Helimeds",
@@ -4048,7 +6068,27 @@
       "advertised_price": "$135 every 3 months for 90 doses",
       "checked_on": "2026-12-22",
       "source": "helimeds.com/treatments/tadalafil",
-      "edmedprices_url": "https://edmedprices.com/providers/helimeds"
+      "edmedprices_url": "https://edmedprices.com/providers/helimeds?offer=1ku2jav"
+    },
+    {
+      "seller": "MintRx",
+      "seller_slug": "mintrx",
+      "product": "Tadalafil Melts troche",
+      "medicine": "daily tadalafil",
+      "kind": "Compounded",
+      "compounded": true,
+      "strength": "4 mg",
+      "form": "troche",
+      "doses": 90,
+      "term_months": 3,
+      "prescription_included": true,
+      "price_per_dose_usd": 1.54,
+      "price_per_month_usd": 46.33,
+      "compared_cost": "$46.33 a month",
+      "advertised_price": "$139 every 3 months for 90 doses",
+      "checked_on": "2026-12-27",
+      "source": "mintrx.com/lp/tadalafil-dissolvable",
+      "edmedprices_url": "https://edmedprices.com/providers/mintrx?offer=1pqj14m"
     },
     {
       "seller": "KwikMed",
@@ -4068,7 +6108,7 @@
       "advertised_price": "$141 for 3",
       "checked_on": "2026-12-21",
       "source": "kwikmed.com/buy-sildenafil",
-      "edmedprices_url": "https://edmedprices.com/providers/kwikmed"
+      "edmedprices_url": "https://edmedprices.com/providers/kwikmed?offer=11lspzy"
     },
     {
       "seller": "Hims",
@@ -4080,7 +6120,7 @@
       "strength": null,
       "form": "gummy",
       "doses": null,
-      "term_months": 1,
+      "term_months": null,
       "prescription_included": true,
       "price_per_dose_usd": null,
       "price_per_month_usd": 49.0,
@@ -4088,7 +6128,27 @@
       "advertised_price": "from $49/mo",
       "checked_on": "2026-12-22",
       "source": "hims.com/erectile-dysfunction",
-      "edmedprices_url": "https://edmedprices.com/providers/hims"
+      "edmedprices_url": "https://edmedprices.com/providers/hims?offer=9w12pa"
+    },
+    {
+      "seller": "PlexusDx",
+      "seller_slug": "plexusdx",
+      "product": "Daily tadalafil tablets, 1-month plan",
+      "medicine": "daily tadalafil",
+      "kind": "FDA-approved generic",
+      "compounded": false,
+      "strength": "5 mg",
+      "form": "tablet",
+      "doses": 30,
+      "term_months": 1,
+      "prescription_included": true,
+      "price_per_dose_usd": 1.63,
+      "price_per_month_usd": 49.0,
+      "compared_cost": "$49 a month",
+      "advertised_price": "$49/mo for 30 doses",
+      "checked_on": "2026-12-26",
+      "source": "plexusdx.com/products/tadalafil-tablets",
+      "edmedprices_url": "https://edmedprices.com/providers/plexusdx?offer=1yx469r"
     },
     {
       "seller": "Surna Health",
@@ -4108,7 +6168,27 @@
       "advertised_price": "$147 every 3 months for 90 doses",
       "checked_on": "2026-12-24",
       "source": "surnahealth.com/pricing",
-      "edmedprices_url": "https://edmedprices.com/providers/surna-health"
+      "edmedprices_url": "https://edmedprices.com/providers/surna-health?offer=9iw7cc"
+    },
+    {
+      "seller": "Good Life Meds",
+      "seller_slug": "good-life-meds",
+      "product": "Tadalafil Daily 5 mg",
+      "medicine": "daily tadalafil",
+      "kind": "FDA-approved generic",
+      "compounded": false,
+      "strength": "5 mg",
+      "form": "tablet",
+      "doses": 90,
+      "term_months": null,
+      "prescription_included": true,
+      "price_per_dose_usd": 1.66,
+      "price_per_month_usd": 49.67,
+      "compared_cost": "$49.67 per 30 days (estimate)",
+      "advertised_price": "$149 for 90",
+      "checked_on": "2026-12-27",
+      "source": "goodlifemeds.com/products/tidalafil-generic-cialis",
+      "edmedprices_url": "https://edmedprices.com/providers/good-life-meds?offer=1fsopsm"
     },
     {
       "seller": "Affinity Direct",
@@ -4128,7 +6208,7 @@
       "advertised_price": "$50 for 30",
       "checked_on": "2026-12-17",
       "source": "affinitydirect.com/ed/pricing",
-      "edmedprices_url": "https://edmedprices.com/providers/affinity-direct"
+      "edmedprices_url": "https://edmedprices.com/providers/affinity-direct?offer=1mw9qzp"
     },
     {
       "seller": "KwikMed",
@@ -4148,7 +6228,27 @@
       "advertised_price": "$1,553 for 30",
       "checked_on": "2026-12-21",
       "source": "kwikmed.com/buy-tadalafil",
-      "edmedprices_url": "https://edmedprices.com/providers/kwikmed"
+      "edmedprices_url": "https://edmedprices.com/providers/kwikmed?offer=dnod22"
+    },
+    {
+      "seller": "Telean Rx",
+      "seller_slug": "telean-rx",
+      "product": "Tadalafil (generic Cialis)",
+      "medicine": "daily tadalafil",
+      "kind": "FDA-approved generic",
+      "compounded": false,
+      "strength": "5 mg",
+      "form": "tablet",
+      "doses": 360,
+      "term_months": 12,
+      "prescription_included": true,
+      "price_per_dose_usd": 1.8,
+      "price_per_month_usd": 54.0,
+      "compared_cost": "$54 a month",
+      "advertised_price": "$648 every 12 months for 360 doses",
+      "checked_on": "2026-12-27",
+      "source": "teleanrx.com/tadalafil",
+      "edmedprices_url": "https://edmedprices.com/providers/telean-rx?offer=rfykry"
     },
     {
       "seller": "HealthRX",
@@ -4168,7 +6268,7 @@
       "advertised_price": "$56/mo on the 3-month plan, 30 doses a month",
       "checked_on": "2026-12-24",
       "source": "healthrx.com/products/tadalafil-daily",
-      "edmedprices_url": "https://edmedprices.com/providers/healthrx"
+      "edmedprices_url": "https://edmedprices.com/providers/healthrx?offer=1edtdf7"
     },
     {
       "seller": "HealthRX",
@@ -4188,7 +6288,47 @@
       "advertised_price": "$56/mo on the 3-month plan, 30 doses a month",
       "checked_on": "2026-12-24",
       "source": "healthrx.com/products/tadalafil-daily",
-      "edmedprices_url": "https://edmedprices.com/providers/healthrx"
+      "edmedprices_url": "https://edmedprices.com/providers/healthrx?offer=1axyvd3"
+    },
+    {
+      "seller": "Pallas Health",
+      "seller_slug": "pallas-health",
+      "product": "Daily tadalafil tablet",
+      "medicine": "daily tadalafil",
+      "kind": "Compounded",
+      "compounded": true,
+      "strength": "5 mg",
+      "form": "tablet",
+      "doses": 30,
+      "term_months": 1,
+      "prescription_included": true,
+      "price_per_dose_usd": 1.9,
+      "price_per_month_usd": 57.0,
+      "compared_cost": "$57 a month",
+      "advertised_price": "$57/mo for 30 doses",
+      "checked_on": "2026-12-27",
+      "source": "pallashealth.co/treatments/tadalafil-daily",
+      "edmedprices_url": "https://edmedprices.com/providers/pallas-health?offer=4e1ml3"
+    },
+    {
+      "seller": "US Quick Health",
+      "seller_slug": "us-quick-health",
+      "product": "Daily tadalafil (generic Cialis)",
+      "medicine": "daily tadalafil",
+      "kind": "FDA-approved generic",
+      "compounded": false,
+      "strength": "2.5 mg",
+      "form": "tablet",
+      "doses": 30,
+      "term_months": 1,
+      "prescription_included": true,
+      "price_per_dose_usd": 1.9,
+      "price_per_month_usd": 57.0,
+      "compared_cost": "$57 a month",
+      "advertised_price": "$57/mo for 30 doses",
+      "checked_on": "2026-12-27",
+      "source": "usquickhealth.com/ed/daily-tadalafil",
+      "edmedprices_url": "https://edmedprices.com/providers/us-quick-health?offer=tuxcxn"
     },
     {
       "seller": "KwikMed",
@@ -4208,7 +6348,27 @@
       "advertised_price": "$589 for 10",
       "checked_on": "2026-12-21",
       "source": "kwikmed.com/buy-tadalafil",
-      "edmedprices_url": "https://edmedprices.com/providers/kwikmed"
+      "edmedprices_url": "https://edmedprices.com/providers/kwikmed?offer=107mzz6"
+    },
+    {
+      "seller": "Ecka Health",
+      "seller_slug": "ecka-health",
+      "product": "Daily tadalafil 5 mg",
+      "medicine": "daily tadalafil",
+      "kind": "FDA-approved generic",
+      "compounded": false,
+      "strength": "5mg",
+      "form": "tablet",
+      "doses": null,
+      "term_months": 1,
+      "prescription_included": true,
+      "price_per_dose_usd": null,
+      "price_per_month_usd": 59.0,
+      "compared_cost": "$59 a month",
+      "advertised_price": "$59/mo",
+      "checked_on": "2026-12-27",
+      "source": "eckahealth.com/tadalafil",
+      "edmedprices_url": "https://edmedprices.com/providers/ecka-health?offer=mim49f"
     },
     {
       "seller": "Helimeds",
@@ -4228,7 +6388,7 @@
       "advertised_price": "$59/mo for 30 doses",
       "checked_on": "2026-12-22",
       "source": "helimeds.com/treatments/tadalafil",
-      "edmedprices_url": "https://edmedprices.com/providers/helimeds"
+      "edmedprices_url": "https://edmedprices.com/providers/helimeds?offer=4fif00"
     },
     {
       "seller": "Helimeds",
@@ -4248,7 +6408,47 @@
       "advertised_price": "$120 every 2 months for 60 doses",
       "checked_on": "2026-12-22",
       "source": "helimeds.com/treatments/tadalafil",
-      "edmedprices_url": "https://edmedprices.com/providers/helimeds"
+      "edmedprices_url": "https://edmedprices.com/providers/helimeds?offer=rppj0t"
+    },
+    {
+      "seller": "MintRx",
+      "seller_slug": "mintrx",
+      "product": "Tadalafil Melts troche, one-time order",
+      "medicine": "daily tadalafil",
+      "kind": "Compounded",
+      "compounded": true,
+      "strength": "4 mg",
+      "form": "troche",
+      "doses": 90,
+      "term_months": null,
+      "prescription_included": true,
+      "price_per_dose_usd": 2.0,
+      "price_per_month_usd": 60.0,
+      "compared_cost": "$60 per 30 days (estimate)",
+      "advertised_price": "$180 for 90",
+      "checked_on": "2026-12-27",
+      "source": "mintrx.com/lp/tadalafil-dissolvable",
+      "edmedprices_url": "https://edmedprices.com/providers/mintrx?offer=1tvix2p"
+    },
+    {
+      "seller": "MintRx",
+      "seller_slug": "mintrx",
+      "product": "Tadalafil Melts troche, one-time order",
+      "medicine": "daily tadalafil",
+      "kind": "Compounded",
+      "compounded": true,
+      "strength": "4 mg",
+      "form": "troche",
+      "doses": 30,
+      "term_months": null,
+      "prescription_included": true,
+      "price_per_dose_usd": 2.0,
+      "price_per_month_usd": 60.0,
+      "compared_cost": "$60 per 30 days (estimate)",
+      "advertised_price": "$60 for 30",
+      "checked_on": "2026-12-27",
+      "source": "mintrx.com/lp/tadalafil-dissolvable",
+      "edmedprices_url": "https://edmedprices.com/providers/mintrx?offer=1ejzy0t"
     },
     {
       "seller": "Rex MD",
@@ -4268,7 +6468,27 @@
       "advertised_price": "from $2 per dose",
       "checked_on": "2026-12-22",
       "source": "rexmd.com/our-medications/erectile-dysfunction/generic-viagra-sildenafil",
-      "edmedprices_url": "https://edmedprices.com/providers/rexmd"
+      "edmedprices_url": "https://edmedprices.com/providers/rexmd?offer=11kqjoq"
+    },
+    {
+      "seller": "TestDepot",
+      "seller_slug": "testdepot",
+      "product": "Tadalafil 5.5 mg daily",
+      "medicine": "daily tadalafil",
+      "kind": "Compounded",
+      "compounded": true,
+      "strength": "5.5 mg",
+      "form": "tablet",
+      "doses": 30,
+      "term_months": null,
+      "prescription_included": true,
+      "price_per_dose_usd": 2.0,
+      "price_per_month_usd": 60.0,
+      "compared_cost": "$60 per 30 days (estimate)",
+      "advertised_price": "$2 per dose",
+      "checked_on": "2026-12-27",
+      "source": "testdepot.com/tadalafil",
+      "edmedprices_url": "https://edmedprices.com/providers/testdepot?offer=xp6mcu"
     },
     {
       "seller": "ZipHealth",
@@ -4288,7 +6508,7 @@
       "advertised_price": "$60/mo for 30 doses",
       "checked_on": "2026-12-22",
       "source": "ziphealth.co/clinics/erectile-dysfunction/generic-tadalafil",
-      "edmedprices_url": "https://edmedprices.com/providers/ziphealth"
+      "edmedprices_url": "https://edmedprices.com/providers/ziphealth?offer=1qdo7zf"
     },
     {
       "seller": "HealthWarehouse.com",
@@ -4308,7 +6528,27 @@
       "advertised_price": "$20.40 for 10",
       "checked_on": "2026-12-14",
       "source": "healthwarehouse.com/tadalafil-5mg-tablets-generic-cialis",
-      "edmedprices_url": "https://edmedprices.com/providers/healthwarehouse"
+      "edmedprices_url": "https://edmedprices.com/providers/healthwarehouse?offer=18dqqnm"
+    },
+    {
+      "seller": "FormBlends",
+      "seller_slug": "formblends",
+      "product": "Daily Tadalafil 2.5mg oral tablet",
+      "medicine": "daily tadalafil",
+      "kind": "Compounded",
+      "compounded": true,
+      "strength": "2.5 mg",
+      "form": "tablet",
+      "doses": 30,
+      "term_months": 1,
+      "prescription_included": true,
+      "price_per_dose_usd": 2.07,
+      "price_per_month_usd": 62.0,
+      "compared_cost": "$62 a month",
+      "advertised_price": "$62/mo for 30 doses",
+      "checked_on": "2026-12-27",
+      "source": "formblends.com/products/daily-tadalafil-ed",
+      "edmedprices_url": "https://edmedprices.com/providers/formblends?offer=2x2aze"
     },
     {
       "seller": "HealthRX",
@@ -4328,7 +6568,7 @@
       "advertised_price": "$62/mo for 30 doses",
       "checked_on": "2026-12-24",
       "source": "healthrx.com/products/tadalafil-daily",
-      "edmedprices_url": "https://edmedprices.com/providers/healthrx"
+      "edmedprices_url": "https://edmedprices.com/providers/healthrx?offer=4nwka2"
     },
     {
       "seller": "HealthRX",
@@ -4348,7 +6588,7 @@
       "advertised_price": "$62/mo for 30 doses",
       "checked_on": "2026-12-24",
       "source": "healthrx.com/products/tadalafil-daily",
-      "edmedprices_url": "https://edmedprices.com/providers/healthrx"
+      "edmedprices_url": "https://edmedprices.com/providers/healthrx?offer=axpvb2"
     },
     {
       "seller": "KwikMed",
@@ -4368,7 +6608,67 @@
       "advertised_price": "$199 for 3",
       "checked_on": "2026-12-21",
       "source": "kwikmed.com/buy-tadalafil",
-      "edmedprices_url": "https://edmedprices.com/providers/kwikmed"
+      "edmedprices_url": "https://edmedprices.com/providers/kwikmed?offer=8dpcs0"
+    },
+    {
+      "seller": "Arie",
+      "seller_slug": "arie",
+      "product": "Tadalafil Rx Silver 5 mg",
+      "medicine": "daily tadalafil",
+      "kind": "FDA-approved generic",
+      "compounded": false,
+      "strength": "5 mg",
+      "form": "tablet",
+      "doses": null,
+      "term_months": 1,
+      "prescription_included": true,
+      "price_per_dose_usd": null,
+      "price_per_month_usd": 69.0,
+      "compared_cost": "$69 a month",
+      "advertised_price": "$69/mo",
+      "checked_on": "2026-12-27",
+      "source": "pickarie.com/products/tadalafil.html",
+      "edmedprices_url": "https://edmedprices.com/providers/arie?offer=18aj1zw"
+    },
+    {
+      "seller": "Good Life Meds",
+      "seller_slug": "good-life-meds",
+      "product": "Tadalafil Daily 5 mg",
+      "medicine": "daily tadalafil",
+      "kind": "FDA-approved generic",
+      "compounded": false,
+      "strength": "5 mg",
+      "form": "tablet",
+      "doses": 30,
+      "term_months": null,
+      "prescription_included": true,
+      "price_per_dose_usd": 2.3,
+      "price_per_month_usd": 69.0,
+      "compared_cost": "$69 per 30 days (estimate)",
+      "advertised_price": "$69 for 30",
+      "checked_on": "2026-12-27",
+      "source": "goodlifemeds.com/products/tidalafil-generic-cialis",
+      "edmedprices_url": "https://edmedprices.com/providers/good-life-meds?offer=10p2r0e"
+    },
+    {
+      "seller": "Medberri",
+      "seller_slug": "medberri",
+      "product": "Daily tadalafil",
+      "medicine": "daily tadalafil",
+      "kind": "FDA-approved generic",
+      "compounded": false,
+      "strength": "5 mg",
+      "form": "tablet",
+      "doses": null,
+      "term_months": 3,
+      "prescription_included": true,
+      "price_per_dose_usd": null,
+      "price_per_month_usd": 69.0,
+      "compared_cost": "$69 a month",
+      "advertised_price": "$207 every 3 months",
+      "checked_on": "2026-12-27",
+      "source": "medberri.com/products/daily-tadalafil",
+      "edmedprices_url": "https://edmedprices.com/providers/medberri?offer=1m53cea"
     },
     {
       "seller": "Ro",
@@ -4388,7 +6688,27 @@
       "advertised_price": "$207 every 3 months for 90 doses",
       "checked_on": "2026-12-15",
       "source": "ro.co/erectile-dysfunction/daily-rise-gummies",
-      "edmedprices_url": "https://edmedprices.com/providers/ro"
+      "edmedprices_url": "https://edmedprices.com/providers/ro?offer=brnmlk"
+    },
+    {
+      "seller": "Sipra",
+      "seller_slug": "sipra",
+      "product": "Daily Tadalafil 5 mg (compounded tablet, daily)",
+      "medicine": "daily tadalafil",
+      "kind": "Compounded",
+      "compounded": true,
+      "strength": "5 mg",
+      "form": "tablet",
+      "doses": null,
+      "term_months": 12,
+      "prescription_included": true,
+      "price_per_dose_usd": null,
+      "price_per_month_usd": 69.0,
+      "compared_cost": "$69 a month",
+      "advertised_price": "$69/mo on the 12-month plan",
+      "checked_on": "2026-12-26",
+      "source": "sipra.com/mens-health/sexual-health/tadalafil-daily",
+      "edmedprices_url": "https://edmedprices.com/providers/sipra?offer=11969r5"
     },
     {
       "seller": "VevaMD",
@@ -4408,7 +6728,27 @@
       "advertised_price": "from $69/mo",
       "checked_on": "2026-12-24",
       "source": "vevamd.com/ed/tadalafil",
-      "edmedprices_url": "https://edmedprices.com/providers/vevamd"
+      "edmedprices_url": "https://edmedprices.com/providers/vevamd?offer=1co0vab"
+    },
+    {
+      "seller": "UVG Health",
+      "seller_slug": "uvg-health",
+      "product": "Daily tadalafil tablet",
+      "medicine": "daily tadalafil",
+      "kind": "Compounded",
+      "compounded": true,
+      "strength": "5 mg",
+      "form": "tablet",
+      "doses": 60,
+      "term_months": 2,
+      "prescription_included": true,
+      "price_per_dose_usd": 2.48,
+      "price_per_month_usd": 74.5,
+      "compared_cost": "$74.50 a month",
+      "advertised_price": "$149 every 2 months for 60 doses",
+      "checked_on": "2026-12-27",
+      "source": "uvghealth.com/products/tadalafil",
+      "edmedprices_url": "https://edmedprices.com/providers/uvg-health?offer=1htremu"
     },
     {
       "seller": "Blink Health",
@@ -4428,7 +6768,67 @@
       "advertised_price": "$74.95 for 30",
       "checked_on": "2026-12-22",
       "source": "blinkhealth.com/tadalafil",
-      "edmedprices_url": "https://edmedprices.com/providers/blink-health"
+      "edmedprices_url": "https://edmedprices.com/providers/blink-health?offer=18my67c"
+    },
+    {
+      "seller": "US Quick Health",
+      "seller_slug": "us-quick-health",
+      "product": "Daily tadalafil (generic Cialis), one-time order",
+      "medicine": "daily tadalafil",
+      "kind": "FDA-approved generic",
+      "compounded": false,
+      "strength": "2.5 mg",
+      "form": "tablet",
+      "doses": 30,
+      "term_months": null,
+      "prescription_included": true,
+      "price_per_dose_usd": 2.57,
+      "price_per_month_usd": 77.0,
+      "compared_cost": "$77 per 30 days (estimate)",
+      "advertised_price": "$77 for 30",
+      "checked_on": "2026-12-27",
+      "source": "usquickhealth.com/ed",
+      "edmedprices_url": "https://edmedprices.com/providers/us-quick-health?offer=zwwmh"
+    },
+    {
+      "seller": "Factor Health MD",
+      "seller_slug": "factor-health-md",
+      "product": "Tadalafil (generic Cialis)",
+      "medicine": "daily tadalafil",
+      "kind": "FDA-approved generic",
+      "compounded": false,
+      "strength": "5 mg",
+      "form": "tablet",
+      "doses": null,
+      "term_months": 1,
+      "prescription_included": true,
+      "price_per_dose_usd": null,
+      "price_per_month_usd": 79.0,
+      "compared_cost": "$79 a month",
+      "advertised_price": "$79/mo",
+      "checked_on": "2026-12-27",
+      "source": "factorhealthmd.com/erectile-dysfunction",
+      "edmedprices_url": "https://edmedprices.com/providers/factor-health-md?offer=1klfd9l"
+    },
+    {
+      "seller": "HealSend",
+      "seller_slug": "healsend",
+      "product": "Tadalafil (generic Cialis)",
+      "medicine": "daily tadalafil",
+      "kind": "FDA-approved generic",
+      "compounded": false,
+      "strength": null,
+      "form": "tablet",
+      "doses": null,
+      "term_months": 1,
+      "prescription_included": true,
+      "price_per_dose_usd": null,
+      "price_per_month_usd": 79.0,
+      "compared_cost": "$79 a month",
+      "advertised_price": "$79/mo",
+      "checked_on": "2026-12-27",
+      "source": "healsend.com/ed",
+      "edmedprices_url": "https://edmedprices.com/providers/healsend?offer=1oteblh"
     },
     {
       "seller": "Blink Health",
@@ -4448,7 +6848,7 @@
       "advertised_price": "$79.95 for 30",
       "checked_on": "2026-12-22",
       "source": "blinkhealth.com/tadalafil",
-      "edmedprices_url": "https://edmedprices.com/providers/blink-health"
+      "edmedprices_url": "https://edmedprices.com/providers/blink-health?offer=16pz6eg"
     },
     {
       "seller": "Big Ed's Meds",
@@ -4468,7 +6868,67 @@
       "advertised_price": "$261.90 every 3 months for 90 doses",
       "checked_on": "2026-12-21",
       "source": "bigedsmeds.com/erectile-dysfunction",
-      "edmedprices_url": "https://edmedprices.com/providers/bigedsmeds"
+      "edmedprices_url": "https://edmedprices.com/providers/bigedsmeds?offer=u9bxkv"
+    },
+    {
+      "seller": "ACT 2 Health",
+      "seller_slug": "act-2-health",
+      "product": "Tadalafil Daily",
+      "medicine": "daily tadalafil",
+      "kind": "FDA-approved generic",
+      "compounded": false,
+      "strength": null,
+      "form": "tablet",
+      "doses": null,
+      "term_months": 1,
+      "prescription_included": true,
+      "price_per_dose_usd": null,
+      "price_per_month_usd": 89.0,
+      "compared_cost": "$89 a month",
+      "advertised_price": "$89/mo",
+      "checked_on": "2026-12-27",
+      "source": "act2health.com/pricing/ed-treatment-cost",
+      "edmedprices_url": "https://edmedprices.com/providers/act-2-health?offer=1bog7f8"
+    },
+    {
+      "seller": "LaSara Medical Group",
+      "seller_slug": "lasara-medical-group",
+      "product": "Tadalafil (generic Cialis)",
+      "medicine": "daily tadalafil",
+      "kind": "FDA-approved generic",
+      "compounded": false,
+      "strength": null,
+      "form": "tablet",
+      "doses": null,
+      "term_months": 1,
+      "prescription_included": true,
+      "price_per_dose_usd": null,
+      "price_per_month_usd": 89.0,
+      "compared_cost": "$89 a month",
+      "advertised_price": "$89/mo",
+      "checked_on": "2026-12-27",
+      "source": "lasara.com/product/tadalafil-generic-cialis",
+      "edmedprices_url": "https://edmedprices.com/providers/lasara-medical-group?offer=wyariy"
+    },
+    {
+      "seller": "Male Excel",
+      "seller_slug": "male-excel",
+      "product": "Daily tadalafil (generic Cialis)",
+      "medicine": "daily tadalafil",
+      "kind": "FDA-approved generic",
+      "compounded": false,
+      "strength": "5 mg",
+      "form": "tablet",
+      "doses": null,
+      "term_months": 1,
+      "prescription_included": true,
+      "price_per_dose_usd": null,
+      "price_per_month_usd": 89.0,
+      "compared_cost": "$89 a month",
+      "advertised_price": "$89/mo",
+      "checked_on": "2026-12-27",
+      "source": "maleexcel.com/ed-treatment/generic-daily-cialis",
+      "edmedprices_url": "https://edmedprices.com/providers/male-excel?offer=1cziuku"
     },
     {
       "seller": "Ro",
@@ -4488,7 +6948,7 @@
       "advertised_price": "$89/mo for 30 doses",
       "checked_on": "2026-12-15",
       "source": "ro.co/erectile-dysfunction/daily-rise-gummies",
-      "edmedprices_url": "https://edmedprices.com/providers/ro"
+      "edmedprices_url": "https://edmedprices.com/providers/ro?offer=gt8ij2"
     },
     {
       "seller": "Big Ed's Meds",
@@ -4508,7 +6968,7 @@
       "advertised_price": "$90/mo for 30 doses",
       "checked_on": "2026-12-21",
       "source": "bigedsmeds.com/erectile-dysfunction",
-      "edmedprices_url": "https://edmedprices.com/providers/bigedsmeds"
+      "edmedprices_url": "https://edmedprices.com/providers/bigedsmeds?offer=180fp4y"
     },
     {
       "seller": "Reboost",
@@ -4528,7 +6988,87 @@
       "advertised_price": "from $3 per dose",
       "checked_on": "2026-12-19",
       "source": "reboost.com",
-      "edmedprices_url": "https://edmedprices.com/providers/reboost"
+      "edmedprices_url": "https://edmedprices.com/providers/reboost?offer=2mlgig"
+    },
+    {
+      "seller": "Telean Rx",
+      "seller_slug": "telean-rx",
+      "product": "Tadalafil (generic Cialis), daily, 30 tablets",
+      "medicine": "daily tadalafil",
+      "kind": "FDA-approved generic",
+      "compounded": false,
+      "strength": "2.5 mg or 5 mg",
+      "form": "tablet",
+      "doses": 30,
+      "term_months": 1,
+      "prescription_included": true,
+      "price_per_dose_usd": 3.0,
+      "price_per_month_usd": 90.0,
+      "compared_cost": "from $90 a month",
+      "advertised_price": "from $90/mo for 30 doses",
+      "checked_on": "2026-12-27",
+      "source": "teleanrx.com/tadalafil",
+      "edmedprices_url": "https://edmedprices.com/providers/telean-rx?offer=sxfozt"
+    },
+    {
+      "seller": "ZYNDIO",
+      "seller_slug": "zyndio",
+      "product": "Daily Tadalafil, 2.5 mg / 5 mg daily",
+      "medicine": "daily tadalafil",
+      "kind": "FDA-approved generic",
+      "compounded": false,
+      "strength": "2.5 mg",
+      "form": "tablet",
+      "doses": null,
+      "term_months": 1,
+      "prescription_included": true,
+      "price_per_dose_usd": null,
+      "price_per_month_usd": 90.0,
+      "compared_cost": "from $90 a month",
+      "advertised_price": "from $90/mo",
+      "checked_on": "2026-12-27",
+      "source": "zyndio.com/therapies/erectile-dysfunction",
+      "edmedprices_url": "https://edmedprices.com/providers/zyndio?offer=gltkpz"
+    },
+    {
+      "seller": "Harmony Wellness Clinic",
+      "seller_slug": "harmony-wellness-clinic",
+      "product": "Daily Tadalafil tablet",
+      "medicine": "daily tadalafil",
+      "kind": "Compounded",
+      "compounded": true,
+      "strength": null,
+      "form": null,
+      "doses": null,
+      "term_months": 1,
+      "prescription_included": true,
+      "price_per_dose_usd": null,
+      "price_per_month_usd": 99.0,
+      "compared_cost": "$99 a month",
+      "advertised_price": "$99/mo",
+      "checked_on": "2026-12-27",
+      "source": "harmonywellnessclinic.com/products/tadalafil",
+      "edmedprices_url": "https://edmedprices.com/providers/harmony-wellness-clinic?offer=1j8assx"
+    },
+    {
+      "seller": "Zera Health",
+      "seller_slug": "zera-health",
+      "product": "Tadalafil 5mg",
+      "medicine": "daily tadalafil",
+      "kind": "Compounded",
+      "compounded": true,
+      "strength": "5 mg",
+      "form": null,
+      "doses": null,
+      "term_months": 1,
+      "prescription_included": true,
+      "price_per_dose_usd": null,
+      "price_per_month_usd": 99.0,
+      "compared_cost": "$99 a month",
+      "advertised_price": "$99/mo",
+      "checked_on": "2026-12-27",
+      "source": "zerahealth.org/treatments/tadalafil.html",
+      "edmedprices_url": "https://edmedprices.com/providers/zera-health?offer=1exhukp"
     },
     {
       "seller": "BlueChew",
@@ -4548,7 +7088,7 @@
       "advertised_price": "$100/mo for 30 doses",
       "checked_on": "2026-12-22",
       "source": "bluechew.com/blogs/lifestyle/bluechew-cost-what-you-need-to-know",
-      "edmedprices_url": "https://edmedprices.com/providers/bluechew"
+      "edmedprices_url": "https://edmedprices.com/providers/bluechew?offer=toe4vf"
     },
     {
       "seller": "Blink Health",
@@ -4568,7 +7108,7 @@
       "advertised_price": "$105 for 30",
       "checked_on": "2026-12-22",
       "source": "blinkhealth.com/tadalafil",
-      "edmedprices_url": "https://edmedprices.com/providers/blink-health"
+      "edmedprices_url": "https://edmedprices.com/providers/blink-health?offer=1taf73a"
     },
     {
       "seller": "Blink Health",
@@ -4588,7 +7128,47 @@
       "advertised_price": "$105 for 30",
       "checked_on": "2026-12-22",
       "source": "blinkhealth.com/tadalafil",
-      "edmedprices_url": "https://edmedprices.com/providers/blink-health"
+      "edmedprices_url": "https://edmedprices.com/providers/blink-health?offer=1x2kl5q"
+    },
+    {
+      "seller": "Sovi",
+      "seller_slug": "sovi",
+      "product": "Daily Boost Pill (tadalafil)",
+      "medicine": "daily tadalafil",
+      "kind": "Compounded",
+      "compounded": true,
+      "strength": null,
+      "form": "tablet",
+      "doses": 28,
+      "term_months": null,
+      "prescription_included": true,
+      "price_per_dose_usd": 3.54,
+      "price_per_month_usd": 106.07,
+      "compared_cost": "$106.07 per 30 days (estimate)",
+      "advertised_price": "$99 for 28",
+      "checked_on": "2026-12-27",
+      "source": "sovi.care/ed",
+      "edmedprices_url": "https://edmedprices.com/providers/sovi?offer=1xoo3y6"
+    },
+    {
+      "seller": "Agile Telehealth",
+      "seller_slug": "agile-telehealth",
+      "product": "Daily Boost (tadalafil, daily low dose)",
+      "medicine": "daily tadalafil",
+      "kind": "Compounded",
+      "compounded": true,
+      "strength": null,
+      "form": null,
+      "doses": null,
+      "term_months": 1,
+      "prescription_included": true,
+      "price_per_dose_usd": null,
+      "price_per_month_usd": 112.0,
+      "compared_cost": "$112 a month",
+      "advertised_price": "$112/mo",
+      "checked_on": "2026-12-27",
+      "source": "agiletelehealth.com/ed",
+      "edmedprices_url": "https://edmedprices.com/providers/agile-telehealth?offer=1m41uq9"
     },
     {
       "seller": "Tides Health",
@@ -4608,7 +7188,7 @@
       "advertised_price": "$112 every 4 weeks for 28 doses",
       "checked_on": "2026-12-22",
       "source": "tides-health.com/pricing",
-      "edmedprices_url": "https://edmedprices.com/providers/tides-health"
+      "edmedprices_url": "https://edmedprices.com/providers/tides-health?offer=dz7w7w"
     },
     {
       "seller": "Vitals Vault",
@@ -4628,7 +7208,7 @@
       "advertised_price": "$387 every 90 days for 90 doses",
       "checked_on": "2026-12-19",
       "source": "vitalsvault.com/treatments/mens-tadalafil",
-      "edmedprices_url": "https://edmedprices.com/providers/vitals-vault"
+      "edmedprices_url": "https://edmedprices.com/providers/vitals-vault?offer=1c5i0qa"
     },
     {
       "seller": "Pepti",
@@ -4648,7 +7228,7 @@
       "advertised_price": "$129 every 28 days for 28 doses",
       "checked_on": "2026-12-18",
       "source": "hellopepti.com/peptide/drive",
-      "edmedprices_url": "https://edmedprices.com/providers/pepti"
+      "edmedprices_url": "https://edmedprices.com/providers/pepti?offer=u1d0xc"
     },
     {
       "seller": "Pepti",
@@ -4668,7 +7248,7 @@
       "advertised_price": "$139 every 28 days for 28 doses",
       "checked_on": "2026-12-18",
       "source": "hellopepti.com/peptide/drive",
-      "edmedprices_url": "https://edmedprices.com/providers/pepti"
+      "edmedprices_url": "https://edmedprices.com/providers/pepti?offer=gzi9i4"
     },
     {
       "seller": "Marley Drug",
@@ -4688,7 +7268,7 @@
       "advertised_price": "$200 for 30",
       "checked_on": "2026-12-21",
       "source": "marleydrug.com/sildenafil-and-tadalafil",
-      "edmedprices_url": "https://edmedprices.com/providers/marley-drug"
+      "edmedprices_url": "https://edmedprices.com/providers/marley-drug?offer=1ag0nz2"
     },
     {
       "seller": "Ro",
@@ -4708,7 +7288,7 @@
       "advertised_price": "from $240/mo for 30 doses",
       "checked_on": "2026-12-15",
       "source": "ro.co/erectile-dysfunction/tadalafil",
-      "edmedprices_url": "https://edmedprices.com/providers/ro"
+      "edmedprices_url": "https://edmedprices.com/providers/ro?offer=jyuogi"
     },
     {
       "seller": "KwikMed",
@@ -4728,7 +7308,7 @@
       "advertised_price": "$882 for 90",
       "checked_on": "2026-12-21",
       "source": "kwikmed.com/buy-tadalafil-for-once-daily-use",
-      "edmedprices_url": "https://edmedprices.com/providers/kwikmed"
+      "edmedprices_url": "https://edmedprices.com/providers/kwikmed?offer=3h8a31"
     },
     {
       "seller": "eDrugstore",
@@ -4748,7 +7328,7 @@
       "advertised_price": "$345 for 30",
       "checked_on": "2026-12-25",
       "source": "edrugstore.com/erectile-dysfunction/tadalafil-daily-use",
-      "edmedprices_url": "https://edmedprices.com/providers/edrugstore"
+      "edmedprices_url": "https://edmedprices.com/providers/edrugstore?offer=10hzekw"
     },
     {
       "seller": "KwikMed",
@@ -4768,7 +7348,7 @@
       "advertised_price": "$352 for 30",
       "checked_on": "2026-12-21",
       "source": "kwikmed.com/buy-tadalafil-for-once-daily-use",
-      "edmedprices_url": "https://edmedprices.com/providers/kwikmed"
+      "edmedprices_url": "https://edmedprices.com/providers/kwikmed?offer=d8it6b"
     }
   ]
 }
