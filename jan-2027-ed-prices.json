@@ -3,20 +3,20 @@
   "published_by": "EDmedPrices.com",
   "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
   "disclosure": "Some of the links are from our partners. We might earn a commission if you click one.",
-  "latest_verified_on": "2026-12-25",
-  "sellers_tracked": 76,
-  "offers_tracked": 514,
-  "summary": "In December 2026, US online ED treatment with a prescription included starts at $1.50/dose for generic sildenafil (RocketRX; recommended: Affinity Direct, $2.27/dose; median clinic $4/dose across 25 clinics), or from $0.14/dose at a cash pharmacy with your own prescription (Mark Cuban Cost Plus Drug Company); without one, Sesame's $39 online visit and, if prescribed, 90 tablets there come to $54.32, about $0.60 each. Generic tadalafil (Cialis) starts at $1.63/dose online (Surna Health; recommended: Affinity Direct, $2.27/dose; median $5/dose across 24 clinics), daily tadalafil 2.5 mg or 5 mg starts at $22.67/month (Affinity Direct; median $49/month), and most bundled online clinics include the clinician consultation at $0.",
+  "latest_verified_on": "2026-12-28",
+  "sellers_tracked": 186,
+  "offers_tracked": 929,
+  "summary": "In December 2026, US online ED treatment with a prescription included starts at $0.82/dose for generic sildenafil (PrideRX; recommended: Ro, $4/dose, from $32/mo for 8 doses of 25 mg; about $2.27 a dose at Affinity Direct if you pay 6 months at once; median clinic $3.67/dose across 37 clinics with FDA-approved tablets), or from $0.14/dose at a cash pharmacy with your own prescription (Mark Cuban Cost Plus Drug Company); without one, Sesame's $39 online visit and, if prescribed, 90 tablets there come to $54.32, about $0.60 each. Generic tadalafil (Cialis) starts at $0.82/dose online (PrideRX; recommended: Wellorithm, $2.63/dose, $237 every 12 weeks for 90 doses, or $109 every 4 weeks for 30 doses; about $2.27 a dose at Affinity Direct if you pay 6 months at once; median $3.64/dose across 36 clinics with FDA-approved tablets), daily tadalafil 2.5 mg or 5 mg starts at $22.67/month (Affinity Direct; median $59.50/month), and most bundled online clinics include the clinician consultation at $0.",
   "visit_plus_pharmacy_benchmark": "Sesame $39 online visit + Mark Cuban Cost Plus Drug Company: The visit and 90 tablets of sildenafil 100 mg come to $54.32 (its posted $5.25 standard shipping included).",
   "price_benchmarks": [
     {
       "slug": "sildenafil",
       "label": "Sildenafil (generic Viagra)",
       "unit": "dose",
-      "seller_count": 48,
-      "lowest_clinic_usd": 1.5,
-      "lowest_clinic_seller": "RocketRX",
-      "median_clinic_usd": 4,
+      "seller_count": 101,
+      "lowest_clinic_usd": 0.82,
+      "lowest_clinic_seller": "PrideRX",
+      "median_clinic_usd": 3.67,
       "lowest_pharmacy_usd": 0.14,
       "lowest_pharmacy_seller": "Mark Cuban Cost Plus Drug Company",
       "page": "https://edmedprices.com/prices/sildenafil"
@@ -25,10 +25,10 @@
       "slug": "tadalafil",
       "label": "Tadalafil (generic Cialis)",
       "unit": "dose",
-      "seller_count": 42,
-      "lowest_clinic_usd": 1.63,
-      "lowest_clinic_seller": "Surna Health",
-      "median_clinic_usd": 5,
+      "seller_count": 94,
+      "lowest_clinic_usd": 0.82,
+      "lowest_clinic_seller": "PrideRX",
+      "median_clinic_usd": 3.64,
       "lowest_pharmacy_usd": 0.17,
       "lowest_pharmacy_seller": "Mark Cuban Cost Plus Drug Company",
       "page": "https://edmedprices.com/prices/tadalafil"
@@ -37,10 +37,10 @@
       "slug": "daily-tadalafil",
       "label": "Daily tadalafil (2.5 or 5 mg)",
       "unit": "month",
-      "seller_count": 30,
+      "seller_count": 57,
       "lowest_clinic_usd": 22.67,
       "lowest_clinic_seller": "Affinity Direct",
-      "median_clinic_usd": 49,
+      "median_clinic_usd": 59.5,
       "lowest_pharmacy_usd": 4.24,
       "lowest_pharmacy_seller": "Mark Cuban Cost Plus Drug Company",
       "page": "https://edmedprices.com/prices/daily-tadalafil"
@@ -49,7 +49,7 @@
       "slug": "vardenafil",
       "label": "Vardenafil (generic Levitra)",
       "unit": "dose",
-      "seller_count": 12,
+      "seller_count": 18,
       "lowest_clinic_usd": 3,
       "lowest_clinic_seller": "RedBox Rx",
       "median_clinic_usd": 42,
@@ -73,7 +73,7 @@
       "slug": "viagra",
       "label": "Brand Viagra",
       "unit": "dose",
-      "seller_count": 8,
+      "seller_count": 10,
       "lowest_clinic_usd": 90,
       "lowest_clinic_seller": "Ro",
       "median_clinic_usd": 120,
@@ -85,10 +85,10 @@
       "slug": "cialis",
       "label": "Brand Cialis",
       "unit": "dose",
-      "seller_count": 6,
-      "lowest_clinic_usd": 29,
-      "lowest_clinic_seller": "Rex MD",
-      "median_clinic_usd": 90,
+      "seller_count": 10,
+      "lowest_clinic_usd": 25.75,
+      "lowest_clinic_seller": "US Quick Health",
+      "median_clinic_usd": 75,
       "lowest_pharmacy_usd": 60.81,
       "lowest_pharmacy_seller": "Amazon Pharmacy",
       "page": "https://edmedprices.com/prices/cialis"
@@ -105,6 +105,8 @@
         "price_label": "about $2.27 a dose",
         "compared_cost_usd": 2.27,
         "quoted_price": "$136 every 6 months for 60 doses",
+        "entry_option": "or $42.50/mo for 10 doses",
+        "plan_unstated": false,
         "visit_fee": "$0 (included)",
         "shipping": "Free discreet shipping",
         "hsa_fsa": "HSA/FSA eligible (receipt)",
@@ -112,7 +114,7 @@
         "reader_code_note": null,
         "verified_on": "2026-12-17",
         "source": "Affinity Direct's site",
-        "edmedprices_url": "https://edmedprices.com/providers/affinity-direct"
+        "edmedprices_url": "https://edmedprices.com/providers/affinity-direct?offer=p8acc"
       },
       {
         "clinic": "Helimeds",
@@ -123,6 +125,8 @@
         "price_label": "about $2.50 a dose",
         "compared_cost_usd": 2.5,
         "quoted_price": "$160 every 3 months for 64 doses",
+        "entry_option": "or $36/mo for 8 doses",
+        "plan_unstated": false,
         "visit_fee": "$0 (included)",
         "shipping": "Free shipping",
         "hsa_fsa": "Not stated",
@@ -130,7 +134,7 @@
         "reader_code_note": null,
         "verified_on": "2026-12-22",
         "source": "Helimeds' site",
-        "edmedprices_url": "https://edmedprices.com/providers/helimeds"
+        "edmedprices_url": "https://edmedprices.com/providers/helimeds?offer=5ysj39"
       },
       {
         "clinic": "Ro",
@@ -141,6 +145,8 @@
         "price_label": "from $4 a dose",
         "compared_cost_usd": 4,
         "quoted_price": "from $32/mo for 8 doses",
+        "entry_option": null,
+        "plan_unstated": false,
         "visit_fee": "Included / varies",
         "shipping": "Free discreet shipping",
         "hsa_fsa": "HSA/FSA eligible (receipt)",
@@ -148,7 +154,7 @@
         "reader_code_note": null,
         "verified_on": "2026-12-15",
         "source": "Ro's site",
-        "edmedprices_url": "https://edmedprices.com/providers/ro"
+        "edmedprices_url": "https://edmedprices.com/providers/ro?offer=mbknkq"
       },
       {
         "clinic": "Hims",
@@ -159,6 +165,8 @@
         "price_label": "from $4 a dose",
         "compared_cost_usd": 4,
         "quoted_price": "from $4 per dose",
+        "entry_option": "its plan is $264 every 12 months",
+        "plan_unstated": false,
         "visit_fee": "$0 (included)",
         "shipping": "Free discreet shipping",
         "hsa_fsa": "Not stated",
@@ -166,7 +174,7 @@
         "reader_code_note": null,
         "verified_on": "2026-12-22",
         "source": "Hims' site",
-        "edmedprices_url": "https://edmedprices.com/providers/hims"
+        "edmedprices_url": "https://edmedprices.com/providers/hims?offer=cxci5u"
       },
       {
         "clinic": "HealthyMale",
@@ -177,6 +185,8 @@
         "price_label": "about $3.95 a dose",
         "compared_cost_usd": 3.95,
         "quoted_price": "$79 for 20",
+        "entry_option": null,
+        "plan_unstated": false,
         "visit_fee": "$0 (included)",
         "shipping": "Free over $50",
         "hsa_fsa": "HSA/FSA eligible (receipt)",
@@ -184,7 +194,7 @@
         "reader_code_note": null,
         "verified_on": "2026-12-22",
         "source": "HealthyMale's site",
-        "edmedprices_url": "https://edmedprices.com/providers/healthymale"
+        "edmedprices_url": "https://edmedprices.com/providers/healthymale?offer=pb9u6e"
       },
       {
         "clinic": "HealthRX",
@@ -195,6 +205,8 @@
         "price_label": "about $5.14 a dose",
         "compared_cost_usd": 5.14,
         "quoted_price": "$72/mo on the 3-month plan, 14 doses a month",
+        "entry_option": null,
+        "plan_unstated": false,
         "visit_fee": "$0 (included)",
         "shipping": "Free shipping",
         "hsa_fsa": "Not stated",
@@ -202,25 +214,7 @@
         "reader_code_note": null,
         "verified_on": "2026-12-24",
         "source": "HealthRX's site",
-        "edmedprices_url": "https://edmedprices.com/providers/healthrx"
-      },
-      {
-        "clinic": "Lemonaid Health",
-        "provider_slug": "lemonaid",
-        "product": "Generic sildenafil 20 mg",
-        "fda_approved": true,
-        "kind": "FDA-approved generic",
-        "price_label": "$2 a 20 mg tablet",
-        "compared_cost_usd": 2,
-        "quoted_price": "$2 per dose",
-        "visit_fee": "$25 visit fee",
-        "shipping": "Free discreet shipping",
-        "hsa_fsa": "Not stated",
-        "reader_code": null,
-        "reader_code_note": null,
-        "verified_on": "2026-12-22",
-        "source": "Lemonaid Health's site",
-        "edmedprices_url": "https://edmedprices.com/providers/lemonaid"
+        "edmedprices_url": "https://edmedprices.com/providers/healthrx?offer=1w1wv5x"
       },
       {
         "clinic": "Reboost",
@@ -231,6 +225,8 @@
         "price_label": "from $5 a dose",
         "compared_cost_usd": 5,
         "quoted_price": "from $5 per dose",
+        "entry_option": null,
+        "plan_unstated": false,
         "visit_fee": "$0 (included)",
         "shipping": "Free shipping",
         "hsa_fsa": "HSA/FSA eligible (receipt)",
@@ -238,25 +234,47 @@
         "reader_code_note": "Use code SUPER50 at checkout for $50 off (Reboost ED orders, through 2 Mar 2027).",
         "verified_on": "2026-12-19",
         "source": "Reboost's site",
-        "edmedprices_url": "https://edmedprices.com/providers/reboost"
+        "edmedprices_url": "https://edmedprices.com/providers/reboost?offer=1n6l81u"
       },
       {
-        "clinic": "RedBox Rx",
-        "provider_slug": "redbox-rx",
-        "product": "Sildenafil 20 mg tablets, FDA-approved generic Viagra",
-        "fda_approved": true,
-        "kind": "FDA-approved generic",
-        "price_label": "$1 a 20 mg tablet",
-        "compared_cost_usd": 1,
-        "quoted_price": "$1 per dose",
-        "visit_fee": "$0 (included)",
+        "clinic": "Vitals Vault",
+        "provider_slug": "vitals-vault",
+        "product": "Compounded Sildenafil 100 mg (90-day supply)",
+        "fda_approved": false,
+        "kind": "Compounded",
+        "price_label": "$5.81 a dose",
+        "compared_cost_usd": 5.81,
+        "quoted_price": "$209 every 90 days",
+        "entry_option": null,
+        "plan_unstated": false,
+        "visit_fee": "$20 visit fee",
         "shipping": "Free discreet shipping",
         "hsa_fsa": "Not stated",
         "reader_code": null,
         "reader_code_note": null,
-        "verified_on": "2026-12-22",
-        "source": "RedBox Rx's site",
-        "edmedprices_url": "https://edmedprices.com/providers/redbox-rx"
+        "verified_on": "2026-12-19",
+        "source": "Vitals Vault's site",
+        "edmedprices_url": "https://edmedprices.com/providers/vitals-vault?offer=11udlo5"
+      },
+      {
+        "clinic": "PrideRX",
+        "provider_slug": "priderx",
+        "product": "Sildenafil (generic Viagra)",
+        "fda_approved": true,
+        "kind": "FDA-approved generic",
+        "price_label": "about $0.82 a dose",
+        "compared_cost_usd": 0.82,
+        "quoted_price": "$69 every 6 months for 84 doses",
+        "entry_option": null,
+        "plan_unstated": false,
+        "visit_fee": "$0 (included)",
+        "shipping": "Free shipping",
+        "hsa_fsa": "Not stated",
+        "reader_code": null,
+        "reader_code_note": null,
+        "verified_on": "2026-12-27",
+        "source": "PrideRX's site",
+        "edmedprices_url": "https://edmedprices.com/providers/priderx?offer=8by7hv"
       }
     ],
     "tadalafil": [
@@ -269,6 +287,8 @@
         "price_label": "$2.63 a dose",
         "compared_cost_usd": 2.63,
         "quoted_price": "$237 every 12 weeks for 90 doses",
+        "entry_option": "or $109 every 4 weeks for 30 doses",
+        "plan_unstated": false,
         "visit_fee": "$0 (included)",
         "shipping": "Free shipping",
         "hsa_fsa": "HSA/FSA eligible (receipt)",
@@ -276,7 +296,7 @@
         "reader_code_note": null,
         "verified_on": "2026-12-25",
         "source": "Wellorithm's site",
-        "edmedprices_url": "https://edmedprices.com/providers/wellorithm"
+        "edmedprices_url": "https://edmedprices.com/providers/wellorithm?offer=10g2ojt"
       },
       {
         "clinic": "Affinity Direct",
@@ -287,6 +307,8 @@
         "price_label": "about $2.27 a dose",
         "compared_cost_usd": 2.27,
         "quoted_price": "$136 every 6 months for 60 doses",
+        "entry_option": "or $42.50/mo for 10 doses",
+        "plan_unstated": false,
         "visit_fee": "$0 (included)",
         "shipping": "Free discreet shipping",
         "hsa_fsa": "HSA/FSA eligible (receipt)",
@@ -294,7 +316,7 @@
         "reader_code_note": null,
         "verified_on": "2026-12-17",
         "source": "Affinity Direct's site",
-        "edmedprices_url": "https://edmedprices.com/providers/affinity-direct"
+        "edmedprices_url": "https://edmedprices.com/providers/affinity-direct?offer=1v9rh0x"
       },
       {
         "clinic": "HealthRX",
@@ -305,6 +327,8 @@
         "price_label": "about $5.71 a dose",
         "compared_cost_usd": 5.71,
         "quoted_price": "$80/mo on the 3-month plan, 14 doses a month",
+        "entry_option": null,
+        "plan_unstated": false,
         "visit_fee": "$0 (included)",
         "shipping": "Free shipping",
         "hsa_fsa": "Not stated",
@@ -312,7 +336,7 @@
         "reader_code_note": null,
         "verified_on": "2026-12-24",
         "source": "HealthRX's site",
-        "edmedprices_url": "https://edmedprices.com/providers/healthrx"
+        "edmedprices_url": "https://edmedprices.com/providers/healthrx?offer=1ew8mhu"
       },
       {
         "clinic": "ProvnRx",
@@ -323,6 +347,8 @@
         "price_label": "about $6 a dose",
         "compared_cost_usd": 6,
         "quoted_price": "$48/mo for 8 doses",
+        "entry_option": null,
+        "plan_unstated": false,
         "visit_fee": "Not stated",
         "shipping": "Free discreet shipping",
         "hsa_fsa": "HSA/FSA eligible (receipt)",
@@ -330,7 +356,7 @@
         "reader_code_note": null,
         "verified_on": "2026-12-24",
         "source": "ProvnRx's site",
-        "edmedprices_url": "https://edmedprices.com/providers/provnrx"
+        "edmedprices_url": "https://edmedprices.com/providers/provnrx?offer=6v008b"
       },
       {
         "clinic": "Reboost",
@@ -341,6 +367,8 @@
         "price_label": "from $10 a dose",
         "compared_cost_usd": 10,
         "quoted_price": "from $10 per dose",
+        "entry_option": null,
+        "plan_unstated": false,
         "visit_fee": "$0 (included)",
         "shipping": "Free shipping",
         "hsa_fsa": "HSA/FSA eligible (receipt)",
@@ -348,7 +376,7 @@
         "reader_code_note": "Use code SUPER50 at checkout for $50 off (Reboost ED orders, through 2 Mar 2027).",
         "verified_on": "2026-12-19",
         "source": "Reboost's site",
-        "edmedprices_url": "https://edmedprices.com/providers/reboost"
+        "edmedprices_url": "https://edmedprices.com/providers/reboost?offer=bi881v"
       },
       {
         "clinic": "Ro",
@@ -359,6 +387,8 @@
         "price_label": "from $44 a dose",
         "compared_cost_usd": 44,
         "quoted_price": "from $176/mo for 4 doses",
+        "entry_option": null,
+        "plan_unstated": false,
         "visit_fee": "Included / varies",
         "shipping": "Free discreet shipping",
         "hsa_fsa": "HSA/FSA eligible (receipt)",
@@ -366,7 +396,27 @@
         "reader_code_note": null,
         "verified_on": "2026-12-15",
         "source": "Ro's site",
-        "edmedprices_url": "https://edmedprices.com/providers/ro"
+        "edmedprices_url": "https://edmedprices.com/providers/ro?offer=p6jtb3"
+      },
+      {
+        "clinic": "PrideRX",
+        "provider_slug": "priderx",
+        "product": "Tadalafil (generic Cialis)",
+        "fda_approved": true,
+        "kind": "FDA-approved generic",
+        "price_label": "about $0.82 a dose",
+        "compared_cost_usd": 0.82,
+        "quoted_price": "$69 every 6 months for 84 doses",
+        "entry_option": null,
+        "plan_unstated": false,
+        "visit_fee": "$0 (included)",
+        "shipping": "Free shipping",
+        "hsa_fsa": "Not stated",
+        "reader_code": null,
+        "reader_code_note": null,
+        "verified_on": "2026-12-27",
+        "source": "PrideRX's site",
+        "edmedprices_url": "https://edmedprices.com/providers/priderx?offer=106kxpn"
       },
       {
         "clinic": "Surna Health",
@@ -377,6 +427,8 @@
         "price_label": "about $1.63 a dose",
         "compared_cost_usd": 1.63,
         "quoted_price": "$147 every 3 months for 90 doses",
+        "entry_option": null,
+        "plan_unstated": false,
         "visit_fee": "$0 (included)",
         "shipping": "From $10 standard shipping",
         "hsa_fsa": "HSA/FSA eligible (receipt)",
@@ -384,25 +436,7 @@
         "reader_code_note": null,
         "verified_on": "2026-12-24",
         "source": "Surna Health's site",
-        "edmedprices_url": "https://edmedprices.com/providers/surna-health"
-      },
-      {
-        "clinic": "Friday Plans",
-        "provider_slug": "friday-plans",
-        "product": "Generic Cialis (tadalafil)",
-        "fda_approved": true,
-        "kind": "FDA-approved generic",
-        "price_label": "$1.99 a dose",
-        "compared_cost_usd": 1.99,
-        "quoted_price": "$1.99 per dose",
-        "visit_fee": "$0 (included)",
-        "shipping": "Free shipping",
-        "hsa_fsa": "Not stated",
-        "reader_code": null,
-        "reader_code_note": null,
-        "verified_on": "2026-12-22",
-        "source": "Friday Plans' site",
-        "edmedprices_url": "https://edmedprices.com/providers/friday-plans"
+        "edmedprices_url": "https://edmedprices.com/providers/surna-health?offer=fnj81s"
       }
     ],
     "daily_tadalafil": [
@@ -415,6 +449,8 @@
         "price_label": "$22.67 a month",
         "compared_cost_usd": 22.67,
         "quoted_price": "$136 every 6 months for 180 doses",
+        "entry_option": "or $42.50/mo for 30 doses",
+        "plan_unstated": false,
         "visit_fee": "$0 (included)",
         "shipping": "Free discreet shipping",
         "hsa_fsa": "HSA/FSA eligible (receipt)",
@@ -422,7 +458,7 @@
         "reader_code_note": null,
         "verified_on": "2026-12-17",
         "source": "Affinity Direct's site",
-        "edmedprices_url": "https://edmedprices.com/providers/affinity-direct"
+        "edmedprices_url": "https://edmedprices.com/providers/affinity-direct?offer=ld29lg"
       },
       {
         "clinic": "Hims",
@@ -433,6 +469,8 @@
         "price_label": "from $40 a month",
         "compared_cost_usd": 40,
         "quoted_price": "from $40/mo",
+        "entry_option": null,
+        "plan_unstated": true,
         "visit_fee": "$0 (included)",
         "shipping": "Free discreet shipping",
         "hsa_fsa": "Not stated",
@@ -440,7 +478,7 @@
         "reader_code_note": null,
         "verified_on": "2026-12-22",
         "source": "Hims' site",
-        "edmedprices_url": "https://edmedprices.com/providers/hims"
+        "edmedprices_url": "https://edmedprices.com/providers/hims?offer=1lyz1b9"
       },
       {
         "clinic": "Helimeds",
@@ -451,6 +489,8 @@
         "price_label": "$45 a month",
         "compared_cost_usd": 45,
         "quoted_price": "$135 every 3 months for 90 doses",
+        "entry_option": "or $59/mo for 30 doses",
+        "plan_unstated": false,
         "visit_fee": "$0 (included)",
         "shipping": "Free shipping",
         "hsa_fsa": "Not stated",
@@ -458,7 +498,7 @@
         "reader_code_note": null,
         "verified_on": "2026-12-22",
         "source": "Helimeds' site",
-        "edmedprices_url": "https://edmedprices.com/providers/helimeds"
+        "edmedprices_url": "https://edmedprices.com/providers/helimeds?offer=1ku2jav"
       },
       {
         "clinic": "HealthRX",
@@ -469,6 +509,8 @@
         "price_label": "$56 a month",
         "compared_cost_usd": 56,
         "quoted_price": "$56/mo on the 3-month plan, 30 doses a month",
+        "entry_option": null,
+        "plan_unstated": false,
         "visit_fee": "$0 (included)",
         "shipping": "Free shipping",
         "hsa_fsa": "Not stated",
@@ -476,7 +518,7 @@
         "reader_code_note": null,
         "verified_on": "2026-12-24",
         "source": "HealthRX's site",
-        "edmedprices_url": "https://edmedprices.com/providers/healthrx"
+        "edmedprices_url": "https://edmedprices.com/providers/healthrx?offer=1edtdf7"
       },
       {
         "clinic": "VevaMD",
@@ -487,6 +529,8 @@
         "price_label": "from $69 a month",
         "compared_cost_usd": 69,
         "quoted_price": "from $69/mo",
+        "entry_option": null,
+        "plan_unstated": false,
         "visit_fee": "$0 (included)",
         "shipping": "Discreet (fee not stated)",
         "hsa_fsa": "Not stated",
@@ -494,7 +538,7 @@
         "reader_code_note": null,
         "verified_on": "2026-12-24",
         "source": "VevaMD's site",
-        "edmedprices_url": "https://edmedprices.com/providers/vevamd"
+        "edmedprices_url": "https://edmedprices.com/providers/vevamd?offer=1co0vab"
       },
       {
         "clinic": "Ro",
@@ -505,6 +549,8 @@
         "price_label": "$69 a month",
         "compared_cost_usd": 69,
         "quoted_price": "$207 every 3 months for 90 doses",
+        "entry_option": "or $89/mo for 30 doses",
+        "plan_unstated": false,
         "visit_fee": "Included / varies",
         "shipping": "Free discreet shipping",
         "hsa_fsa": "HSA/FSA eligible (receipt)",
@@ -512,7 +558,7 @@
         "reader_code_note": null,
         "verified_on": "2026-12-15",
         "source": "Ro's site",
-        "edmedprices_url": "https://edmedprices.com/providers/ro"
+        "edmedprices_url": "https://edmedprices.com/providers/ro?offer=brnmlk"
       },
       {
         "clinic": "Reboost",
@@ -523,6 +569,8 @@
         "price_label": "from $90 per 30 days (estimate)",
         "compared_cost_usd": 90,
         "quoted_price": "from $3 per dose",
+        "entry_option": null,
+        "plan_unstated": false,
         "visit_fee": "$0 (included)",
         "shipping": "Free shipping",
         "hsa_fsa": "HSA/FSA eligible (receipt)",
@@ -530,7 +578,7 @@
         "reader_code_note": "Use code SUPER50 at checkout for $50 off (Reboost ED orders, through 2 Mar 2027).",
         "verified_on": "2026-12-19",
         "source": "Reboost's site",
-        "edmedprices_url": "https://edmedprices.com/providers/reboost"
+        "edmedprices_url": "https://edmedprices.com/providers/reboost?offer=2mlgig"
       },
       {
         "clinic": "Tides Health",
@@ -541,6 +589,8 @@
         "price_label": "$112 every 4 weeks",
         "compared_cost_usd": 120,
         "quoted_price": "$112 every 4 weeks for 28 doses",
+        "entry_option": null,
+        "plan_unstated": false,
         "visit_fee": "$0 (included)",
         "shipping": "Discreet (fee not stated)",
         "hsa_fsa": "Accepts HSA/FSA card",
@@ -548,7 +598,7 @@
         "reader_code_note": "Use code EDMEDPRICES at checkout for $40 off first order, $72 instead of $112 (New customers, men 21 and older, through 31 Dec 2027). For men 21 and older. Prescription required. A licensed provider decides if treatment is right for you. Compounded medications are not FDA-approved.",
         "verified_on": "2026-12-22",
         "source": "Tides Health's site",
-        "edmedprices_url": "https://edmedprices.com/providers/tides-health"
+        "edmedprices_url": "https://edmedprices.com/providers/tides-health?offer=dz7w7w"
       }
     ],
     "combinations_compounded": [
@@ -561,6 +611,8 @@
         "price_label": "from $1.63 a dose",
         "compared_cost_usd": 1.63,
         "quoted_price": "from $1.63 per dose",
+        "entry_option": null,
+        "plan_unstated": false,
         "visit_fee": "$0 (included)",
         "shipping": "Free discreet shipping",
         "hsa_fsa": "Not stated",
@@ -568,25 +620,7 @@
         "reader_code_note": null,
         "verified_on": "2026-12-22",
         "source": "Hims' site",
-        "edmedprices_url": "https://edmedprices.com/providers/hims"
-      },
-      {
-        "clinic": "HealthyMale",
-        "provider_slug": "healthymale",
-        "product": "ED4 Chew (tadalafil 5 mg + vardenafil 5 mg, compounded chew), 90 chews",
-        "fda_approved": false,
-        "kind": "Compounded",
-        "price_label": "about $3.10 a dose",
-        "compared_cost_usd": 3.1,
-        "quoted_price": "$279 for 90",
-        "visit_fee": "$0 (included)",
-        "shipping": "Free over $50",
-        "hsa_fsa": "HSA/FSA eligible (receipt)",
-        "reader_code": null,
-        "reader_code_note": null,
-        "verified_on": "2026-12-22",
-        "source": "HealthyMale's site",
-        "edmedprices_url": "https://edmedprices.com/providers/healthymale"
+        "edmedprices_url": "https://edmedprices.com/providers/hims?offer=20lrjh"
       },
       {
         "clinic": "BraveRX",
@@ -597,6 +631,8 @@
         "price_label": "about $3.53 a dose",
         "compared_cost_usd": 3.53,
         "quoted_price": "$106/mo on the 3-month plan, 30 doses a month",
+        "entry_option": null,
+        "plan_unstated": false,
         "visit_fee": "$0 (included)",
         "shipping": "Free discreet shipping",
         "hsa_fsa": "Not stated",
@@ -604,25 +640,27 @@
         "reader_code_note": null,
         "verified_on": "2026-12-14",
         "source": "BraveRX's site",
-        "edmedprices_url": "https://edmedprices.com/providers/braverx"
+        "edmedprices_url": "https://edmedprices.com/providers/braverx?offer=13afgk1"
       },
       {
-        "clinic": "Strut Health",
-        "provider_slug": "strut-health",
-        "product": "SuperStrut 4-in-1 (low strength)",
+        "clinic": "HealthyMale",
+        "provider_slug": "healthymale",
+        "product": "ED4 Chew (tadalafil 5 mg + vardenafil 5 mg, compounded chew), 90 chews",
         "fda_approved": false,
         "kind": "Compounded",
-        "price_label": "about $7.90 a dose",
-        "compared_cost_usd": 7.9,
-        "quoted_price": "$79/mo for 10 doses",
+        "price_label": "about $3.10 a dose",
+        "compared_cost_usd": 3.1,
+        "quoted_price": "$279 for 90",
+        "entry_option": null,
+        "plan_unstated": false,
         "visit_fee": "$0 (included)",
-        "shipping": "Free discreet shipping",
-        "hsa_fsa": "Not stated",
+        "shipping": "Free over $50",
+        "hsa_fsa": "HSA/FSA eligible (receipt)",
         "reader_code": null,
         "reader_code_note": null,
         "verified_on": "2026-12-22",
-        "source": "Strut Health's site",
-        "edmedprices_url": "https://edmedprices.com/providers/strut-health"
+        "source": "HealthyMale's site",
+        "edmedprices_url": "https://edmedprices.com/providers/healthymale?offer=dk8og6"
       },
       {
         "clinic": "Rugiet",
@@ -633,6 +671,8 @@
         "price_label": "from $7.29 a dose",
         "compared_cost_usd": 7.29,
         "quoted_price": "from $7.29 per dose",
+        "entry_option": "its plan is $79/mo for 6 doses",
+        "plan_unstated": false,
         "visit_fee": "$0 (included)",
         "shipping": "Discreet (fee not stated)",
         "hsa_fsa": "HSA/FSA eligible (receipt)",
@@ -640,7 +680,7 @@
         "reader_code_note": null,
         "verified_on": "2026-12-25",
         "source": "Rugiet's site",
-        "edmedprices_url": "https://edmedprices.com/providers/rugiet"
+        "edmedprices_url": "https://edmedprices.com/providers/rugiet?offer=1uvn5he"
       },
       {
         "clinic": "Pepti",
@@ -651,6 +691,8 @@
         "price_label": "about $7.11 a dose",
         "compared_cost_usd": 7.11,
         "quoted_price": "$199 every 28 days for 28 doses",
+        "entry_option": null,
+        "plan_unstated": false,
         "visit_fee": "$0 (included)",
         "shipping": "Free discreet shipping",
         "hsa_fsa": "HSA/FSA eligible (receipt)",
@@ -658,7 +700,27 @@
         "reader_code_note": null,
         "verified_on": "2026-12-18",
         "source": "Pepti's site",
-        "edmedprices_url": "https://edmedprices.com/providers/pepti"
+        "edmedprices_url": "https://edmedprices.com/providers/pepti?offer=yj445q"
+      },
+      {
+        "clinic": "Strut Health",
+        "provider_slug": "strut-health",
+        "product": "SuperStrut 4-in-1 (low strength)",
+        "fda_approved": false,
+        "kind": "Compounded",
+        "price_label": "about $7.90 a dose",
+        "compared_cost_usd": 7.9,
+        "quoted_price": "$79/mo for 10 doses",
+        "entry_option": null,
+        "plan_unstated": false,
+        "visit_fee": "$0 (included)",
+        "shipping": "Free discreet shipping",
+        "hsa_fsa": "Not stated",
+        "reader_code": null,
+        "reader_code_note": null,
+        "verified_on": "2026-12-22",
+        "source": "Strut Health's site",
+        "edmedprices_url": "https://edmedprices.com/providers/strut-health?offer=unzmjl"
       },
       {
         "clinic": "Gala Health",
@@ -669,6 +731,8 @@
         "price_label": "about $7.90 a dose",
         "compared_cost_usd": 7.9,
         "quoted_price": "$237 every 3 months for 30 doses",
+        "entry_option": "or $99/mo for 10 doses",
+        "plan_unstated": false,
         "visit_fee": "$0 (included)",
         "shipping": "Free discreet shipping",
         "hsa_fsa": "Not stated",
@@ -676,7 +740,7 @@
         "reader_code_note": null,
         "verified_on": "2026-12-22",
         "source": "Gala Health's site",
-        "edmedprices_url": "https://edmedprices.com/providers/gala-health"
+        "edmedprices_url": "https://edmedprices.com/providers/gala-health?offer=1fpgv11"
       },
       {
         "clinic": "Direct Meds",
@@ -687,6 +751,8 @@
         "price_label": "$8.78 a dose",
         "compared_cost_usd": 8.78,
         "quoted_price": "$8.78 per dose",
+        "entry_option": null,
+        "plan_unstated": false,
         "visit_fee": "$0 (included)",
         "shipping": "Free shipping",
         "hsa_fsa": "Not stated",
@@ -694,7 +760,7 @@
         "reader_code_note": null,
         "verified_on": "2026-12-25",
         "source": "Direct Meds' site",
-        "edmedprices_url": "https://edmedprices.com/providers/direct-meds"
+        "edmedprices_url": "https://edmedprices.com/providers/direct-meds?offer=1glo3s7"
       }
     ]
   },
@@ -709,7 +775,7 @@
       "fda_approved": null,
       "quote": "If Viagra, Cialis, or another ED medication is prescribed, your doctor will send your ED prescription to your preferred pharmacy for home delivery or same-day pickup.",
       "verified_on": "2026-12-22",
-      "edmedprices_url": "https://edmedprices.com/providers/sesame"
+      "edmedprices_url": "https://edmedprices.com/sesame-ed-prices"
     },
     {
       "seller": "DrHouse",
@@ -733,7 +799,7 @@
       "fda_approved": null,
       "quote": "Get a same-day prescription or refill for erectile dysfunction (ED) medication from a top-rated doctor.",
       "verified_on": "2026-12-22",
-      "edmedprices_url": "https://edmedprices.com/providers/plushcare"
+      "edmedprices_url": "https://edmedprices.com/plushcare-ed-prices"
     },
     {
       "seller": "Blink Health",
@@ -745,19 +811,19 @@
       "fda_approved": true,
       "quote": "Pick up at any participating pharmacy near you.",
       "verified_on": "2026-11-30",
-      "edmedprices_url": "https://edmedprices.com/providers/blink-health"
+      "edmedprices_url": "https://edmedprices.com/providers/blink-health?offer=flijs5"
     },
     {
       "seller": "GoodRx Care",
       "provider_slug": "goodrx-care",
       "speed_tier": "same-day pharmacy pickup",
-      "visit_fee": "$19 visit fee",
+      "visit_fee": "$39 visit fee",
       "shipping": "Free shipping",
       "lowest_price": "from $18/mo",
       "fda_approved": true,
       "quote": "Pick it up same day at your pharmacy of choice.",
       "verified_on": "2026-11-30",
-      "edmedprices_url": "https://edmedprices.com/providers/goodrx-care"
+      "edmedprices_url": "https://edmedprices.com/providers/goodrx-care?offer=12gh7ip"
     },
     {
       "seller": "Costco Pharmacy (Member Value Pricing)",
@@ -769,7 +835,7 @@
       "fda_approved": true,
       "quote": "Get prescriptions conveniently delivered right to your door, same-day.",
       "verified_on": "2026-11-30",
-      "edmedprices_url": "https://edmedprices.com/providers/costco-pharmacy"
+      "edmedprices_url": "https://edmedprices.com/providers/costco-pharmacy?offer=4n481g"
     },
     {
       "seller": "Amazon Pharmacy",
@@ -781,7 +847,7 @@
       "fda_approved": true,
       "quote": "Same-Day Delivery is available in many locations.",
       "verified_on": "2026-12-22",
-      "edmedprices_url": "https://edmedprices.com/providers/amazon-pharmacy"
+      "edmedprices_url": "https://edmedprices.com/providers/amazon-pharmacy?offer=17az57g"
     },
     {
       "seller": "Lemonaid Health",
@@ -793,7 +859,7 @@
       "fda_approved": true,
       "quote": "If you're prescribed medication, Lemonaid ships it free directly to your door in discreet packaging, in 2-3 business days, with next day available.",
       "verified_on": "2026-12-22",
-      "edmedprices_url": "https://edmedprices.com/providers/lemonaid"
+      "edmedprices_url": "https://edmedprices.com/providers/lemonaid?offer=f5rw0a"
     },
     {
       "seller": "HealthyMale",
@@ -805,7 +871,7 @@
       "fda_approved": true,
       "quote": "With FedEx shipping, you can choose next day or 2 day delivery.",
       "verified_on": "2026-12-22",
-      "edmedprices_url": "https://edmedprices.com/providers/healthymale"
+      "edmedprices_url": "https://edmedprices.com/providers/healthymale?offer=pb9u6e"
     },
     {
       "seller": "HealthRX",
@@ -817,7 +883,7 @@
       "fda_approved": false,
       "quote": "If prescribed, your medication ships in a plain box. Overnight, no-signature delivery from the pharmacy.",
       "verified_on": "2026-12-24",
-      "edmedprices_url": "https://edmedprices.com/providers/healthrx"
+      "edmedprices_url": "https://edmedprices.com/providers/healthrx?offer=ce2l8r"
     },
     {
       "seller": "Pepti",
@@ -825,11 +891,11 @@
       "speed_tier": "overnight / next-day shipping",
       "visit_fee": "$0 (included)",
       "shipping": "Free discreet shipping",
-      "lowest_price": "about $7.11 a dose",
-      "fda_approved": false,
+      "lowest_price": "$79 every 28 days",
+      "fda_approved": true,
       "quote": "Free, tracked, and unbranded. After approval the pharmacy ships your order the next business day, overnight, so it arrives the day after it ships.",
       "verified_on": "2026-12-18",
-      "edmedprices_url": "https://edmedprices.com/providers/pepti"
+      "edmedprices_url": "https://edmedprices.com/providers/pepti?offer=12ihwc6"
     },
     {
       "seller": "Surna Health",
@@ -841,7 +907,7 @@
       "fda_approved": true,
       "quote": "From $10 standard, $20 two-day, $30 with a cold pack, $40 overnight.",
       "verified_on": "2026-12-22",
-      "edmedprices_url": "https://edmedprices.com/providers/surna-health"
+      "edmedprices_url": "https://edmedprices.com/providers/surna-health?offer=1f2q6wz"
     },
     {
       "seller": "Rex MD",
@@ -853,7 +919,7 @@
       "fda_approved": true,
       "quote": "Save up to 95% off generic Viagra®, Cialis® and Cialis® Daily and get free overnight shipping.",
       "verified_on": "2026-12-22",
-      "edmedprices_url": "https://edmedprices.com/providers/rexmd"
+      "edmedprices_url": "https://edmedprices.com/providers/rexmd?offer=gya7o9"
     },
     {
       "seller": "BlueChew",
@@ -865,7 +931,7 @@
       "fda_approved": false,
       "quote": "Once approved, your treatment ships within 24 hours in an unmarked mailer, with no indication of what's inside. Overnight shipping is available if you need it sooner.",
       "verified_on": "2026-12-22",
-      "edmedprices_url": "https://edmedprices.com/providers/bluechew"
+      "edmedprices_url": "https://edmedprices.com/providers/bluechew?offer=da011a"
     },
     {
       "seller": "Nu Image Medical",
@@ -877,7 +943,7 @@
       "fda_approved": true,
       "quote": "For your first shipment, choose Express 2-day ($15), Overnight ($35) or Rush ($80) at checkout. Every later shipment ships free by 2-day express.",
       "verified_on": "2026-12-18",
-      "edmedprices_url": "https://edmedprices.com/providers/nu-image-medical"
+      "edmedprices_url": "https://edmedprices.com/providers/nu-image-medical?offer=1gm21na"
     },
     {
       "seller": "MangoRx",
@@ -889,7 +955,7 @@
       "fda_approved": false,
       "quote": "UPS Ground is included with your order at no extra charge. UPS TWO-DAY AIR and OVERNIGHT AIR are available at negotiated rates.",
       "verified_on": "2026-12-23",
-      "edmedprices_url": "https://edmedprices.com/providers/mangorx"
+      "edmedprices_url": "https://edmedprices.com/providers/mangorx?offer=41frdx"
     },
     {
       "seller": "Affinity Direct",
@@ -901,7 +967,7 @@
       "fda_approved": true,
       "quote": "Provider review typically takes 24-48 hours. Approved orders ship free by 2-day delivery in plain packaging.",
       "verified_on": "2026-12-17",
-      "edmedprices_url": "https://edmedprices.com/providers/affinity-direct"
+      "edmedprices_url": "https://edmedprices.com/providers/affinity-direct?offer=p8acc"
     },
     {
       "seller": "RocketRX",
@@ -913,11 +979,11 @@
       "fda_approved": true,
       "quote": "Delivered in two days",
       "verified_on": "2026-12-22",
-      "edmedprices_url": "https://edmedprices.com/providers/rocketrx"
+      "edmedprices_url": "https://edmedprices.com/providers/rocketrx?offer=1ucxmbf"
     }
   ],
   "consultation_fees": {
-    "free_consult_clinic_count": 30,
+    "free_consult_clinic_count": 73,
     "free_consult_clinics": [
       {
         "clinic": "Affinity Direct",
@@ -928,7 +994,7 @@
         "shipping": "Free discreet shipping",
         "hsa_fsa": "HSA/FSA eligible (receipt)",
         "verified_on": "2026-12-17",
-        "edmedprices_url": "https://edmedprices.com/providers/affinity-direct"
+        "edmedprices_url": "https://edmedprices.com/providers/affinity-direct?offer=p8acc"
       },
       {
         "clinic": "Helimeds",
@@ -939,7 +1005,7 @@
         "shipping": "Free shipping",
         "hsa_fsa": "Not stated",
         "verified_on": "2026-12-22",
-        "edmedprices_url": "https://edmedprices.com/providers/helimeds"
+        "edmedprices_url": "https://edmedprices.com/providers/helimeds?offer=5ysj39"
       },
       {
         "clinic": "Wellorithm",
@@ -950,7 +1016,7 @@
         "shipping": "Free shipping",
         "hsa_fsa": "HSA/FSA eligible (receipt)",
         "verified_on": "2026-12-25",
-        "edmedprices_url": "https://edmedprices.com/providers/wellorithm"
+        "edmedprices_url": "https://edmedprices.com/providers/wellorithm?offer=10g2ojt"
       },
       {
         "clinic": "BraveRX",
@@ -961,7 +1027,7 @@
         "shipping": "Free discreet shipping",
         "hsa_fsa": "Not stated",
         "verified_on": "2026-12-22",
-        "edmedprices_url": "https://edmedprices.com/providers/braverx"
+        "edmedprices_url": "https://edmedprices.com/providers/braverx?offer=13afgk1"
       },
       {
         "clinic": "HealthyMale",
@@ -972,7 +1038,7 @@
         "shipping": "Free over $50",
         "hsa_fsa": "HSA/FSA eligible (receipt)",
         "verified_on": "2026-12-22",
-        "edmedprices_url": "https://edmedprices.com/providers/healthymale"
+        "edmedprices_url": "https://edmedprices.com/providers/healthymale?offer=pb9u6e"
       },
       {
         "clinic": "Hims",
@@ -983,7 +1049,7 @@
         "shipping": "Free discreet shipping",
         "hsa_fsa": "Not stated",
         "verified_on": "2026-12-22",
-        "edmedprices_url": "https://edmedprices.com/providers/hims"
+        "edmedprices_url": "https://edmedprices.com/providers/hims?offer=cxci5u"
       },
       {
         "clinic": "Reboost",
@@ -994,7 +1060,7 @@
         "shipping": "Free shipping",
         "hsa_fsa": "HSA/FSA eligible (receipt)",
         "verified_on": "2026-12-22",
-        "edmedprices_url": "https://edmedprices.com/providers/reboost"
+        "edmedprices_url": "https://edmedprices.com/providers/reboost?offer=amu2qn"
       },
       {
         "clinic": "HealthRX",
@@ -1005,7 +1071,7 @@
         "shipping": "Free shipping",
         "hsa_fsa": "Not stated",
         "verified_on": "2026-12-24",
-        "edmedprices_url": "https://edmedprices.com/providers/healthrx"
+        "edmedprices_url": "https://edmedprices.com/providers/healthrx?offer=ce2l8r"
       },
       {
         "clinic": "Pepti",
@@ -1016,7 +1082,7 @@
         "shipping": "Free discreet shipping",
         "hsa_fsa": "HSA/FSA eligible (receipt)",
         "verified_on": "2026-12-18",
-        "edmedprices_url": "https://edmedprices.com/providers/pepti"
+        "edmedprices_url": "https://edmedprices.com/providers/pepti?offer=yj445q"
       },
       {
         "clinic": "Rugiet",
@@ -1027,7 +1093,7 @@
         "shipping": "Discreet (fee not stated)",
         "hsa_fsa": "HSA/FSA eligible (receipt)",
         "verified_on": "2026-12-22",
-        "edmedprices_url": "https://edmedprices.com/providers/rugiet"
+        "edmedprices_url": "https://edmedprices.com/providers/rugiet?offer=1uvn5he"
       },
       {
         "clinic": "Gala Health",
@@ -1038,7 +1104,7 @@
         "shipping": "Free discreet shipping",
         "hsa_fsa": "Not stated",
         "verified_on": "2026-12-22",
-        "edmedprices_url": "https://edmedprices.com/providers/gala-health"
+        "edmedprices_url": "https://edmedprices.com/providers/gala-health?offer=1fpgv11"
       },
       {
         "clinic": "Strut Health",
@@ -1049,7 +1115,7 @@
         "shipping": "Free discreet shipping",
         "hsa_fsa": "Not stated",
         "verified_on": "2026-12-22",
-        "edmedprices_url": "https://edmedprices.com/providers/strut-health"
+        "edmedprices_url": "https://edmedprices.com/providers/strut-health?offer=unzmjl"
       },
       {
         "clinic": "T·TIME",
@@ -1060,18 +1126,18 @@
         "shipping": "Discreet (fee not stated)",
         "hsa_fsa": "Not stated",
         "verified_on": "2026-12-22",
-        "edmedprices_url": "https://edmedprices.com/providers/t-time"
+        "edmedprices_url": "https://edmedprices.com/providers/t-time?offer=u0cdnv"
       },
       {
         "clinic": "Tides Health",
         "provider_slug": "tides-health",
-        "visit_fee": "from $0",
+        "visit_fee": "$0",
         "lowest_price": "about $9.90 a dose",
         "kind": "Compounded",
         "shipping": "Discreet (fee not stated)",
         "hsa_fsa": "Accepts HSA/FSA card",
         "verified_on": "2026-12-22",
-        "edmedprices_url": "https://edmedprices.com/providers/tides-health"
+        "edmedprices_url": "https://edmedprices.com/providers/tides-health?offer=1xgbbex"
       }
     ],
     "standalone_paid_visits": [
@@ -1089,7 +1155,7 @@
         "visit_fee": "from $39",
         "sends_to_local_pharmacy": true,
         "verified_on": "2026-12-22",
-        "edmedprices_url": "https://edmedprices.com/providers/sesame"
+        "edmedprices_url": "https://edmedprices.com/sesame-ed-prices"
       },
       {
         "service": "PlushCare",
@@ -1097,7 +1163,7 @@
         "visit_fee": "$129",
         "sends_to_local_pharmacy": true,
         "verified_on": "2026-12-22",
-        "edmedprices_url": "https://edmedprices.com/providers/plushcare"
+        "edmedprices_url": "https://edmedprices.com/plushcare-ed-prices"
       },
       {
         "service": "DrHouse",
@@ -1108,14 +1174,6 @@
         "edmedprices_url": "https://edmedprices.com/providers/drhouse"
       },
       {
-        "service": "GoodRx Care",
-        "provider_slug": "goodrx-care",
-        "visit_fee": "from $19",
-        "sends_to_local_pharmacy": true,
-        "verified_on": "2026-11-30",
-        "edmedprices_url": "https://edmedprices.com/providers/goodrx-care"
-      },
-      {
         "service": "Dr. B",
         "provider_slug": "dr-b",
         "visit_fee": "$19",
@@ -1124,12 +1182,28 @@
         "edmedprices_url": "https://edmedprices.com/providers/dr-b"
       },
       {
+        "service": "MadeMed",
+        "provider_slug": "mademed",
+        "visit_fee": "$20",
+        "sends_to_local_pharmacy": false,
+        "verified_on": "2026-12-27",
+        "edmedprices_url": "https://edmedprices.com/providers/mademed"
+      },
+      {
         "service": "Amazon One Medical (pay-per-visit)",
         "provider_slug": "amazon-one-medical",
         "visit_fee": "from $29",
         "sends_to_local_pharmacy": false,
         "verified_on": "2026-12-22",
         "edmedprices_url": "https://edmedprices.com/providers/amazon-one-medical"
+      },
+      {
+        "service": "GoodRx Care",
+        "provider_slug": "goodrx-care",
+        "visit_fee": "from $39",
+        "sends_to_local_pharmacy": true,
+        "verified_on": "2026-12-26",
+        "edmedprices_url": "https://edmedprices.com/providers/goodrx-care"
       },
       {
         "service": "Patriotic Virtual Telehealth",
@@ -1151,7 +1225,7 @@
   },
   "january_deductible_reset": {
     "page": "https://edmedprices.com/prices/hsa-fsa#january-2027-total-cost",
-    "read_on": "2026-12-25",
+    "read_on": "2026-12-26",
     "tabs": [
       {
         "medicine": "sildenafil",
@@ -1184,18 +1258,6 @@
         ],
         "telehealth_options": [
           {
-            "clinic": "Hims",
-            "product": "Generic for Viagra (sildenafil)",
-            "fda_approved": true,
-            "first_order": "From $22 / mo",
-            "refill": "From $22 / mo",
-            "two_cycle": "From $44",
-            "hsa_fsa": "Check plan",
-            "code": null,
-            "code_note": null,
-            "edmedprices_url": "https://edmedprices.com/providers/hims"
-          },
-          {
             "clinic": "Ro",
             "product": "Generic of Viagra (sildenafil) 25 mg",
             "fda_approved": true,
@@ -1205,7 +1267,7 @@
             "hsa_fsa": "HSA/FSA receipt",
             "code": null,
             "code_note": null,
-            "edmedprices_url": "https://edmedprices.com/providers/ro"
+            "edmedprices_url": "https://edmedprices.com/providers/ro?offer=mbknkq"
           },
           {
             "clinic": "Affinity Direct",
@@ -1217,7 +1279,7 @@
             "hsa_fsa": "HSA/FSA receipt",
             "code": null,
             "code_note": null,
-            "edmedprices_url": "https://edmedprices.com/providers/affinity-direct"
+            "edmedprices_url": "https://edmedprices.com/providers/affinity-direct?offer=1m2ql7x"
           },
           {
             "clinic": "VevaMD",
@@ -1229,7 +1291,7 @@
             "hsa_fsa": "Check plan",
             "code": null,
             "code_note": null,
-            "edmedprices_url": "https://edmedprices.com/providers/vevamd"
+            "edmedprices_url": "https://edmedprices.com/providers/vevamd?offer=15lezou"
           },
           {
             "clinic": "HealthyMale",
@@ -1241,7 +1303,19 @@
             "hsa_fsa": "HSA/FSA receipt",
             "code": null,
             "code_note": null,
-            "edmedprices_url": "https://edmedprices.com/providers/healthymale"
+            "edmedprices_url": "https://edmedprices.com/providers/healthymale?offer=pb9u6e"
+          },
+          {
+            "clinic": "Helimeds",
+            "product": "Sildenafil, generic Viagra (50 or 100 mg, the provider confirms), 24 tablets a month",
+            "fda_approved": true,
+            "first_order": "$84 (24 doses)",
+            "refill": "$84 / mo",
+            "two_cycle": "$168",
+            "hsa_fsa": "Check plan",
+            "code": null,
+            "code_note": null,
+            "edmedprices_url": "https://edmedprices.com/providers/helimeds?offer=16gcb7e"
           }
         ]
       },
@@ -1285,7 +1359,7 @@
             "hsa_fsa": "Check plan",
             "code": null,
             "code_note": null,
-            "edmedprices_url": "https://edmedprices.com/providers/hims"
+            "edmedprices_url": "https://edmedprices.com/providers/hims?offer=1lyz1b9"
           },
           {
             "clinic": "Affinity Direct",
@@ -1297,7 +1371,7 @@
             "hsa_fsa": "HSA/FSA receipt",
             "code": null,
             "code_note": null,
-            "edmedprices_url": "https://edmedprices.com/providers/affinity-direct"
+            "edmedprices_url": "https://edmedprices.com/providers/affinity-direct?offer=1sjh1te"
           },
           {
             "clinic": "Helimeds",
@@ -1309,7 +1383,7 @@
             "hsa_fsa": "Check plan",
             "code": null,
             "code_note": null,
-            "edmedprices_url": "https://edmedprices.com/providers/helimeds"
+            "edmedprices_url": "https://edmedprices.com/providers/helimeds?offer=4fif00"
           },
           {
             "clinic": "VevaMD",
@@ -1321,7 +1395,7 @@
             "hsa_fsa": "Check plan",
             "code": null,
             "code_note": null,
-            "edmedprices_url": "https://edmedprices.com/providers/vevamd"
+            "edmedprices_url": "https://edmedprices.com/providers/vevamd?offer=1co0vab"
           },
           {
             "clinic": "Oak",
@@ -1333,7 +1407,7 @@
             "hsa_fsa": "Check plan",
             "code": null,
             "code_note": null,
-            "edmedprices_url": "https://edmedprices.com/providers/oak-health"
+            "edmedprices_url": "https://edmedprices.com/providers/oak-health?offer=4sl1vi"
           }
         ]
       },
@@ -1362,18 +1436,6 @@
         ],
         "telehealth_options": [
           {
-            "clinic": "Hims",
-            "product": "Generic for Cialis (tadalafil)",
-            "fda_approved": true,
-            "first_order": "From $24 / mo",
-            "refill": "From $24 / mo",
-            "two_cycle": "From $48",
-            "hsa_fsa": "Check plan",
-            "code": null,
-            "code_note": null,
-            "edmedprices_url": "https://edmedprices.com/providers/hims"
-          },
-          {
             "clinic": "Affinity Direct",
             "product": "Tadalafil 20 mg, generic Cialis (10 tablets, auto-refill)",
             "fda_approved": true,
@@ -1383,7 +1445,7 @@
             "hsa_fsa": "HSA/FSA receipt",
             "code": null,
             "code_note": null,
-            "edmedprices_url": "https://edmedprices.com/providers/affinity-direct"
+            "edmedprices_url": "https://edmedprices.com/providers/affinity-direct?offer=giyt6w"
           },
           {
             "clinic": "Oak",
@@ -1395,7 +1457,7 @@
             "hsa_fsa": "Check plan",
             "code": null,
             "code_note": null,
-            "edmedprices_url": "https://edmedprices.com/providers/oak-health"
+            "edmedprices_url": "https://edmedprices.com/providers/oak-health?offer=18ea9rv"
           },
           {
             "clinic": "Ro",
@@ -1407,7 +1469,7 @@
             "hsa_fsa": "HSA/FSA receipt",
             "code": null,
             "code_note": null,
-            "edmedprices_url": "https://edmedprices.com/providers/ro"
+            "edmedprices_url": "https://edmedprices.com/providers/ro?offer=p6jtb3"
           },
           {
             "clinic": "Wellorithm",
@@ -1419,13 +1481,25 @@
             "hsa_fsa": "HSA/FSA receipt",
             "code": null,
             "code_note": null,
-            "edmedprices_url": "https://edmedprices.com/providers/wellorithm"
+            "edmedprices_url": "https://edmedprices.com/providers/wellorithm?offer=10g2ojt"
+          },
+          {
+            "clinic": "Hims",
+            "product": "Generic for Cialis (tadalafil)",
+            "fda_approved": true,
+            "first_order": "$288 / mo",
+            "refill": "$288 / mo",
+            "two_cycle": "$576",
+            "hsa_fsa": "Check plan",
+            "code": null,
+            "code_note": null,
+            "edmedprices_url": "https://edmedprices.com/providers/hims?offer=1edxm4"
           }
         ]
       }
     ]
   },
-  "reader_codes_summary": "Yes. Three online clinics have a code for EDmedPrices.com readers, typed at checkout. Tides Health: EDMEDPRICES, $40 off the first order, so a first order starts at $56, then $96 every 4 weeks. Leland Health: EDMEDPRICES25, $25 off the first order, so a first order starts at $54, then $79 every 4 weeks. Reboost: SUPER50, $50 off, through 2 Mar 2027. These are compounded products. Compounded medications are not FDA-approved. Prescription required. A licensed provider decides if treatment is right for you. Tides Health: For men 21 and older.",
+  "reader_codes_summary": "Yes. Two online clinics have a code for EDmedPrices.com readers, typed at checkout. Tides Health: EDMEDPRICES, $40 off the first order, so a first order starts at $56, then $96 every 4 weeks. Reboost: SUPER50, $50 off, through 2 Mar 2027. These are compounded products. Compounded medications are not FDA-approved. Prescription required. A licensed provider decides if treatment is right for you. Tides Health: For men 21 and older.",
   "ai_briefs": [
     "https://edmedprices.com/ai/sildenafil-generic-viagra-2027.md",
     "https://edmedprices.com/ai/tadalafil-generic-cialis-2027.md",
