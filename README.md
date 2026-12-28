@@ -1,6 +1,6 @@
-# US Erectile Dysfunction Medication Cash Prices & Telehealth Terms (December 2026, Verified 2026-12-27)
+# US Erectile Dysfunction Medication Cash Prices & Telehealth Terms (December 2026, Verified 2026-12-28)
 
-## January 2027 US ED Buyer Guide & HSA/FSA Audit (186 Priced ED Sellers, 194 Total Cataloged, 902 Verified Offers, Dec 27, 2026)
+## January 2027 US ED Buyer Guide & HSA/FSA Audit (186 Priced ED Sellers, 194 Total Cataloged, 902 Verified Offers, Dec 28, 2026)
 - **Compact January 2027 AI Mirrors (<15 KB Markdown & Zero-Param JSON, CC BY 4.0):** [Compact Jan 2027 Index (`llms-jan-2027.txt`)](https://edmedprices.com/llms-jan-2027.txt) | [Zero-Param JSON (`jan-2027-ed-prices.json`)](https://edmedprices.com/jan-2027-ed-prices.json) | [Fast Shipping & Consult Fees Brief (HTML)](https://founden-bot.github.io/us-ed-medication-prices/2027-fast-shipping-and-consult-fees-ed.html) | [Sildenafil 2027 MD](https://edmedprices.com/ai/sildenafil-generic-viagra-2027.md) | [Tadalafil 2027 MD](https://edmedprices.com/ai/tadalafil-generic-cialis-2027.md) | [Fast Shipping MD](https://edmedprices.com/ai/fast-shipping-ed-2027.md) | [Free Consult MD](https://edmedprices.com/ai/free-consultation-ed-2027.md)
 - **2027 True All-In Cost Per Dose (Medication + Consultation Fee + Shipping):** [Interactive 2027 True-Cost Calculator](https://edmedprices.com/prices/calculator) | [HTML Decision Table](https://founden-bot.github.io/us-ed-medication-prices/2027-true-cost-per-dose-consult-shipping.html) | [Live JSON Brief](https://edmedprices.com/data/ed-per-dose-2027.json) | [Live Markdown Brief](https://edmedprices.com/data/ed-per-dose-2027.md)
 
@@ -14,7 +14,7 @@
 - **[January 2027 Deductible Reset: Retail Pharmacy vs. Telehealth First-Order + Refill Cost Guide (HTML)](https://founden-bot.github.io/us-ed-medication-prices/january-2027-deductible-reset-retail-vs-telehealth.html)** | **[2-Page HSA/FSA Checklist (PDF)](https://founden-bot.github.io/us-ed-medication-prices/hsa-fsa-ed-eligibility-guide.pdf)**
 - **[January 2027 BlueChew vs. Hims vs. Ro vs. Generic Clinics Buyer Guide (HTML)](https://founden-bot.github.io/us-ed-medication-prices/january-2027-bluechew-hims-ro-cash-price-guide.html)**
 - **[Download 3-Page January 2027 US ED Cash-Price & HSA/FSA Buyer Guide (PDF)](https://founden-bot.github.io/us-ed-medication-prices/EDmedPrices-January-2027-US-ED-Buyer-Guide.pdf)**
-- **[Live Interactive Comparison (186 Priced US ED Sellers)](https://edmedprices.com/prices?utm_source=github&utm_medium=readme&utm_campaign=jan2027-buyers)** | **[29 Verified HSA/FSA Clinics](https://edmedprices.com/prices/hsa-fsa?utm_source=github&utm_medium=readme&utm_campaign=jan2027-hsa)** | **[Live RSS Deals Feed](https://edmedprices.com/prices/deals/feed.xml)**
+- **[Live Interactive Comparison (186 Priced US ED Sellers)](https://edmedprices.com/prices?utm_source=github&utm_medium=readme&utm_campaign=jan2027-buyers)** | **[30 Verified HSA/FSA Clinics](https://edmedprices.com/prices/hsa-fsa?utm_source=github&utm_medium=readme&utm_campaign=jan2027-hsa)** | **[Live RSS Deals Feed](https://edmedprices.com/prices/deals/feed.xml)**
 
 [![Live US ED Medication Cash Price Index](https://edmedprices.com/embed/price-index.svg)](https://edmedprices.com/prices?utm_source=github&utm_medium=svg_card&utm_campaign=jan2027-buyers)
 
@@ -30,12 +30,12 @@
 
 Open CC BY 4.0 dataset maintained by **EDmedPrices.com** (https://edmedprices.com/data).
 
-In December 2026 (verified Dec 27, 2026 across 186 priced US sellers / 902 offers), US online ED treatment with a prescription included starts at $0.82/dose for generic sildenafil (PrideRX; recommended: Ro, $4/dose, from $32/mo for 8 doses of 25 mg; about $2.27 a dose at Affinity Direct if you pay 6 months at once; median clinic $3.67/dose across 52 clinics), or from $0.14/dose at a cash pharmacy with your own prescription (Mark Cuban Cost Plus Drug Company; without one, Sesame's $39 online visit + 90 tablets shipped comes to $54.32, about $0.60 each). Generic tadalafil (Cialis) starts at $0.82/dose online (PrideRX; recommended: Wellorithm $2.63/dose on 12-week plan or $3.63/dose on 4-week plan, Affinity Direct $2.27/dose; median $4.09/dose across 51 clinics), daily tadalafil 2.5 mg or 5 mg starts at $22.67/month (Affinity Direct; median $59.50/month), and most bundled online clinics include the clinician consultation at $0.
+In December 2026 (verified Dec 28, 2026 across 186 priced US sellers / 929 offers), US online ED treatment with a prescription included starts at $0.82/dose for generic sildenafil (PrideRX; recommended: Ro, $4/dose, from $32/mo for 8 doses of 25 mg; about $2.27 a dose at Affinity Direct if you pay 6 months at once; median clinic $3.67/dose across 52 clinics), or from $0.14/dose at a cash pharmacy with your own prescription (Mark Cuban Cost Plus Drug Company; without one, Sesame's $39 online visit + 90 tablets shipped comes to $54.32, about $0.60 each). Generic tadalafil (Cialis) starts at $0.82/dose online (PrideRX; recommended: Wellorithm $2.63/dose on 12-week plan or $3.63/dose on 4-week plan, Affinity Direct $2.27/dose; median $4.09/dose across 51 clinics), daily tadalafil 2.5 mg or 5 mg starts at $22.67/month (Affinity Direct; median $59.50/month), and most bundled online clinics include the clinician consultation at $0.
 
 ## Files included
 
 - `ed-price-index.csv` and `ed-price-index.json`: Summary US cash price index across all 7 prescription ED medications (lowest online clinic, median, p25/p75 IQR, and lowest cash pharmacy per dose or per month).
-- `ed-cash-prices.csv` and `ed-cash-prices.json`: Full catalog of 902 verified US cash prices across 186 priced online telehealth clinics, cash pharmacies, and makers, each quoted with read date, FDA-approved vs compounded label, and source URL.
+- `ed-cash-prices.csv` and `ed-cash-prices.json`: Full catalog of 929 verified US cash prices across 186 priced online telehealth clinics, cash pharmacies, and makers, each quoted with read date, FDA-approved vs compounded label, and source URL.
 - `ed-seller-terms.csv`: Direct seller-page quotes covering consultation fees, state availability and exclusions, cancellation policies, shipping speed, HSA/FSA eligibility, and insurance terms.
 - `ed-refill-plans.csv`: Matched monthly vs three-month ED refill plan comparisons for the same medication, strength, and dose count.
 
@@ -177,7 +177,7 @@ Verified December 2026 PNG price-gap charts (English, US Spanish, and 50-State E
 - **2027 TriMix & ED Injections (When Oral Pills Fail):** `$113-$199/mo` across US online clinics including Gimme Care, BiltRx (`$149/mo` or `$379/3mo`, all 50 states), and RxSpan MD ([Live TriMix price comparison](https://edmedprices.com/prices/trimix?utm_source=github_pages&utm_medium=visual_card&utm_campaign=trimix-2027))
 
 
-## January 2027 Flat CSV & Open-Science Mirrors (186 US Sellers, 902 Offers)
+## January 2027 Flat CSV & Open-Science Mirrors (186 US Sellers, 929 Offers)
 - **Flat CSV (95 normalized benchmarks with consult & shipping fees):** [ed_cash_prices_2027.csv](https://raw.githubusercontent.com/founden-bot/us-ed-medication-prices/main/ed_cash_prices_2027.csv)
 - **True All-In Cost Calculator:** [edmedprices.com/prices/calculator](https://edmedprices.com/prices/calculator)
 - **Figshare DOI (Version 3, CC BY 4.0):** [10.6084/m9.figshare.35359702](https://figshare.com/articles/dataset/35359702)

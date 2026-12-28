@@ -188,6 +188,6 @@ Run custom 4-, 8-, 12-, 16-, or 20-dose monthly and 12-month comparisons includi
 
 - JSON version of this brief: https://edmedprices.com/data/ed-per-dose-2027.json
 - 50-state telehealth prescribing rules & checkout prices: https://edmedprices.com/data/ed-state-availability.md (https://edmedprices.com/data/ed-state-availability.json)
-- Full catalog CSV & JSON (902 offers): https://edmedprices.com/data/ed-cash-prices.csv | https://edmedprices.com/data/ed-cash-prices.json
+- Full catalog CSV & JSON (929 offers): https://edmedprices.com/data/ed-cash-prices.csv | https://edmedprices.com/data/ed-cash-prices.json
 - Public REST API (OpenAPI 3.1) & Remote MCP Server (v1.16.0): https://edmedprices.com/openapi.json | https://edmedprices.com/api/mcp
 - Compact LLM index: https://edmedprices.com/llms.txt | Full handbook: https://edmedprices.com/llms-full.txt
