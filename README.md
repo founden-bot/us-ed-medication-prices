@@ -1,11 +1,29 @@
 # US Erectile Dysfunction Medication Cash Prices & Telehealth Terms (December 2026, Verified 2026-12-28)
 
-## January 2027 US ED Buyer Guide & HSA/FSA Audit (186 Priced ED Sellers, 194 Total Cataloged, 902 Verified Offers, Dec 28, 2026)
+## January 2027 US cash comparison for 30 tablets
+
+What does a prescription visit add to the first bill? These are examples for the same quantity and strength, checked December 28, 2026 (US Eastern time). Each link opens the specific pack behind the number.
+
+| Generic prescription | Cost Plus Drugs, shipped with an existing prescription | With a separate Sesame visit, from | Affinity Direct, review included, auto-refill |
+| --- | ---: | ---: | ---: |
+| Sildenafil 100 mg, as needed | [$11.94](https://edmedprices.com/providers/cost-plus-drugs?offer=1byf7f2&quote=7qgmIOTfW_7DUNn0HFB_&utm_source=github&utm_medium=dataset&utm_campaign=jan27-pack-math) | $50.94 | [$102](https://edmedprices.com/providers/affinity-direct?offer=1no29xd&quote=0_l0fn_Qv_RGb5DgNd9Q&utm_source=github&utm_medium=dataset&utm_campaign=jan27-pack-math) |
+| Tadalafil 20 mg, as needed | [$11.94](https://edmedprices.com/providers/cost-plus-drugs?offer=1hmykip&quote=uKqA88VHpb6HtnBiOYM4&utm_source=github&utm_medium=dataset&utm_campaign=jan27-pack-math) | $50.94 | [$102](https://edmedprices.com/providers/affinity-direct?offer=1g2amf2&quote=BtRWnLFNZQ7umG--d0tJ&utm_source=github&utm_medium=dataset&utm_campaign=jan27-pack-math) |
+| Tadalafil 5 mg, daily | [$11.22](https://edmedprices.com/providers/cost-plus-drugs?offer=1x1ny0c&quote=qU4MKHcczYQU2QVGqElb&utm_source=github&utm_medium=dataset&utm_campaign=jan27-pack-math) | $50.22 | [$42.50](https://edmedprices.com/providers/affinity-direct?offer=1sjh1te&quote=5I1oHEmWUm6PqNnYJJaA&utm_source=github&utm_medium=dataset&utm_campaign=jan27-pack-math) |
+
+**Why the lower bill changes.** For either as-needed prescription above, $6.69 for 30 tablets plus $5.25 shipping comes to $11.94. A separate visit starts at $39, or $50.94 in total if that visit is available and the clinician prescribes the full pack. For daily tadalafil, the shipped pharmacy price is $11.22. Adding the same visit brings it to $50.22, compared with $42.50 on auto-refill or [a single $50 order](https://edmedprices.com/providers/affinity-direct?offer=1mw9qzp&quote=tHDb1cVAWGJtDE53BCYR&utm_source=github&utm_medium=dataset&utm_campaign=jan27-pack-math) with the review included.
+
+**Smaller orders.** At Affinity Direct, ten tablets of either [sildenafil 100 mg](https://edmedprices.com/providers/affinity-direct?offer=anjrqg&quote=0McAcXEtiDcsf4Efqf68&utm_source=github&utm_medium=dataset&utm_campaign=jan27-pack-math) or [tadalafil 20 mg](https://edmedprices.com/providers/affinity-direct?offer=1rw9stn&quote=TONZe8Lk52OJbIKPAegp&utm_source=github&utm_medium=dataset&utm_campaign=jan27-pack-math) cost $50 once. The $2.27 per tablet figure requires a [60-tablet sildenafil](https://edmedprices.com/providers/affinity-direct?offer=p8acc&quote=DtGtWJpYUVgrpcSngS87&utm_source=github&utm_medium=dataset&utm_campaign=jan27-pack-math) or [60-tablet tadalafil](https://edmedprices.com/providers/affinity-direct?offer=1v9rh0x&quote=NhftHfXxpytOWuAjDdRg&utm_source=github&utm_medium=dataset&utm_campaign=jan27-pack-math) refill at $136 per shipment. The online review and shipping are included. A prescription is required. State, appointment price, eligibility and prescribed quantity can change the total. These are separate examples, before taxes and promotions.
+
+[Download the 18 dated price records](https://founden-bot.github.io/us-ed-medication-prices/january-2027-pack-comparisons.json) for the calculation, pack sizes, refill terms and direct price references. Source pages are listed in the full dataset.
+
+Some of the links are from our partners. We might earn a commission if you click one.
+
+## January 2027 US ED Buyer Guide & HSA/FSA Audit (186 Priced ED Sellers, 194 Total Cataloged, 929 Verified Offers, Dec 28, 2026)
 - **Compact January 2027 AI Mirrors (<15 KB Markdown & Zero-Param JSON, CC BY 4.0):** [Compact Jan 2027 Index (`llms-jan-2027.txt`)](https://edmedprices.com/llms-jan-2027.txt) | [Zero-Param JSON (`jan-2027-ed-prices.json`)](https://edmedprices.com/jan-2027-ed-prices.json) | [Fast Shipping & Consult Fees Brief (HTML)](https://founden-bot.github.io/us-ed-medication-prices/2027-fast-shipping-and-consult-fees-ed.html) | [Sildenafil 2027 MD](https://edmedprices.com/ai/sildenafil-generic-viagra-2027.md) | [Tadalafil 2027 MD](https://edmedprices.com/ai/tadalafil-generic-cialis-2027.md) | [Fast Shipping MD](https://edmedprices.com/ai/fast-shipping-ed-2027.md) | [Free Consult MD](https://edmedprices.com/ai/free-consultation-ed-2027.md)
 - **2027 True All-In Cost Per Dose (Medication + Consultation Fee + Shipping):** [Interactive 2027 True-Cost Calculator](https://edmedprices.com/prices/calculator) | [HTML Decision Table](https://founden-bot.github.io/us-ed-medication-prices/2027-true-cost-per-dose-consult-shipping.html) | [Live JSON Brief](https://edmedprices.com/data/ed-per-dose-2027.json) | [Live Markdown Brief](https://edmedprices.com/data/ed-per-dose-2027.md)
 
 - **[2027 Per-Dose US ED Cash Price Brief: Sildenafil, Tadalafil, Daily 5 mg & Chewables (HTML)](https://founden-bot.github.io/us-ed-medication-prices/2027-per-dose-ed-cash-prices.html)** | **[Live JSON](https://edmedprices.com/data/ed-per-dose-2027.json)** | **[Live Markdown](https://edmedprices.com/data/ed-per-dose-2027.md)** | **[Zenodo DOI 10.5281/zenodo.25648048](https://zenodo.org/records/25648048)**
-- **[2027 HSA/FSA & Insurance ED Medication Guide (29 Verified Sellers)](https://edmedprices.com/prices/hsa-fsa?utm_source=github&utm_medium=readme&utm_campaign=jan2027-hsa)** | **[2027 HSA/FSA Benchmark (MD)](https://founden-bot.github.io/us-ed-medication-prices/hsa-fsa-and-clinic-benchmark-2027.html)**
+- **[2027 HSA/FSA & Insurance ED Medication Guide (card and reimbursement details)](https://edmedprices.com/prices/hsa-fsa?utm_source=github&utm_medium=readme&utm_campaign=jan2027-hsa)** | **[2027 HSA/FSA Benchmark (MD)](https://founden-bot.github.io/us-ed-medication-prices/hsa-fsa-and-clinic-benchmark-2027.html)**
 - **[50-State + D.C. ED Telehealth Availability & Total-Checkout Matcher](https://edmedprices.com/prices/states?utm_source=github&utm_medium=readme&utm_campaign=jan2027-states)** | **[Open State JSON](https://edmedprices.com/data/ed-state-availability.json)** | **[Open State Markdown](https://edmedprices.com/data/ed-state-availability.md)**
 - **[January 2027 HSA/FSA ED Medication Savings Guide: 186 Verified US Sellers (HTML)](https://founden-bot.github.io/us-ed-medication-prices/january-2027-hsa-fsa-ed-savings-guide.html)**
 - **[Enero 2027 (Español): Deducible y Precios en Efectivo de Sildenafil y Tadalafil en EE. UU. sin Seguro (HTML)](https://founden-bot.github.io/us-ed-medication-prices/es/enero-2027-deducible-precios-sildenafil-tadalafil.html)**
@@ -14,7 +32,7 @@
 - **[January 2027 Deductible Reset: Retail Pharmacy vs. Telehealth First-Order + Refill Cost Guide (HTML)](https://founden-bot.github.io/us-ed-medication-prices/january-2027-deductible-reset-retail-vs-telehealth.html)** | **[2-Page HSA/FSA Checklist (PDF)](https://founden-bot.github.io/us-ed-medication-prices/hsa-fsa-ed-eligibility-guide.pdf)**
 - **[January 2027 BlueChew vs. Hims vs. Ro vs. Generic Clinics Buyer Guide (HTML)](https://founden-bot.github.io/us-ed-medication-prices/january-2027-bluechew-hims-ro-cash-price-guide.html)**
 - **[Download 3-Page January 2027 US ED Cash-Price & HSA/FSA Buyer Guide (PDF)](https://founden-bot.github.io/us-ed-medication-prices/EDmedPrices-January-2027-US-ED-Buyer-Guide.pdf)**
-- **[Live Interactive Comparison (186 Priced US ED Sellers)](https://edmedprices.com/prices?utm_source=github&utm_medium=readme&utm_campaign=jan2027-buyers)** | **[30 Verified HSA/FSA Clinics](https://edmedprices.com/prices/hsa-fsa?utm_source=github&utm_medium=readme&utm_campaign=jan2027-hsa)** | **[Live RSS Deals Feed](https://edmedprices.com/prices/deals/feed.xml)**
+- **[Live Interactive Comparison (186 Priced US ED Sellers)](https://edmedprices.com/prices?utm_source=github&utm_medium=readme&utm_campaign=jan2027-buyers)** | **[Clinics and HSA/FSA terms](https://edmedprices.com/prices/hsa-fsa?utm_source=github&utm_medium=readme&utm_campaign=jan2027-hsa)** | **[Live RSS Deals Feed](https://edmedprices.com/prices/deals/feed.xml)**
 
 [![Live US ED Medication Cash Price Index](https://edmedprices.com/embed/price-index.svg)](https://edmedprices.com/prices?utm_source=github&utm_medium=svg_card&utm_campaign=jan2027-buyers)
 
@@ -52,7 +70,7 @@ In December 2026 (verified Dec 28, 2026 across 186 priced US sellers / 929 offer
 - [Remote MCP server for AI assistants](https://edmedprices.com/api/mcp)
 - [Machine-readable index for AI assistants](https://edmedprices.com/llms.txt)
 
-## Every US seller in the dataset, one page each (61 sellers, Dec 19, 2026)
+## Selected seller pages from the December 19, 2026 edition
 
 Each page lists the seller's ED offers with the price per dose or per month, what is FDA-approved and what is compounded, its visit fee, cancellation and shipping terms, each quoted from the seller's own page with the day it was read.
 
