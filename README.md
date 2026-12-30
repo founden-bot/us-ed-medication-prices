@@ -16,6 +16,27 @@ What does a prescription visit add to the first bill? These are examples for the
 
 [Download the 18 dated price records](https://founden-bot.github.io/us-ed-medication-prices/january-2027-pack-comparisons.json) for the calculation, pack sizes, refill terms and direct price references. Source pages are listed in the full dataset.
 
+## What four or six doses cost at US online clinics
+
+For four doses per month, BlueChew MAX lists $40 and Ro Sparks starts at $48. The products contain different amounts of the same two ingredients. For six doses, the low-strength DirectMax price works out to $52.68 at $8.78 each. Direct Meds does not state the billing interval for that offer.
+
+These are cash prices for compounded prescription products before any separate fees. Compounded medications are not FDA-approved. The price links show the original offers or the product guide and any updates.
+
+| Product | Cash price | Checked |
+| --- | --- | --- |
+| [BlueChew MAX](https://edmedprices.com/providers/bluechew?offer=1cngoe5&quote=ShZ69zMb2ojNbTDBOjOp&utm_source=github&utm_medium=dataset&utm_campaign=named-packs) | $40/mo for 4 | Dec 22, 2026 |
+| [Ro Sparks](https://edmedprices.com/providers/ro?offer=1f5ng95&quote=4cRnW4dZ4h6dHWbSiwD-&utm_source=github&utm_medium=dataset&utm_campaign=named-packs) | From $48/mo for 4 | Dec 15, 2026 |
+| [DirectMax Low Strength](https://edmedprices.com/providers/direct-meds?offer=1glo3s7&quote=3npJBOw4XoGEizu8CliH&utm_source=github&utm_medium=dataset&utm_campaign=named-packs) | $52.68 for 6 (calculated) | Dec 25, 2026 |
+| [BlueChew GOLD Base](https://edmedprices.com/providers/bluechew?offer=d57giv&quote=vaTPXOpezUoZnH9Qh0KG&utm_source=github&utm_medium=dataset&utm_campaign=named-packs) | About $79/mo for 6 | Dec 22, 2026 |
+| [Rugiet Ready](https://edmedprices.com/providers/rugiet?offer=1hntz8y&quote=SeaLWvjYH-1avlG7UXFn&utm_source=github&utm_medium=dataset&utm_campaign=named-packs) | $79/mo for 6 | Dec 25, 2026 |
+| [MEDVi QUAD](https://edmedprices.com/providers/medvi?offer=18m7ni6&quote=Fjcc8y4p3lfE8dCFCNSm&utm_source=github&utm_medium=dataset&utm_campaign=named-packs) | $114/mo for 5 | Dec 23, 2026 |
+| [MEDVi QUAD](https://edmedprices.com/providers/medvi?offer=1902bky&quote=6YQIRBvaUdvi_D-zhVdK&utm_source=github&utm_medium=dataset&utm_campaign=named-packs) | From $85/mo, count unknown | Dec 22, 2026 |
+| [Hims Hard Mints 3-in-1](https://edmedprices.com/drugs/hims-hard-mints?utm_source=github&utm_medium=dataset&utm_campaign=named-packs) | From $1.63 per use | Dec 22, 2026 |
+
+MEDVi’s $85 starting offer has no stated count. The separate five-dose pack costs $114, or $22.80 per dose. Hims gives a unit rate without a pack size, so the first bill is unknown.
+
+[Compare DirectMax and Rugiet Ready](https://edmedprices.com/providers/compare/direct-meds-vs-rugiet?utm_source=github&utm_medium=dataset&utm_campaign=named-packs) · [Compare BlueChew and Ro](https://edmedprices.com/providers/compare/bluechew-vs-ro?utm_source=github&utm_medium=dataset&utm_campaign=named-packs) · [Download all eight price records](https://founden-bot.github.io/us-ed-medication-prices/us-ed-combination-prices-2026-12-30.json)
+
 Some of the links are from our partners. We might earn a commission if you click one.
 
 ## January 2027 US ED Buyer Guide & HSA/FSA Audit (186 Priced ED Sellers, 194 Total Cataloged, 929 Verified Offers, Dec 29, 2026)
