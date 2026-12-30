@@ -1,0 +1,789 @@
+{
+  "license": "CC BY 4.0",
+  "source": "https://edmedprices.com/prices/local-pickup",
+  "verified_through": "2026-12-30",
+  "counts": {
+    "total": 34,
+    "onlineVisitToLocal": 7,
+    "clinicLocalRxOption": 10,
+    "retailCounterPickup": 2,
+    "altAddressSupported": 3,
+    "poBoxProhibitedOrNoLockers": 3,
+    "zeroMembershipVisits": 6
+  },
+  "retail_counter_benchmark_singlecare": [
+    {
+      "store": "Kroger",
+      "sildenafil100x30Usd": 16.99,
+      "tadalafil5x90Usd": 17.58,
+      "note": null
+    },
+    {
+      "store": "Walgreens",
+      "sildenafil100x30Usd": 18.53,
+      "tadalafil5x90Usd": 35.71,
+      "note": "Free SingleCare coupon price shown; cash without a coupon can exceed $800 at Walgreens - always confirm the coupon total at drop-off"
+    },
+    {
+      "store": "Costco",
+      "sildenafil100x30Usd": 18.99,
+      "tadalafil5x90Usd": 36.97,
+      "note": "Non-member coupon shown; Costco members ($65/yr) pay $13.99 for 30 sildenafil 100 mg without a coupon"
+    },
+    {
+      "store": "CVS",
+      "sildenafil100x30Usd": 26.54,
+      "tadalafil5x90Usd": 35.94,
+      "note": null
+    },
+    {
+      "store": "Walmart",
+      "sildenafil100x30Usd": 30.89,
+      "tadalafil5x90Usd": 39.2,
+      "note": null
+    }
+  ],
+  "retail_virtual_clinics": [
+    {
+      "name": "Walgreens Virtual Healthcare",
+      "visit_fee": "$33-$79 online visit",
+      "pickup_path": "Sends approved prescription to your selected Walgreens or chosen pharmacy",
+      "separate_charges": [
+        "Visit fee: $33 to $79 across Walgreens virtual visits (exact ED visit price shown before checkout; not covered by Medicare/Medicaid/TRICARE)",
+        "Membership: $0",
+        "Pharmacy drug bill: explicitly separate from the visit fee; pay at pickup with insurance or a third-party discount card"
+      ],
+      "excluded_states": [
+        "DC",
+        "ND",
+        "WV"
+      ],
+      "state_note": "Excluded in North Dakota (ED page), West Virginia, and Washington, DC (Virtual Healthcare FAQ). Must be physically located in an eligible state.",
+      "checked_on": "2026-12-30"
+    },
+    {
+      "name": "CVS MinuteClinic",
+      "visit_fee": "In-person or virtual visit (price not posted on ED page)",
+      "pickup_path": "In-clinic exam or virtual care; prescription filled at CVS Pharmacy counter",
+      "separate_charges": [
+        "Visit fee: CVS does not post a flat cash price on its ED service page (most insurance accepted; cash estimate shown when booking)",
+        "Membership: $0",
+        "Pharmacy drug bill: billed separately at the CVS Pharmacy counter (insurance or a free discount card)"
+      ],
+      "excluded_states": [],
+      "state_note": "Requires a MinuteClinic location or virtual care availability in your state.",
+      "checked_on": "2026-12-27"
+    }
+  ],
+  "providers": [
+    {
+      "slug": "drhouse",
+      "name": "DrHouse",
+      "edmedprices_url": "https://edmedprices.com/providers/drhouse",
+      "pickup_mode": "online-rx-to-local-pharmacy",
+      "pickup_label": "Online visit -> local pharmacy pickup (~1 hour)",
+      "local_pharmacy_status": "explicit",
+      "needs_existing_rx": false,
+      "alt_address_policy": "unstated",
+      "alt_address_note": "No home delivery required: Terms explicitly let you select any local pharmacy for counter pickup.",
+      "separate_charges": [
+        "Visit fee: $129 cash (or insurance copay where accepted)",
+        "Membership: $0 required",
+        "Local pharmacy drug bill: paid separately to your selected pharmacy at pickup"
+      ],
+      "excluded_states": [],
+      "included_states": [],
+      "state_note": "State availability is confirmed during visit booking; Terms note pharmacy delivery orders processed through DrHouse are not available to Medicare/Medicaid/government-program beneficiaries.",
+      "uncertainty": "DrHouse's public ED landing page does not print a complete 50-state exclusion list; you confirm your state when selecting a doctor, and medication is billed separately by the pharmacy.",
+      "checked_on": "2026-12-30"
+    },
+    {
+      "slug": "plushcare",
+      "name": "PlushCare",
+      "edmedprices_url": "https://edmedprices.com/providers/plushcare",
+      "pickup_mode": "online-rx-to-local-pharmacy",
+      "pickup_label": "Online visit -> any local pharmacy",
+      "local_pharmacy_status": "explicit",
+      "needs_existing_rx": false,
+      "alt_address_policy": "unstated",
+      "alt_address_note": "No home delivery required: board-certified doctors send approved ED prescriptions to any local US pharmacy.",
+      "separate_charges": [
+        "Visit fee: $129 initial cash visit (or insurance copay)",
+        "Membership: $19.99/mo required after any free trial (kept separately from visit refunds)",
+        "Local pharmacy drug bill: paid separately at your local pharmacy counter"
+      ],
+      "excluded_states": [],
+      "included_states": [],
+      "state_note": "Available across US states where PlushCare doctors are licensed; exact clinician state availability shows at booking.",
+      "uncertainty": "PlushCare states it cannot prescribe Trimix or testosterone through this ED visit, and the $19.99/mo membership bills separately from the $129 visit fee and pharmacy counter charge.",
+      "checked_on": "2026-12-30"
+    },
+    {
+      "slug": "sesame",
+      "name": "Sesame",
+      "edmedprices_url": "https://edmedprices.com/providers/sesame",
+      "pickup_mode": "online-rx-to-local-pharmacy",
+      "pickup_label": "Online visit -> local pharmacy same-day pickup",
+      "local_pharmacy_status": "explicit",
+      "needs_existing_rx": false,
+      "alt_address_policy": "unstated",
+      "alt_address_note": "No home delivery required: prescriptions go straight to your preferred local US pharmacy for counter pickup.",
+      "separate_charges": [
+        "Visit fee: from $39 (shown per clinician before booking)",
+        "Membership: $0 required (SesamePlus is optional)",
+        "Local pharmacy drug bill: paid separately at the pharmacy counter (insurance or free cash coupon such as SingleCare)"
+      ],
+      "excluded_states": [],
+      "included_states": [],
+      "state_note": "Available in all 50 US states.",
+      "uncertainty": "Medication cost is never included in Sesame's visit fee; you pay the local pharmacy separately at pickup, and prices vary widely by chain and discount card.",
+      "checked_on": "2026-12-30"
+    },
+    {
+      "slug": "amazon-one-medical",
+      "name": "Amazon One Medical (pay-per-visit)",
+      "edmedprices_url": "https://edmedprices.com/providers/amazon-one-medical",
+      "pickup_mode": "online-rx-to-local-pharmacy",
+      "pickup_label": "Online visit -> preferred local pharmacy",
+      "local_pharmacy_status": "explicit",
+      "needs_existing_rx": false,
+      "alt_address_policy": "unstated",
+      "alt_address_note": "You do not have to use Amazon Pharmacy mail delivery: providers send prescriptions to any preferred local pharmacy.",
+      "separate_charges": [
+        "Visit fee: $29 message visit or $49 video visit (Pay-per-visit, no membership required)",
+        "Optional membership: One Medical membership ($9/mo with Prime or $199/yr) is not required for pay-per-visit",
+        "Local pharmacy drug bill: paid separately at your chosen pharmacy counter"
+      ],
+      "excluded_states": [],
+      "included_states": [],
+      "state_note": "Pay-per-visit messaging/video availability varies by state and age (18-64 for select Prime offers); confirmed before checkout.",
+      "uncertainty": "Medication cost is explicitly excluded from the visit fee, and if you instead route to Amazon Pharmacy, Amazon Lockers and pickup points are not supported.",
+      "checked_on": "2026-12-30"
+    },
+    {
+      "slug": "dr-b",
+      "name": "Dr. B",
+      "edmedprices_url": "https://edmedprices.com/providers/dr-b",
+      "pickup_mode": "online-rx-to-local-pharmacy",
+      "pickup_label": "Online visit -> local pharmacy pickup",
+      "local_pharmacy_status": "explicit",
+      "needs_existing_rx": false,
+      "alt_address_policy": "unstated",
+      "alt_address_note": "No home delivery required: sends the e-Rx to your chosen local pharmacy in the state where you are physically located.",
+      "separate_charges": [
+        "Visit fee: $15 online consultation",
+        "Membership: $0",
+        "Local pharmacy drug bill: paid separately at pickup using insurance, cash, or a free discount card"
+      ],
+      "excluded_states": [],
+      "included_states": [],
+      "state_note": "All 50 US states and Washington, DC; prescriptions can only be sent to a pharmacy in the state where you are physically located.",
+      "uncertainty": "You cannot route a Dr. B prescription to a pharmacy across a state line from where you are physically located during the consultation; medication is paid separately at the counter.",
+      "checked_on": "2026-12-30"
+    },
+    {
+      "slug": "goodrx-care",
+      "name": "GoodRx Care",
+      "edmedprices_url": "https://edmedprices.com/providers/goodrx-care",
+      "pickup_mode": "online-rx-to-local-pharmacy",
+      "pickup_label": "Online visit -> local pharmacy same-day pickup",
+      "local_pharmacy_status": "explicit",
+      "needs_existing_rx": false,
+      "alt_address_policy": "unstated",
+      "alt_address_note": "No home delivery required: prescriptions can be sent to your local pharmacy of choice for same-day pickup.",
+      "separate_charges": [
+        "Visit fee: starts at $39 without membership ($39-$70 non-member), or $19 with Companion/Gold membership",
+        "Optional membership: from $9.99/mo (paid yearly) to unlock the $19 visit rate",
+        "Local pharmacy drug bill: paid separately at the pharmacy counter (GoodRx coupon or insurance)"
+      ],
+      "excluded_states": [],
+      "included_states": [],
+      "state_note": "Available nationwide, though specific virtual care services vary by state and are confirmed after entering your location.",
+      "uncertainty": "GoodRx Care states services vary by state without publishing a flat ED state exclusion table on its main Care page, and its separate GoodRx ED subscription ($18/mo+) uses mail delivery rather than the standalone visit-to-local-pharmacy rate.",
+      "checked_on": "2026-12-26"
+    },
+    {
+      "slug": "patriotic-virtual-telehealth",
+      "name": "Patriotic Virtual Telehealth",
+      "edmedprices_url": "https://edmedprices.com/providers/patriotic-virtual-telehealth",
+      "pickup_mode": "online-rx-to-local-pharmacy",
+      "pickup_label": "Online visit -> chosen local pharmacy (FL, NY, OH only)",
+      "local_pharmacy_status": "explicit",
+      "needs_existing_rx": false,
+      "alt_address_policy": "unstated",
+      "alt_address_note": "Prescriptions are transmitted electronically via DoseSpot to your chosen pharmacy; no home parcel required.",
+      "separate_charges": [
+        "Visit fee: $39 per condition (refunded if no clinician replies within 24 hours)",
+        "Membership: $0",
+        "Local pharmacy drug bill: paid separately at your pharmacy unless checkout states otherwise"
+      ],
+      "excluded_states": [],
+      "included_states": [
+        "FL",
+        "NY",
+        "OH"
+      ],
+      "state_note": "Strictly limited to patients physically located in Florida, New York, or Ohio during the visit.",
+      "uncertainty": "Strictly unavailable outside Florida, New York, and Ohio; buyers in the other 47 states and DC cannot use it for treatment.",
+      "checked_on": "2026-12-30"
+    },
+    {
+      "slug": "blink-health",
+      "name": "Blink Health",
+      "edmedprices_url": "https://edmedprices.com/providers/blink-health",
+      "pickup_mode": "retail-counter-pickup",
+      "pickup_label": "Prepaid local pharmacy counter pickup (Rx required)",
+      "local_pharmacy_status": "explicit",
+      "needs_existing_rx": true,
+      "alt_address_policy": "unstated",
+      "alt_address_note": "No home delivery needed: pay online, show your Blink card at any of 35,000+ participating US pharmacies, and pay $0 at the counter.",
+      "separate_charges": [
+        "Prescription visit: not included - you need a prescription from your doctor or an online visit (e.g., Sesame from $39 or Dr. B $15)",
+        "Membership: $0",
+        "Counter payment: $0 due at the counter after paying the Blink Local Pharmacy Pickup price online (pickup price can differ from Blink's home-delivery price)"
+      ],
+      "excluded_states": [],
+      "included_states": [],
+      "state_note": "35,000+ participating US pharmacies nationwide; confirm your specific neighborhood chain participates before transferring your Rx.",
+      "uncertainty": "Blink Health's local pickup price is often higher than its own home-delivery price (and major chains such as CVS/Walgreens do not always participate in Blink's lowest Smart Deal network - check participating local pharmacies before sending your Rx).",
+      "checked_on": "2026-12-22"
+    },
+    {
+      "slug": "costco-pharmacy",
+      "name": "Costco Pharmacy (Member Value Pricing)",
+      "edmedprices_url": "https://edmedprices.com/providers/costco-pharmacy",
+      "pickup_mode": "retail-counter-pickup",
+      "pickup_label": "Warehouse counter & Locker Pick-Up (Rx required; no membership needed to use pharmacy)",
+      "local_pharmacy_status": "explicit",
+      "needs_existing_rx": true,
+      "alt_address_policy": "unstated",
+      "alt_address_note": "Supports both in-warehouse pharmacy counter pickup and Costco Pharmacy Locker Pick-Up; no Costco membership required to use either service.",
+      "separate_charges": [
+        "Prescription visit: not included - bring a prescription from your doctor or an online visit",
+        "Costco membership: $0 required to use Costco Pharmacy or Locker Pick-Up, OR $65/yr Gold Star membership to unlock Costco Member Prescription Program (CMPP) pricing (e.g., $13.99 for 30 sildenafil 100 mg)",
+        "Non-member counter option: non-members can still fill at Costco counter using a free coupon card (e.g., SingleCare) at the counter"
+      ],
+      "excluded_states": [],
+      "included_states": [],
+      "state_note": "In-person warehouse and Locker Pick-Up require a nearby Costco Pharmacy location; mail order ships across the US without requiring membership.",
+      "uncertainty": "Locker Pick-Up availability depends on the specific warehouse location, and non-members do not receive Member Prescription Program pricing unless they hold a paid Costco membership (though free discount cards work at the counter).",
+      "checked_on": "2026-12-15"
+    },
+    {
+      "slug": "biltrx",
+      "name": "BiltRx",
+      "edmedprices_url": "https://edmedprices.com/providers/biltrx",
+      "pickup_mode": "clinic-with-local-rx-option",
+      "pickup_label": "Clinic allowing pharmacy-of-choice fill via prompt or email",
+      "local_pharmacy_status": "conditional",
+      "needs_existing_rx": false,
+      "alt_address_policy": "unstated",
+      "alt_address_note": "Terms allow choosing any pharmacy during service use or by emailing support; PO Box rules are unstated.",
+      "separate_charges": [
+        "Consultation: $50 consultation component embedded in bundled pricing (public terms do not unbundle a standalone local-Rx visit fee)",
+        "Local pharmacy drug bill: paid separately at your chosen pharmacy counter"
+      ],
+      "excluded_states": [],
+      "included_states": [],
+      "state_note": "State availability is verified during intake.",
+      "uncertainty": "BiltRx's Terms do not publish an itemized standalone consultation fee if you skip its partner pharmacies and pick up locally.",
+      "checked_on": "2026-12-11"
+    },
+    {
+      "slug": "healthrx",
+      "name": "HealthRX",
+      "edmedprices_url": "https://edmedprices.com/providers/healthrx",
+      "pickup_mode": "clinic-with-local-rx-option",
+      "pickup_label": "Clinic with explicit local pharmacy option",
+      "local_pharmacy_status": "explicit",
+      "needs_existing_rx": false,
+      "alt_address_policy": "unstated",
+      "alt_address_note": "Public FAQ confirms local pharmacy routing; PO Box and carrier-hold rules are not stated in public FAQ.",
+      "separate_charges": [
+        "Home-delivery plan: all-in plan price includes visit, medication, and shipping ($0 membership)",
+        "Local pharmacy path: public FAQ confirms your provider can send the Rx to a local pharmacy, but does not state a separate visit-only fee or how billing changes if you skip HealthRX fulfillment",
+        "Local pharmacy drug bill: paid separately at your chosen pharmacy if routed locally"
+      ],
+      "excluded_states": [],
+      "included_states": [],
+      "state_note": "Exact state exclusions are not published on HealthRX's public FAQ; eligibility is checked during intake.",
+      "uncertainty": "HealthRX's public FAQ does not publish whether a separate consultation fee applies when routing an ED prescription to a local pharmacy instead of ordering its bundled mail plan.",
+      "checked_on": "2026-12-30"
+    },
+    {
+      "slug": "hims",
+      "name": "Hims",
+      "edmedprices_url": "https://edmedprices.com/providers/hims",
+      "pickup_mode": "clinic-with-local-rx-option",
+      "pickup_label": "Prescription transfer out to local pharmacy (active subscription)",
+      "local_pharmacy_status": "conditional",
+      "needs_existing_rx": false,
+      "alt_address_policy": "unstated",
+      "alt_address_note": "Help Center documents transferring an active prescription out to a local pharmacy (with a New York 1-fill refill-loss caveat); PO Box rules are not stated in transfer docs.",
+      "separate_charges": [
+        "Active Hims subscription required first for standard local-pharmacy transfer-out support",
+        "Local pharmacy drug bill: paid directly to your local pharmacy after transfer",
+        "New York caveat: transferring a partially used prescription in NY yields 1 fill only and voids remaining refills"
+      ],
+      "excluded_states": [],
+      "included_states": [],
+      "state_note": "Available nationwide (New York law limits transferred partially-used prescriptions to 1 fill, voiding remaining refills).",
+      "uncertainty": "Transfer-out help explicitly references having an active subscription with Hims first, and compounded Hims chewables/blends cannot be filled identically at a retail chain counter.",
+      "checked_on": "2026-12-25"
+    },
+    {
+      "slug": "lemonaid",
+      "name": "Lemonaid Health",
+      "edmedprices_url": "https://edmedprices.com/providers/lemonaid",
+      "pickup_mode": "clinic-with-local-rx-option",
+      "pickup_label": "Online visit ($25) with treatment-dependent local pharmacy option",
+      "local_pharmacy_status": "conditional",
+      "needs_existing_rx": false,
+      "alt_address_policy": "unstated",
+      "alt_address_note": "Men's health page notes medications can be delivered or sent to a local pharmacy depending on treatment; ED page highlights mail delivery.",
+      "separate_charges": [
+        "Visit fee: $25 online consultation fee",
+        "Membership: $0",
+        "Medication: billed separately from the $25 visit (from $2/pill via Lemonaid Pharmacy with free shipping, or paid at your local pharmacy counter if routed locally)"
+      ],
+      "excluded_states": [],
+      "included_states": [],
+      "state_note": "Lemonaid Pharmacy is licensed across all 50 states and DC; clinical group coverage spans all states (requires a recent blood pressure reading).",
+      "uncertainty": "Lemonaid's ED product page focuses on delivery from Lemonaid Pharmacy and does not confirm upfront whether every ED order can be routed to a retail counter without extra steps; a recent blood pressure reading is also required.",
+      "checked_on": "2026-12-30"
+    },
+    {
+      "slug": "ro",
+      "name": "Ro",
+      "edmedprices_url": "https://edmedprices.com/providers/ro",
+      "pickup_mode": "clinic-with-local-rx-option",
+      "pickup_label": "Clinic allowing pharmacy of your choice during intake",
+      "local_pharmacy_status": "explicit",
+      "needs_existing_rx": false,
+      "alt_address_policy": "unstated",
+      "alt_address_note": "Ro Terms allow choosing an outside local pharmacy when prompted during the service; PO Box rules are not specified in Terms.",
+      "separate_charges": [
+        "Ro consult / service fees: any healthcare or provider fees collected by Ro apply separately from outside pharmacy fills",
+        "Local pharmacy drug bill: explicitly not included in payments collected by Ro; billed directly by your chosen pharmacy"
+      ],
+      "excluded_states": [
+        "ND"
+      ],
+      "included_states": [],
+      "state_note": "Available in 49 US states (excludes North Dakota per Ro state terms).",
+      "uncertainty": "Ro's Terms note you are responsible for all provider/service fees and will be separately charged by any outside pharmacy, without publishing a flat local-pharmacy routing fee in the Terms text.",
+      "checked_on": "2026-12-25"
+    },
+    {
+      "slug": "strut-health",
+      "name": "Strut Health",
+      "edmedprices_url": "https://edmedprices.com/providers/strut-health",
+      "pickup_mode": "clinic-with-local-rx-option",
+      "pickup_label": "Mail-order default; alternative pharmacy discussed with provider",
+      "local_pharmacy_status": "conditional",
+      "needs_existing_rx": false,
+      "alt_address_policy": "unstated",
+      "alt_address_note": "Ships 2-day express on most initial orders and USPS on refills; FAQ invites discussing alternative pharmacy options with your provider, but does not confirm PO Box shipping.",
+      "separate_charges": [
+        "Plan price: includes provider review and shipping on Strut mail orders ($0 membership)",
+        "Alternative local pharmacy: FAQ does not publish an unbundled visit fee; you pay the local pharmacy for the drug if routed out"
+      ],
+      "excluded_states": [
+        "AR"
+      ],
+      "included_states": [],
+      "state_note": "Ships to all US states except Arkansas (certain medications may vary by state).",
+      "uncertainty": "Strut Health's FAQ does not confirm whether compounded ED formulas or standard generics can be routed locally at no extra consult fee, nor whether USPS refill orders accept P.O. Boxes.",
+      "checked_on": "2026-12-30"
+    },
+    {
+      "slug": "bluechew",
+      "name": "BlueChew",
+      "edmedprices_url": "https://edmedprices.com/providers/bluechew",
+      "pickup_mode": "clinic-with-local-rx-option",
+      "pickup_label": "Digital Rx to local pharmacy on request + standard PO Box shipping",
+      "local_pharmacy_status": "conditional",
+      "needs_existing_rx": false,
+      "alt_address_policy": "po-box-allowed",
+      "alt_address_note": "Standard shipping to a P.O. Box or military base is supported, but overnight shipping is explicitly unavailable for P.O. Boxes and military bases.",
+      "separate_charges": [
+        "Subscription plan: monthly plan price includes consult and chewable tablets shipped by mail (shipping fee billed separately at checkout)",
+        "Local pharmacy request: must email medical@bluechew.com to request a digital prescription for a chosen pharmacy; separate local-pharmacy drug cost applies (chewable compounded formulations are only at partner pharmacies)",
+        "Overnight upgrade: unavailable for P.O. Box deliveries"
+      ],
+      "excluded_states": [
+        "ND"
+      ],
+      "included_states": [],
+      "state_note": "Available in 49 US states (excludes North Dakota per BlueChew state terms).",
+      "uncertainty": "BlueChew's chewable formulations are compounded through its partner pharmacies, not retail chains; requesting a digital prescription for a local pharmacy requires emailing medical@bluechew.com, and public terms do not specify whether a separate visit fee applies.",
+      "checked_on": "2026-12-30"
+    },
+    {
+      "slug": "friday-plans",
+      "name": "Friday Plans",
+      "edmedprices_url": "https://edmedprices.com/providers/friday-plans",
+      "pickup_mode": "clinic-with-local-rx-option",
+      "pickup_label": "Clinic allowing outside pharmacy fill",
+      "local_pharmacy_status": "explicit",
+      "needs_existing_rx": false,
+      "alt_address_policy": "unstated",
+      "alt_address_note": "Standard mail orders arrive at your doorstep in 3-5 days; FAQ confirms you may fill at another pharmacy at any time, but PO Box rules are not stated.",
+      "separate_charges": [
+        "Built-in vs. separate consult fee: consultation and processing are normally built into Friday Plans medication prices; FAQ also notes a nominal provider-network fee plus state sales tax where applicable",
+        "Membership: $0",
+        "Local pharmacy drug bill: billed directly by your chosen pharmacy if you fill elsewhere"
+      ],
+      "excluded_states": [],
+      "included_states": [],
+      "state_note": "Friday Plans' public FAQ does not list state exclusions; confirm state eligibility at intake.",
+      "uncertainty": "Friday Plans does not publish on its FAQ whether an unbundled consultation fee is charged if you route a prescription straight to an outside local pharmacy instead of buying Friday Plans tablets.",
+      "checked_on": "2026-12-30"
+    },
+    {
+      "slug": "redbox-rx",
+      "name": "RedBox Rx",
+      "edmedprices_url": "https://edmedprices.com/providers/redbox-rx",
+      "pickup_mode": "clinic-with-local-rx-option",
+      "pickup_label": "Clinic with local pharmacy option (separate eval fee applies)",
+      "local_pharmacy_status": "explicit",
+      "needs_existing_rx": false,
+      "alt_address_policy": "unstated",
+      "alt_address_note": "Choose any local pharmacy on the Checkout screen before submitting; cannot be changed after submission.",
+      "separate_charges": [
+        "Provider evaluation fee: up to $69 full evaluation fee when using an outside local pharmacy (as low as free only when filling through RedBox Rx mail pharmacy)",
+        "Membership: $0",
+        "Local pharmacy drug bill: paid separately to your chosen local pharmacy (not included in the provider evaluation fee)"
+      ],
+      "excluded_states": [
+        "ND",
+        "SC"
+      ],
+      "included_states": [],
+      "state_note": "Available in 48 US states and DC for ED; explicitly restricted by state law from treating ED in North Dakota and South Carolina.",
+      "uncertainty": "You must select your local pharmacy on the Checkout screen before submitting your medical form - RedBox Rx states the pharmacy cannot be changed afterward, and the exact ED outside-pharmacy evaluation fee within its $0-$69 range is shown at checkout.",
+      "checked_on": "2026-12-30"
+    },
+    {
+      "slug": "ziphealth",
+      "name": "ZipHealth",
+      "edmedprices_url": "https://edmedprices.com/providers/ziphealth",
+      "pickup_mode": "clinic-with-local-rx-option",
+      "pickup_label": "Clinic honoring pharmacy-of-choice transmission",
+      "local_pharmacy_status": "conditional",
+      "needs_existing_rx": false,
+      "alt_address_policy": "unstated",
+      "alt_address_note": "Terms honor patient freedom of choice to transmit an approved prescription to any pharmacy; PO Box rules are unstated.",
+      "separate_charges": [
+        "Consultation & plan pricing: ZipHealth bundles standard orders through partner pharmacies with shipping/tax",
+        "Local pharmacy drug bill: paid separately to your chosen pharmacy if you instruct transmission outside ZipHealth's partner network"
+      ],
+      "excluded_states": [],
+      "included_states": [],
+      "state_note": "ZipHealth Terms note prescribing supply limits vary by state; full state list is confirmed during checkout.",
+      "uncertainty": "ZipHealth's Terms do not state how a standalone consultation fee is billed if you route a prescription to a local pharmacy instead of paying for a ZipHealth mail order.",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "slug": "healthymale",
+      "name": "HealthyMale",
+      "edmedprices_url": "https://edmedprices.com/providers/healthymale",
+      "pickup_mode": "po-box-or-carrier-hold",
+      "pickup_label": "Mail-order clinic explicitly supporting FedEx Hold Locations",
+      "local_pharmacy_status": "no",
+      "needs_existing_rx": false,
+      "alt_address_policy": "fedex-hold-supported",
+      "alt_address_note": "Public FAQ explicitly states packages may be sent to an eligible FedEx Hold Location for pickup when supported by the dispensing pharmacy and carrier.",
+      "separate_charges": [
+        "Plan/order price: consultation and medication pricing shown at checkout; shipping options vary by carrier",
+        "FedEx Hold pickup: bring government photo ID within FedEx's hold window (no extra EDmedPrices fee; carrier/location rules apply)"
+      ],
+      "excluded_states": [],
+      "included_states": [],
+      "state_note": "Shipping and medication availability vary by state and dispensing pharmacy; verified during checkout.",
+      "uncertainty": "Eligibility for a FedEx Hold Location depends on the specific dispensing pharmacy and FedEx location, and HealthyMale's public FAQ does not confirm local retail pharmacy routing.",
+      "checked_on": "2026-12-30"
+    },
+    {
+      "slug": "amazon-pharmacy",
+      "name": "Amazon Pharmacy",
+      "edmedprices_url": "https://edmedprices.com/providers/amazon-pharmacy",
+      "pickup_mode": "po-box-or-carrier-hold",
+      "pickup_label": "Select PO Boxes allowed; NO Amazon Lockers or pickup points",
+      "local_pharmacy_status": "no",
+      "needs_existing_rx": true,
+      "alt_address_policy": "no-lockers-select-po-box",
+      "alt_address_note": "Ships to select PO Boxes for non-controlled, non-refrigerated drugs (oral ED pills qualify as non-controlled), but explicitly CANNOT ship to Amazon Lockers, APO/FPO/DPO, or pickup points.",
+      "separate_charges": [
+        "Prescription visit: not included - requires an existing Rx (or pairing with a visit such as Amazon One Medical from $29 or Sesame from $39)",
+        "Membership: $0 required (Prime membership lowers Rx prices and gives free 2-day delivery; non-Prime standard shipping is free in 4-5 days)"
+      ],
+      "excluded_states": [],
+      "included_states": [],
+      "state_note": "Delivers to physical addresses in all 50 US states and select PO Boxes; checkout confirms whether your exact PO Box is accepted.",
+      "uncertainty": "Only 'select' PO Boxes qualify, and Amazon Pharmacy only confirms whether a specific PO Box address is accepted once you reach checkout.",
+      "checked_on": "2026-12-30"
+    },
+    {
+      "slug": "affinity-direct",
+      "name": "Affinity Direct",
+      "edmedprices_url": "https://edmedprices.com/providers/affinity-direct",
+      "pickup_mode": "mail-order-home-only",
+      "pickup_label": "Mail-order clinic (2-day discreet shipping; no local pickup stated)",
+      "local_pharmacy_status": "no",
+      "needs_existing_rx": false,
+      "alt_address_policy": "unstated",
+      "alt_address_note": "Public pricing page promises free 2-day discreet shipping; neither local pharmacy routing nor PO Box/carrier hold is stated.",
+      "separate_charges": [
+        "All-in plan price: includes provider review and free 2-day discreet shipping ($0 membership, optional auto-refill)"
+      ],
+      "excluded_states": [],
+      "included_states": [],
+      "state_note": "FDA-approved generic ED pills available in all 50 US states.",
+      "uncertainty": "Public pricing and Terms pages do not state whether prescriptions can be sent to an outside local pharmacy or shipped to a PO Box or carrier hold location.",
+      "checked_on": "2026-12-30"
+    },
+    {
+      "slug": "braverx",
+      "name": "BraveRX",
+      "edmedprices_url": "https://edmedprices.com/providers/braverx",
+      "pickup_mode": "mail-order-home-only",
+      "pickup_label": "Mail-order clinic (compounded pharmacy delivery; no local pickup stated)",
+      "local_pharmacy_status": "no",
+      "needs_existing_rx": false,
+      "alt_address_policy": "unstated",
+      "alt_address_note": "Filled by licensed US compounding pharmacies and shipped by mail; local counter pickup and PO Box rules are not stated in FAQs.",
+      "separate_charges": [
+        "All-in flat price: includes provider review, compounded medication, and shipping ($0 membership)"
+      ],
+      "excluded_states": [
+        "ND"
+      ],
+      "included_states": [],
+      "state_note": "Available in 49 states (excludes North Dakota per BraveRX state terms).",
+      "uncertainty": "Because BraveRX focuses on multi-ingredient compounded formulas, retail chains cannot dispense the same blend, and its public FAQs do not confirm PO Box or carrier-hold shipping.",
+      "checked_on": "2026-12-30"
+    },
+    {
+      "slug": "pepti",
+      "name": "Pepti",
+      "edmedprices_url": "https://edmedprices.com/providers/pepti",
+      "pickup_mode": "mail-order-home-only",
+      "pickup_label": "Street address only - PO Boxes explicitly prohibited",
+      "local_pharmacy_status": "no",
+      "needs_existing_rx": false,
+      "alt_address_policy": "po-box-prohibited",
+      "alt_address_note": "Public FAQ explicitly requires a physical street address and prohibits shipping to PO Boxes.",
+      "separate_charges": [
+        "All-in price: covers physician review, medication, and free tracked unbranded shipping ($0 membership)",
+        "Local pickup / PO Box: not supported (you can pause/hold shipments while traveling, but delivery still requires a street address)"
+      ],
+      "excluded_states": [],
+      "included_states": [],
+      "state_note": "Serves nearly every US state and Washington, DC (requires a street address in a state Pepti serves).",
+      "uncertainty": "If you are temporarily away from home, Pepti lets you tap 'Hold my shipments' until you return, but you still need a street address in a served state for delivery.",
+      "checked_on": "2026-12-30"
+    },
+    {
+      "slug": "row-telehealth",
+      "name": "Row Telehealth",
+      "edmedprices_url": "https://edmedprices.com/providers/row-telehealth",
+      "pickup_mode": "mail-order-home-only",
+      "pickup_label": "Mail-order clinic (partner pharmacy delivery; no local pickup stated)",
+      "local_pharmacy_status": "no",
+      "needs_existing_rx": false,
+      "alt_address_policy": "unstated",
+      "alt_address_note": "FAQ states approved prescriptions go to Row Telehealth's pharmacy partner; no local pharmacy pickup or PO Box policy is stated.",
+      "separate_charges": [
+        "All-in plan price: $0 separate visit fee (async or live video included) and $0 separate shipping stated; lab tests billed separately if ordered"
+      ],
+      "excluded_states": [
+        "DC"
+      ],
+      "included_states": [],
+      "state_note": "Available in all 50 US states (excludes DC per Row Telehealth state terms).",
+      "uncertainty": "Public FAQ does not state whether an ED prescription can be routed to an outside local pharmacy or shipped to a PO Box or FedEx/UPS hold point.",
+      "checked_on": "2026-12-30"
+    },
+    {
+      "slug": "tides-health",
+      "name": "Tides Health",
+      "edmedprices_url": "https://edmedprices.com/providers/tides-health",
+      "pickup_mode": "mail-order-home-only",
+      "pickup_label": "Mail-order clinic (ships to your door; no local pickup stated)",
+      "local_pharmacy_status": "no",
+      "needs_existing_rx": false,
+      "alt_address_policy": "unstated",
+      "alt_address_note": "Public facts page specifies delivery from a licensed US pharmacy to your door; local pickup and PO Box rules are not stated.",
+      "separate_charges": [
+        "Plan price: includes clinician review and shipping ($0 membership)"
+      ],
+      "excluded_states": [],
+      "included_states": [],
+      "state_note": "Available in all 50 US states.",
+      "uncertainty": "Public facts page does not state whether PO Boxes, carrier hold locations, or local pharmacy transfers are supported.",
+      "checked_on": "2026-12-30"
+    },
+    {
+      "slug": "vevamd",
+      "name": "VevaMD",
+      "edmedprices_url": "https://edmedprices.com/providers/vevamd",
+      "pickup_mode": "mail-order-home-only",
+      "pickup_label": "Mail-order clinic (ships to your door; no local pickup stated)",
+      "local_pharmacy_status": "no",
+      "needs_existing_rx": false,
+      "alt_address_policy": "unstated",
+      "alt_address_note": "Ships discreetly from a US pharmacy to your door; public ED page does not state local pharmacy routing or PO Box support.",
+      "separate_charges": [
+        "All-in plan price: $69/mo or $179 every 3 months includes physician review, FDA-approved tablets, and shipping ($0 membership)"
+      ],
+      "excluded_states": [
+        "ND"
+      ],
+      "included_states": [],
+      "state_note": "Available in every US state except North Dakota.",
+      "uncertainty": "Public ED pages do not state PO Box, carrier-hold, or outside-pharmacy transmission options.",
+      "checked_on": "2026-12-30"
+    },
+    {
+      "slug": "dirx",
+      "name": "DiRx",
+      "edmedprices_url": "https://edmedprices.com/providers/dirx",
+      "pickup_mode": "mail-order-home-only",
+      "pickup_label": "Mail-order cash pharmacy (Rx required; up to $6 shipping + processing fee)",
+      "local_pharmacy_status": "no",
+      "needs_existing_rx": true,
+      "alt_address_policy": "unstated",
+      "alt_address_note": "Ships via USPS First Class directly to your door; public FAQ does not state local pharmacy pickup or PO Box restrictions.",
+      "separate_charges": [
+        "Prescription visit: not included - requires an outside prescription",
+        "Shipping & processing: flat shipping fee capped at $6 per order plus an order processing fee (no membership fee)"
+      ],
+      "excluded_states": [],
+      "included_states": [],
+      "state_note": "US-operated mail-order pharmacy shipping nationwide.",
+      "uncertainty": "DiRx's public FAQ notes USPS First Class shipping but does not explicitly confirm whether P.O. Box delivery is accepted at checkout.",
+      "checked_on": "2026-12-30"
+    },
+    {
+      "slug": "honeybee-health",
+      "name": "Honeybee Health",
+      "edmedprices_url": "https://edmedprices.com/providers/honeybee-health",
+      "pickup_mode": "mail-order-home-only",
+      "pickup_label": "Mail-order cash pharmacy (USPS $5 under $40 / FedEx $15-$35)",
+      "local_pharmacy_status": "no",
+      "needs_existing_rx": true,
+      "alt_address_policy": "unstated",
+      "alt_address_note": "Ships standard via USPS and expedited via FedEx; public Shipping Policy does not explicitly confirm PO Box or FedEx Hold at Location eligibility.",
+      "separate_charges": [
+        "Prescription visit: not included - requires an existing prescription",
+        "Shipping: USPS First Class $5 under $40 (free over $40), FedEx Priority $15 (2-3 days), or FedEx Express $35 (1-2 days)"
+      ],
+      "excluded_states": [],
+      "included_states": [],
+      "state_note": "US mail-order pharmacy shipping nationwide via USPS and FedEx.",
+      "uncertainty": "Public Shipping Policy names USPS and FedEx but does not explicitly state whether P.O. Boxes or FedEx Hold at Location are permitted.",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "slug": "cost-plus-drugs",
+      "name": "Mark Cuban Cost Plus Drug Company",
+      "edmedprices_url": "https://edmedprices.com/providers/cost-plus-drugs",
+      "pickup_mode": "mail-order-home-only",
+      "pickup_label": "Mail-order cash pharmacy (Rx required; +$5 shipping)",
+      "local_pharmacy_status": "no",
+      "needs_existing_rx": true,
+      "alt_address_policy": "unstated",
+      "alt_address_note": "Prescriptions go to Cost Plus Drugs' mail pharmacy partner; public homepage does not confirm local counter pickup or PO Box eligibility.",
+      "separate_charges": [
+        "Prescription visit: not included - requires a doctor or online visit first",
+        "Pharmacy fee + shipping: 15% markup + $5 pharmacy fee + $5 standard shipping (added at checkout)",
+        "Membership: $0"
+      ],
+      "excluded_states": [],
+      "included_states": [],
+      "state_note": "URAC-accredited mail fulfillment delivering to all 50 US states.",
+      "uncertainty": "Public pages do not state PO Box or carrier-hold pickup rules; confirm delivery address acceptance during account setup if you cannot receive home mail.",
+      "checked_on": "2026-12-22"
+    },
+    {
+      "slug": "marley-drug",
+      "name": "Marley Drug",
+      "edmedprices_url": "https://edmedprices.com/providers/marley-drug",
+      "pickup_mode": "mail-order-home-only",
+      "pickup_label": "Mail-order cash pharmacy (free shipping on 10+ ED tablets)",
+      "local_pharmacy_status": "no",
+      "needs_existing_rx": true,
+      "alt_address_policy": "unstated",
+      "alt_address_note": "Ships discreetly to your door in all 50 states (started as a single local pharmacy in NC, now nationwide mail-order); PO Box rules are not posted on the ED page.",
+      "separate_charges": [
+        "Prescription visit: not included - requires an outside prescription",
+        "Shipping: $0 on orders of 10 or more sildenafil or tadalafil tablets ($0 membership)"
+      ],
+      "excluded_states": [],
+      "included_states": [],
+      "state_note": "Ships to all 50 US states.",
+      "uncertainty": "Public ED pricing page does not state whether PO Boxes or carrier hold locations are accepted.",
+      "checked_on": "2026-12-21"
+    },
+    {
+      "slug": "nu-image-medical",
+      "name": "Nu Image Medical",
+      "edmedprices_url": "https://edmedprices.com/providers/nu-image-medical",
+      "pickup_mode": "mail-order-home-only",
+      "pickup_label": "US street address only - PO Boxes explicitly prohibited",
+      "local_pharmacy_status": "no",
+      "needs_existing_rx": false,
+      "alt_address_policy": "po-box-prohibited",
+      "alt_address_note": "Help Center explicitly prohibits PO Box delivery and requires a U.S. street address at checkout.",
+      "separate_charges": [
+        "Plan price: includes provider review and discreet mail delivery ($0 separate local pickup option)",
+        "PO Box / local pharmacy: not supported"
+      ],
+      "excluded_states": [],
+      "included_states": [],
+      "state_note": "Ships to physical US street addresses in all 50 states.",
+      "uncertainty": "Public Help Center does not state support for FedEx Hold at Location or routing ED prescriptions to a local pharmacy.",
+      "checked_on": "2026-12-30"
+    },
+    {
+      "slug": "pill-pals",
+      "name": "Pill Pals",
+      "edmedprices_url": "https://edmedprices.com/providers/pill-pals",
+      "pickup_mode": "mail-order-home-only",
+      "pickup_label": "Mail-order pharmacy (advises using a local pharmacy if mail delay is an issue)",
+      "local_pharmacy_status": "no",
+      "needs_existing_rx": true,
+      "alt_address_policy": "unstated",
+      "alt_address_note": "Mail-order pharmacy; public shipping guide explicitly tells buyers not near its locations to use a local pharmacy if waiting for mail is an issue.",
+      "separate_charges": [
+        "Prescription visit: not included - requires a prescriber Rx or transfer",
+        "Shipping: free standard shipping on eligible Pill Pass orders; other orders or expedited shipping may carry separate charges"
+      ],
+      "excluded_states": [],
+      "included_states": [],
+      "state_note": "Check state authorization before transferring a prescription (per Pill Pals' transfer guide).",
+      "uncertainty": "Public shipping guide does not state PO Box or carrier hold rules, and notes shipping terms vary outside eligible Pill Pass standard orders.",
+      "checked_on": "2026-12-30"
+    },
+    {
+      "slug": "rexmd",
+      "name": "Rex MD",
+      "edmedprices_url": "https://edmedprices.com/providers/rexmd",
+      "pickup_mode": "mail-order-home-only",
+      "pickup_label": "Mail-order default (partner pharmacy delivery; outside pharmacy unstated in FAQ)",
+      "local_pharmacy_status": "no",
+      "needs_existing_rx": false,
+      "alt_address_policy": "unstated",
+      "alt_address_note": "FAQ says you can choose to have medication filled by Rex MD's partnering pharmacy and shipped discreetly to your door; PO Box and local-pickup fee rules are not stated.",
+      "separate_charges": [
+        "Plan price: consultation and partner pharmacy delivery bundled in checkout total; shipping/fees shown at checkout"
+      ],
+      "excluded_states": [],
+      "included_states": [],
+      "state_note": "Confirm state eligibility during Rex MD's online intake.",
+      "uncertainty": "Rex MD's FAQ says 'you can choose to have it filled by our partnering pharmacy' but does not publish how to send an ED prescription to a local pharmacy or whether a separate consult fee applies.",
+      "checked_on": "2026-12-30"
+    }
+  ]
+}
