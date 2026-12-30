@@ -7,10 +7,10 @@
   "markdown_brief": "https://edmedprices.com/data/ed-per-dose-2027.md",
   "json_brief": "https://edmedprices.com/data/ed-per-dose-2027.json",
   "disclosure": "Some of the links are from our partners. We might earn a commission if you click one.",
-  "latest_verified_on": "2026-12-28",
+  "latest_verified_on": "2026-12-29",
   "total_sellers_tracked": 186,
-  "total_offers_tracked": 929,
-  "reader_codes_summary": "Yes. Two online clinics have a code for EDmedPrices.com readers, typed at checkout. Tides Health: EDMEDPRICES, $40 off the first order, so a first order starts at $56, then $96 every 4 weeks. Reboost: SUPER50, $50 off, through 2 Mar 2027. These are compounded products. Compounded medications are not FDA-approved. Prescription required. A licensed provider decides if treatment is right for you. Tides Health: For men 21 and older.",
+  "total_offers_tracked": 943,
+  "reader_codes_summary": null,
   "categories": [
     {
       "key": "sildenafil",
@@ -22,7 +22,7 @@
       "lowest_pharmacy_usd": 0.14,
       "lowest_pharmacy_seller": "Mark Cuban Cost Plus Drug Company",
       "visit_plus_pharmacy_summary": "Sesame $39 online ED visit + Mark Cuban Cost Plus Drug Company: The visit and 90 tablets of sildenafil 100 mg come to $54.32 (its posted $5.25 standard shipping included).",
-      "seller_count": 60,
+      "seller_count": 59,
       "clinics": [
         {
           "seller": "PrideRX",
@@ -389,6 +389,32 @@
           "verified_on": "2026-12-28"
         },
         {
+          "seller": "HealthyMale",
+          "seller_slug": "healthymale",
+          "seller_page": "https://edmedprices.com/providers/healthymale?offer=13fkd4y",
+          "product": "Sildenafil 25 mg tablets, generic Viagra (Camber), 20 tablets",
+          "strength": "25 mg",
+          "form": "tablet",
+          "kind": "FDA-approved generic",
+          "fda_approved": true,
+          "prescription_included": true,
+          "compared_cost_usd": 1.98,
+          "compared_cost_label": "about $1.98 a dose on sale",
+          "quoted_price": "$39.50 for 20 on sale",
+          "visit_fee": "$0 (included)",
+          "visit_fee_usd": 0,
+          "shipping_fee": "Free over $50",
+          "shipping_fee_usd": null,
+          "true_first_order_total_usd": 39.5,
+          "first_order_doses": 20,
+          "true_first_order_per_unit_usd": 1.98,
+          "hsa_fsa": "HSA/FSA eligible (receipt)",
+          "reader_code": null,
+          "reader_code_note": null,
+          "source_read": "HealthyMale's site",
+          "verified_on": "2026-12-29"
+        },
+        {
           "seller": "Friday Plans",
           "seller_slug": "friday-plans",
           "seller_page": "https://edmedprices.com/providers/friday-plans?offer=1yrhsk1",
@@ -465,32 +491,6 @@
           "reader_code_note": null,
           "source_read": "Affinity Direct's site",
           "verified_on": "2026-12-17"
-        },
-        {
-          "seller": "HealthiCare",
-          "seller_slug": "healthicare",
-          "seller_page": "https://edmedprices.com/providers/healthicare?offer=zim8db",
-          "product": "Sildenafil (generic Viagra)",
-          "strength": null,
-          "form": "tablet",
-          "kind": "FDA-approved generic",
-          "fda_approved": true,
-          "prescription_included": true,
-          "compared_cost_usd": 2.33,
-          "compared_cost_label": "about $2.33 a dose",
-          "quoted_price": "$69.99 for 30",
-          "visit_fee": "Included / varies",
-          "visit_fee_usd": null,
-          "shipping_fee": "Free shipping",
-          "shipping_fee_usd": 0,
-          "true_first_order_total_usd": 69.99,
-          "first_order_doses": 30,
-          "true_first_order_per_unit_usd": 2.33,
-          "hsa_fsa": "Not stated",
-          "reader_code": null,
-          "reader_code_note": null,
-          "source_read": "HealthiCare's site",
-          "verified_on": "2026-12-27"
         }
       ],
       "pharmacies": [
@@ -714,7 +714,7 @@
       "lowest_pharmacy_usd": 0.17,
       "lowest_pharmacy_seller": "Mark Cuban Cost Plus Drug Company",
       "visit_plus_pharmacy_summary": "Sesame $39 online ED visit + Mark Cuban Cost Plus Drug Company: The visit and 90 tablets of tadalafil 20 mg come to $54.32 (its posted $5.25 standard shipping included).",
-      "seller_count": 56,
+      "seller_count": 57,
       "clinics": [
         {
           "seller": "PrideRX",
@@ -1463,7 +1463,7 @@
         {
           "seller": "Hank (MyDrHank)",
           "seller_slug": "mydrhank",
-          "seller_page": "https://edmedprices.com/providers/mydrhank?offer=scxalv",
+          "seller_page": "https://edmedprices.com/providers/mydrhank?offer=1osmxrg",
           "product": "Daily TadalafilRx",
           "strength": null,
           "form": "tablet",
@@ -2046,7 +2046,7 @@
       "lowest_pharmacy_usd": null,
       "lowest_pharmacy_seller": null,
       "visit_plus_pharmacy_summary": null,
-      "seller_count": 42,
+      "seller_count": 43,
       "clinics": [
         {
           "seller": "Hims",
@@ -2099,6 +2099,32 @@
           "reader_code_note": null,
           "source_read": "MintRx's site",
           "verified_on": "2026-12-27"
+        },
+        {
+          "seller": "Doctor Adam",
+          "seller_slug": "doctoradam",
+          "seller_page": "https://edmedprices.com/providers/doctoradam?offer=j628lr",
+          "product": "Titan Drive Sildenafil 80mg ODT (sildenafil + Pycnogenol)",
+          "strength": "80mg",
+          "form": "sublingual",
+          "kind": "Compounded",
+          "fda_approved": false,
+          "prescription_included": true,
+          "compared_cost_usd": 2.33,
+          "compared_cost_label": "about $2.33 a dose",
+          "quoted_price": "$14/mo for 6 doses",
+          "visit_fee": "$0 (included)",
+          "visit_fee_usd": 0,
+          "shipping_fee": "Not stated",
+          "shipping_fee_usd": null,
+          "true_first_order_total_usd": 14,
+          "first_order_doses": 6,
+          "true_first_order_per_unit_usd": 2.33,
+          "hsa_fsa": "Not stated",
+          "reader_code": null,
+          "reader_code_note": null,
+          "source_read": "Doctor Adam's site",
+          "verified_on": "2026-12-29"
         },
         {
           "seller": "PlexusDx",
@@ -2436,7 +2462,7 @@
           "reader_code": null,
           "reader_code_note": null,
           "source_read": "Society's site",
-          "verified_on": "2026-12-27"
+          "verified_on": "2026-12-29"
         },
         {
           "seller": "Rejuvemeds",
@@ -2463,32 +2489,6 @@
           "reader_code_note": null,
           "source_read": "Rejuvemeds' site",
           "verified_on": "2026-12-27"
-        },
-        {
-          "seller": "T·TIME",
-          "seller_slug": "t-time",
-          "seller_page": "https://edmedprices.com/providers/t-time?offer=u0cdnv",
-          "product": "OVERTIME (vardenafil 12 mg + tadalafil 12 mg troche)",
-          "strength": "vardenafil 12 mg + tadalafil 12 mg",
-          "form": "troche",
-          "kind": "Compounded",
-          "fda_approved": false,
-          "prescription_included": true,
-          "compared_cost_usd": 8.25,
-          "compared_cost_label": "about $8.25 a dose",
-          "quoted_price": "$99/mo for 12 doses",
-          "visit_fee": "$0 (included)",
-          "visit_fee_usd": 0,
-          "shipping_fee": "Discreet (fee not stated)",
-          "shipping_fee_usd": null,
-          "true_first_order_total_usd": 87.12,
-          "first_order_doses": 12,
-          "true_first_order_per_unit_usd": 7.26,
-          "hsa_fsa": "Not stated",
-          "reader_code": "EDMEDPRICES",
-          "reader_code_note": "Use code EDMEDPRICES at checkout for 12% off first order ($99 to $87.12 for 12 troches) (New customers, qualifying first order). The plan renews at $99 per 30-day supply. Renewal billing is scheduled 27 days after the pharmacy confirms the previous supply. Compounded medication, not FDA-approved.",
-          "source_read": "T·TIME's site",
-          "verified_on": "2026-12-22"
         },
         {
           "seller": "Telean Rx",
@@ -2541,35 +2541,10 @@
           "reader_code_note": null,
           "source_read": "BraveRX's site",
           "verified_on": "2026-12-14"
-        },
-        {
-          "seller": "Direct Meds",
-          "seller_slug": "direct-meds",
-          "seller_page": "https://edmedprices.com/providers/direct-meds?offer=1glo3s7",
-          "product": "DirectMax (sildenafil, tadalafil, apomorphine), Low Strength",
-          "strength": "Low Strength (mg not stated)",
-          "form": "sublingual",
-          "kind": "Compounded",
-          "fda_approved": false,
-          "prescription_included": true,
-          "compared_cost_usd": 8.78,
-          "compared_cost_label": "$8.78 a dose",
-          "quoted_price": "$8.78 per dose",
-          "visit_fee": "$0 (included)",
-          "visit_fee_usd": 0,
-          "shipping_fee": "Free shipping",
-          "shipping_fee_usd": 0,
-          "true_first_order_total_usd": null,
-          "first_order_doses": null,
-          "true_first_order_per_unit_usd": null,
-          "hsa_fsa": "Not stated",
-          "reader_code": null,
-          "reader_code_note": null,
-          "source_read": "Direct Meds' site",
-          "verified_on": "2026-12-25"
         }
       ],
       "pharmacies": []
     }
-  ]
+  ],
+  "selection": "Selected cash prices. See each linked listing for current offers. First packs include known fees only."
 }
