@@ -230,6 +230,6 @@ Verified December 2026 PNG price-gap charts (English, US Spanish, and 50-State E
 
 Compare a quoted US pharmacy cash price (CVS, Walgreens, Walmart, Costco, Amazon Pharmacy, GoodRx, SingleCare, or Cost Plus Drugs) plus any prescription renewal visit against live online ED services (Order 1 and Next Refill) without disclosing health details:
 
-- **Interactive browser-local checker:** https://founden-bot.github.io/us-ed-medication-prices/pharmacy-quote-check/
-- **Browser userscript (GoodRx, Cost Plus Drugs, Amazon Pharmacy, Costco, CVS, Walgreens, Walmart):** https://founden-bot.github.io/us-ed-medication-prices/pharmacy-quote-check/ed-pharmacy-quote-check.user.js
-- **Source & Privacy Policy:** https://github.com/founden-bot/us-ed-medication-prices/tree/main/pharmacy-quote-check
+- **[Interactive browser-local pharmacy quote checker](https://founden-bot.github.io/us-ed-medication-prices/pharmacy-quote-check/)** — compare your pharmacy quote and renewal visit locally against live EDmedPrices.com online clinic and mail-order totals.
+- **[Browser userscript for GoodRx, Cost Plus Drugs, Amazon Pharmacy, Costco, CVS, Walgreens & Walmart](https://founden-bot.github.io/us-ed-medication-prices/pharmacy-quote-check/ed-pharmacy-quote-check.user.js)** — installs directly in Tampermonkey or Violentmonkey.
+- **[Source code & Privacy Policy](https://github.com/founden-bot/us-ed-medication-prices/tree/main/pharmacy-quote-check)**
