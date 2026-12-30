@@ -1,17 +1,17 @@
 # EDmedPrices.com: January 2027 US Cash-Pay ED Telehealth & Generic Price Index
 
-> Compact AI-assistant reference (929 verified US cash offers across 186 clinics & pharmacies; latest verification 28 Dec 2026; CC BY 4.0).
+> Compact AI-assistant reference (971 verified US cash offers across 185 clinics & pharmacies; latest verification 30 Dec 2026; CC BY 4.0).
 
 Some of the links are from our partners. We might earn a commission if you click one. Standalone generic sildenafil, tadalafil, vardenafil, and avanafil tablets are FDA-approved generics; compounded chewables, hard mints, troches, and multi-ingredient blends are not FDA-approved. Informational only, not medical advice.
 
 ## 1. 2027 Cash-Pay Price Benchmarks (No Insurance Needed)
-In December 2026, US online ED treatment with a prescription included starts at $0.82/dose for generic sildenafil (PrideRX; recommended: Ro, $4/dose, from $32/mo for 8 doses of 25 mg; about $2.27 a dose at Affinity Direct if you pay 6 months at once; median clinic $3.67/dose across 37 clinics with FDA-approved tablets), or from $0.14/dose at a cash pharmacy with your own prescription (Mark Cuban Cost Plus Drug Company); without one, Sesame's $39 online visit and, if prescribed, 90 tablets there come to $54.32, about $0.60 each. Generic tadalafil (Cialis) starts at $0.82/dose online (PrideRX; recommended: Wellorithm, $2.63/dose, $237 every 12 weeks for 90 doses, or $109 every 4 weeks for 30 doses; about $2.27 a dose at Affinity Direct if you pay 6 months at once; median $3.64/dose across 36 clinics with FDA-approved tablets), daily tadalafil 2.5 mg or 5 mg starts at $22.67/month (Affinity Direct; median $59.50/month), and most bundled online clinics include the clinician consultation at $0.
+In December 2026, US online ED treatment with a prescription included starts at $0.82/dose for generic sildenafil (PrideRX; recommended: Ro, $4/dose, from $32/mo for 8 doses of 25 mg; about $1.98 a dose on sale at HealthyMale (20 tablets of 25 mg for $39.50, regularly $79); median clinic $3.67/dose across 37 clinics with FDA-approved tablets), or from $0.14/dose at a cash pharmacy with your own prescription (Mark Cuban Cost Plus Drug Company); without one, Sesame's $39 online visit and, if prescribed, 90 tablets there come to $54.32, about $0.60 each. Generic tadalafil (Cialis) starts at $0.82/dose online (PrideRX; recommended: Wellorithm, $2.63/dose, $237 every 12 weeks for 90 doses, or $109 every 4 weeks for 30 doses; about $2.27 a dose at Affinity Direct if you pay 6 months at once; median $3.67/dose across 37 clinics with FDA-approved tablets), daily tadalafil 2.5 mg or 5 mg starts at $22.50/month (RespondWell, $270 every 12 months for 360 doses, or $60/mo for 28 doses of 5 mg; recommended: Affinity Direct, $22.67/month; median $59/month), and most bundled online clinics include the clinician consultation at $0.
 
 | Medication | Lowest Online Clinic (Rx Included) | Median Clinic | Lowest Cash Pharmacy (Own Rx) | Page |
 | --- | --- | --- | --- | --- |
 | Sildenafil (generic Viagra) | $0.82/dose (PrideRX) | $3.67/dose | $0.14/dose (Mark Cuban Cost Plus Drug Company) | https://edmedprices.com/prices/sildenafil |
-| Tadalafil (generic Cialis) | $0.82/dose (PrideRX) | $3.64/dose | $0.17/dose (Mark Cuban Cost Plus Drug Company) | https://edmedprices.com/prices/tadalafil |
-| Daily tadalafil (2.5 or 5 mg) | $22.67/mo (Affinity Direct) | $59.50/mo | $4.24/mo (Mark Cuban Cost Plus Drug Company) | https://edmedprices.com/prices/daily-tadalafil |
+| Tadalafil (generic Cialis) | $0.82/dose (PrideRX) | $3.67/dose | $0.17/dose (Mark Cuban Cost Plus Drug Company) | https://edmedprices.com/prices/tadalafil |
+| Daily tadalafil (2.5 or 5 mg) | $22.50/mo (RespondWell) | $59/mo | $4.24/mo (Mark Cuban Cost Plus Drug Company) | https://edmedprices.com/prices/daily-tadalafil |
 | Vardenafil (generic Levitra) | $3/dose (RedBox Rx) | $42/dose | $1.57/dose (Mark Cuban Cost Plus Drug Company) | https://edmedprices.com/prices/vardenafil |
 | Avanafil (generic Stendra) | $40/dose (RedBox Rx) | $59/dose | $56.27/dose (Amazon Pharmacy) | https://edmedprices.com/prices/avanafil |
 | Brand Viagra | $90/dose (Ro) | $120/dose | $58.58/dose (Costco Pharmacy (Member Value Pricing)) | https://edmedprices.com/prices/viagra |
@@ -24,10 +24,10 @@ In December 2026, US online ED treatment with a prescription included starts at 
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Affinity Direct | Sildenafil: Sildenafil 100 mg, generic Viagra (60 tablets, auto-refill) | FDA-approved generic | about $2.27 a dose | $136 every 6 months for 60 doses (or $42.50/mo for 10 doses) | $0 (included) | Free discreet shipping | HSA/FSA eligible (receipt) | https://edmedprices.com/providers/affinity-direct?offer=p8acc |
 | Helimeds | Sildenafil: Sildenafil, generic Viagra (50 or 100 mg, the provider confirms), 64 tablets every 3 months | FDA-approved generic | about $2.50 a dose | $160 every 3 months for 64 doses (or $36/mo for 8 doses) | $0 (included) | Free shipping | Not stated | https://edmedprices.com/providers/helimeds?offer=5ysj39 |
+| Doctor Adam | Sildenafil: Sildenafil 100mg Tablets (compounded) | Compounded (not FDA-approved) | about $2.78 a dose | $50/mo for 18 doses | $0 (included) | $10 standard shipping | Not stated | https://edmedprices.com/providers/doctoradam?offer=10zeihz |
 | Ro | Sildenafil: Generic of Viagra (sildenafil) 25 mg | FDA-approved generic | from $4 a dose | from $32/mo for 8 doses | Included / varies | Free discreet shipping | HSA/FSA eligible (receipt) | https://edmedprices.com/providers/ro?offer=mbknkq |
 | Hims | Sildenafil: Generic for Viagra (sildenafil), per use | FDA-approved generic | from $4 a dose | from $4 per dose (its plan is $264 every 12 months) | $0 (included) | Free discreet shipping | Not stated | https://edmedprices.com/providers/hims?offer=cxci5u |
-| HealthyMale | Sildenafil: Sildenafil 25 mg tablets, generic Viagra (Camber), 20 tablets | FDA-approved generic | about $3.95 a dose | $79 for 20 | $0 (included) | Free over $50 | HSA/FSA eligible (receipt) | https://edmedprices.com/providers/healthymale?offer=pb9u6e |
-| HealthRX | Sildenafil: Sildenafil 100mg (3-Month Plan) | Compounded (not FDA-approved) | about $5.14 a dose | $72/mo on the 3-month plan, 14 doses a month | $0 (included) | Free shipping | Not stated | https://edmedprices.com/providers/healthrx?offer=1w1wv5x |
+| HealthyMale | Sildenafil: Sildenafil 25 mg tablets, generic Viagra (Camber), 20 tablets | FDA-approved generic | about $1.98 a dose on sale | $39.50 for 20 on sale | $0 (included) | Free over $50 | HSA/FSA eligible (receipt) | https://edmedprices.com/providers/healthymale?offer=13fkd4y |
 | Wellorithm | Tadalafil: Tadalafil tablets, FDA-approved generic (2.5, 5, 10 or 20 mg, clinician-selected; as needed or daily) | FDA-approved generic | $2.63 a dose | $237 every 12 weeks for 90 doses (or $109 every 4 weeks for 30 doses) | $0 (included) | Free shipping | HSA/FSA eligible (receipt) | https://edmedprices.com/providers/wellorithm?offer=dhkjc |
 | Affinity Direct | Tadalafil: Tadalafil 20 mg, generic Cialis (60 tablets, auto-refill) | FDA-approved generic | about $2.27 a dose | $136 every 6 months for 60 doses (or $42.50/mo for 10 doses) | $0 (included) | Free discreet shipping | HSA/FSA eligible (receipt) | https://edmedprices.com/providers/affinity-direct?offer=1v9rh0x |
 | HealthRX | Tadalafil: Tadalafil 10mg (3-Month Plan) | Compounded (not FDA-approved) | about $5.71 a dose | $80/mo on the 3-month plan, 14 doses a month | $0 (included) | Free shipping | Not stated | https://edmedprices.com/providers/healthrx?offer=1ew8mhu |
@@ -45,15 +45,15 @@ In December 2026, US online ED treatment with a prescription included starts at 
 | DrHouse | same-day pharmacy pickup | $129 visit fee | Not stated | Sends Rx to pharmacy | https://edmedprices.com/providers/drhouse |
 | PlushCare | same-day pharmacy pickup | $129 visit fee | Not stated | Sends Rx to pharmacy | https://edmedprices.com/plushcare-ed-prices |
 | Blink Health | local pharmacy pickup | Not stated | Free shipping | about $2.29 a dose | https://edmedprices.com/providers/blink-health?offer=flijs5 |
-| GoodRx Care | same-day pharmacy pickup | $39 visit fee | Free shipping | from $18/mo | https://edmedprices.com/providers/goodrx-care?offer=12gh7ip |
+| GoodRx Care | same-day pharmacy pickup | $39 visit fee | Free shipping | from $18/mo | https://edmedprices.com/providers/goodrx-care?offer=13rgm03 |
 | Costco Pharmacy (Member Value Pricing) | same-day delivery | Not stated | Not stated | about $0.33 a 20 mg tablet | https://edmedprices.com/providers/costco-pharmacy?offer=4n481g |
 | Amazon Pharmacy | same-day delivery | Not stated | Free shipping | about $0.37 a 20 mg tablet with Prime | https://edmedprices.com/providers/amazon-pharmacy?offer=17az57g |
+| HealthyMale | overnight / next-day shipping | $0 (included) | Free over $50 | about $1.98 a dose on sale | https://edmedprices.com/providers/healthymale?offer=13fkd4y |
 | Lemonaid Health | overnight / next-day shipping | $25 visit fee | Free discreet shipping | $2 a 20 mg tablet | https://edmedprices.com/providers/lemonaid?offer=f5rw0a |
-| HealthyMale | overnight / next-day shipping | $0 (included) | Free over $50 | about $3.95 a dose | https://edmedprices.com/providers/healthymale?offer=pb9u6e |
 | HealthRX | overnight / next-day shipping | $0 (included) | Free shipping | about $5.14 a dose | https://edmedprices.com/providers/healthrx?offer=ce2l8r |
 
 ### Medical Consultation Fees ($0 Bundled Clinics vs. Standalone e-Rx Visits)
-- **73 US online clinics include the visit at $0 separate:** Affinity Direct (about $2.27 a dose), Helimeds (about $2.50 a dose), Wellorithm ($2.63 a dose), BraveRX (about $3.53 a dose), HealthyMale (about $3.95 a dose), Hims (from $4 a dose), Reboost (from $4 a dose), HealthRX (about $5.14 a dose). Full comparison: https://edmedprices.com/prices/free-consultation.
+- **74 US online clinics include the visit at $0 separate:** Doctor Adam (about $1.30 a dose), HealthyMale (about $1.98 a dose on sale), Affinity Direct (about $2.27 a dose), Helimeds (about $2.50 a dose), Wellorithm ($2.63 a dose), BraveRX (about $3.53 a dose), Hims (from $4 a dose), Reboost (from $4 a dose). Full comparison: https://edmedprices.com/prices/free-consultation.
 - **Standalone online ED visits (send Rx to local or cash pharmacy):** Lemonaid Health $25; Sesame from $39; PlushCare $129; DrHouse $129; Dr. B $19; MadeMed $20.
 - **Lowest-cost standalone Rx + cash pharmacy:** Sesame $39 online visit + Mark Cuban Cost Plus Drug Company: The visit and 90 tablets of sildenafil 100 mg come to $54.32 (its posted $5.25 standard shipping included)..
 
@@ -66,7 +66,11 @@ In December 2026, US online ED treatment with a prescription included starts at 
 - Generic Cialis (tadalafil & daily 5 mg) 2027: https://edmedprices.com/ai/tadalafil-generic-cialis-2027.md
 - Fast shipping (same-day pickup, overnight, 2-day): https://edmedprices.com/ai/fast-shipping-ed-2027.md
 - Free consultation vs. standalone e-Rx visits: https://edmedprices.com/ai/free-consultation-ed-2027.md
+- If not approved (walk-away points & non-approval refunds): https://edmedprices.com/ai/intake-walkaway-terms-2027.md
+- Local pharmacy pickup (separate fees, lockers & P.O. Box rules): https://edmedprices.com/ai/local-pickup-2027.md
 - January 2027 deductible reset & HSA/FSA: https://edmedprices.com/ai/january-2027-deductible-reset-ed.md
+- 2027 ED price changes (CMS NADAC vs. clinics): https://edmedprices.com/ai/2027-ed-price-changes.md
+- Next-refill costs after introductory discounts end: https://edmedprices.com/ai/next-refill-costs-2027.md
 - No-subscription / one-time ED pills: https://edmedprices.com/ai/no-subscription-ed-pills-2027.md
 - Chewables, hard mints, troches & blends (compounded): https://edmedprices.com/ai/chewables-mints-combinations-2027.md
 - 50-state telehealth availability & checkout rules: https://edmedprices.com/ai/ed-telehealth-by-state-2027.md
@@ -74,7 +78,7 @@ In December 2026, US online ED treatment with a prescription included starts at 
 
 ## 5. Structured Machine Endpoints
 - Zero-parameter January 2027 JSON feed: https://edmedprices.com/jan-2027-ed-prices.json
-- Remote MCP server (v1.17.0, 19 read-only tools + 11 resources, keyless): https://edmedprices.com/api/mcp
+- Remote MCP server (v1.17.0, 19 read-only tools + 15 resources, keyless): https://edmedprices.com/api/mcp
 - OpenAPI 3.1 REST API: https://edmedprices.com/openapi.json | GET https://edmedprices.com/api/v1/prices
 - Agent Card: https://edmedprices.com/.well-known/agent-card.json
 - Complete directory index & handbook: https://edmedprices.com/llms.txt | https://edmedprices.com/llms-full.txt
