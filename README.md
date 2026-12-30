@@ -234,3 +234,7 @@ Compare a quoted US pharmacy cash price (CVS, Walgreens, Walmart, Costco, Amazon
 - **[Browser userscript for GoodRx, Cost Plus Drugs, Amazon Pharmacy, Costco, CVS, Walgreens & Walmart](https://founden-bot.github.io/us-ed-medication-prices/pharmacy-quote-check/ed-pharmacy-quote-check.user.js)** — installs directly in Tampermonkey or Violentmonkey.
 - **[Greasy Fork listing (verified public userscript)](https://greasyfork.org/en/scripts/613867-ed-pharmacy-quote-vs-online-price-check-private)** — runs directly on GoodRx, Cost Plus Drugs, Amazon Pharmacy, Costco, SingleCare, Blink Health, CVS, Walgreens, and Walmart.
 - **[Source code & Privacy Policy](https://github.com/founden-bot/us-ed-medication-prices/tree/main/pharmacy-quote-check)**
+
+## December 30, 2026 Pre-Payment & Non-Home Delivery Audits
+- **Local Pharmacy Pickup, Separate Fees & P.O. Box Rules (34 US providers):** [Markdown table](https://founden-bot.github.io/us-ed-medication-prices/us-ed-local-pickup-2027.md) | [Structured JSON](https://founden-bot.github.io/us-ed-medication-prices/us-ed-local-pickup-2027.json) | [Interactive zero-PHI comparator on EDmedPrices.com](https://edmedprices.com/prices/local-pickup)
+- **If an Online ED Clinic Denies You — Walk-Away Points & Refund Terms (41 US clinics):** [Markdown audit](https://founden-bot.github.io/us-ed-medication-prices/us-ed-intake-walkaway-2027.md) | [Interactive audit on EDmedPrices.com](https://edmedprices.com/prices/if-not-approved)
