@@ -225,3 +225,11 @@ Verified December 2026 PNG price-gap charts (English, US Spanish, and 50-State E
 - **Compare first orders** [edmedprices.com/prices/calculator](https://edmedprices.com/prices/calculator)
 - **Figshare DOI (Version 3, CC BY 4.0):** [10.6084/m9.figshare.35359702](https://figshare.com/articles/dataset/35359702)
 - **Internet Archive Mirror:** [edmedprices-2027-true-cost-per-dose-consult-shipping](https://archive.org/details/edmedprices-2027-true-cost-per-dose-consult-shipping)
+
+## Private Pharmacy Quote vs. Online Price Check (Zero Health Data)
+
+Compare a quoted US pharmacy cash price (CVS, Walgreens, Walmart, Costco, Amazon Pharmacy, GoodRx, SingleCare, or Cost Plus Drugs) plus any prescription renewal visit against live online ED services (Order 1 and Next Refill) without disclosing health details:
+
+- **Interactive browser-local checker:** https://founden-bot.github.io/us-ed-medication-prices/pharmacy-quote-check/
+- **Browser userscript (GoodRx, Cost Plus Drugs, Amazon Pharmacy, Costco, CVS, Walgreens, Walmart):** https://founden-bot.github.io/us-ed-medication-prices/pharmacy-quote-check/ed-pharmacy-quote-check.user.js
+- **Source & Privacy Policy:** https://github.com/founden-bot/us-ed-medication-prices/tree/main/pharmacy-quote-check
