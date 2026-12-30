@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ED Pharmacy Quote vs. Online Price Check</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <main class="shell">
+    <header class="header">
+      <div class="brand">
+        <img src="icons/icon-48.png" width="32" height="32" alt="EDmedPrices.com" class="brand-icon">
+        <div>
+          <h1 class="title">Pharmacy Quote vs. Online ED Check</h1>
+          <p class="subtitle">Local math only &middot; No health details or quotes sent</p>
+        </div>
+      </div>
+    </header>
+
+    <section class="card" aria-label="Pharmacy quote inputs">
+      <div class="field-grid">
+        <label class="field">
+          <span class="label">Medication</span>
+          <select id="med" class="control">
+            <option value="sildenafil">Sildenafil (generic Viagra)</option>
+            <option value="tadalafil">Tadalafil as needed (generic Cialis)</option>
+            <option value="daily-tadalafil">Daily tadalafil (generic Cialis)</option>
+            <option value="vardenafil">Vardenafil (generic Levitra)</option>
+            <option value="avanafil">Avanafil (generic Stendra)</option>
+          </select>
+        </label>
+
+        <label class="field">
+          <span class="label">Strength</span>
+          <select id="strength" class="control"></select>
+        </label>
+
+        <label class="field">
+          <span class="label">Your pharmacy quote ($)</span>
+          <input id="quoteUsd" class="control mono" type="number" min="0" step="0.01" value="32.00" inputmode="decimal">
+        </label>
+
+        <label class="field">
+          <span class="label">Tablets in quote</span>
+          <input id="doses" class="control mono" type="number" min="1" max="360" step="1" value="30" inputmode="numeric">
+        </label>
+      </div>
+
+      <div class="presets" role="group" aria-label="Sample pharmacy quotes">
+        <span class="preset-label">Quick quote:</span>
+        <button type="button" class="chip" data-quote="28" data-doses="30">$28 / 30</button>
+        <button type="button" class="chip" data-quote="45" data-doses="30">$45 / 30</button>
+        <button type="button" class="chip" data-quote="15" data-doses="90">$15 / 90</button>
+        <button type="button" class="chip" data-quote="18" data-doses="10">$18 / 10</button>
+      </div>
+
+      <div class="field-grid compact">
+        <label class="field">
+          <span class="label">Prescription renewal needed?</span>
+          <select id="visitMode" class="control">
+            <option value="0">No ($0 &mdash; active refills on file)</option>
+            <option value="36">Yes (+$36 online refill visit)</option>
+            <option value="39">Yes (+$39 new online Rx visit)</option>
+            <option value="custom">Custom visit fee ($)</option>
+          </select>
+        </label>
+
+        <label class="field" id="customVisitWrap" hidden>
+          <span class="label">Custom visit fee ($)</span>
+          <input id="customVisitUsd" class="control mono" type="number" min="0" step="1" value="39" inputmode="decimal">
+        </label>
+
+        <label class="field">
+          <span class="label">Compare view</span>
+          <select id="viewMode" class="control">
+            <option value="next-refill">Next refill (after promos)</option>
+            <option value="all-in">First order (all-in)</option>
+          </select>
+        </label>
+      </div>
+
+      <div class="options-row">
+        <label class="check-label">
+          <input id="fdaOnly" type="checkbox" checked>
+          <span>FDA-approved generics only</span>
+        </label>
+
+        <label class="state-inline">
+          <span class="label">State</span>
+          <select id="usState" class="control small">
+            <option value="">All US</option>
+          </select>
+        </label>
+      </div>
+    </section>
+
+    <section id="verdictCard" class="card verdict" aria-live="polite">
+      <div class="verdict-head">
+        <span class="verdict-eyebrow">Relevant total verdict</span>
+        <span id="checkedStamp" class="stamp">Loading live prices&hellip;</span>
+      </div>
+      <p id="verdictSummary" class="verdict-summary">Fetching live public US cash prices from EDmedPrices.com&hellip;</p>
+      <div class="totals-row">
+        <div class="metric">
+          <span class="metric-label">Your pharmacy total</span>
+          <strong id="pharmacyTotalVal" class="metric-val mono">&mdash;</strong>
+          <span id="pharmacyPerDoseVal" class="metric-sub mono">&mdash;</span>
+        </div>
+        <div class="metric">
+          <span class="metric-label">Lowest online service (Rx incl.)</span>
+          <strong id="clinicTotalVal" class="metric-val mono">&mdash;</strong>
+          <span id="clinicPerDoseVal" class="metric-sub mono">&mdash;</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="card" aria-label="Live online services and mail-order pharmacies">
+      <div class="section-head">
+        <h2 class="section-title">Online services (Rx included)</h2>
+        <span id="clinicCount" class="count-tag"></span>
+      </div>
+      <div id="clinicList" class="offer-list"></div>
+
+      <div class="section-head spaced">
+        <h2 class="section-title">Cash mail-order pharmacies (Rx required)</h2>
+        <span id="pharmacyCount" class="count-tag"></span>
+      </div>
+      <div id="pharmacyList" class="offer-list"></div>
+    </section>
+
+    <footer class="footer">
+      <div class="cta-row">
+        <a id="fullCompareLink" class="btn primary" href="https://edmedprices.com/prices/calculator?view=next-refill&channel=all&utm_source=firefox_addon&utm_medium=extension" target="_blank" rel="noopener noreferrer">Open full comparison</a>
+        <a id="refillsLink" class="btn secondary" href="https://edmedprices.com/prices/refills?utm_source=firefox_addon&utm_medium=extension" target="_blank" rel="noopener noreferrer">Refill &amp; transfer fees</a>
+      </div>
+      <p class="disclosure">Some of the links on EDmedPrices.com are from our partners. We might earn a commission if you click one.</p>
+    </footer>
+  </main>
+  <script src="popup.js"></script>
+</body>
+</html>
