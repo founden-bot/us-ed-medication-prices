@@ -1,6 +1,6 @@
 # US ED prices by dose and first pack
 
-EDmedPrices.com · Latest price check 2026-12-29 · CC BY 4.0
+EDmedPrices.com · Latest price check 2026-12-30 · CC BY 4.0
 
 The first pack may cover several months. Totals include known fees. Unpublished fees may add to the bill.
 
@@ -60,12 +60,12 @@ FDA-approved generic · $1.99 per dose. **First pack total unknown.** Visit fee:
 FDA-approved generic · from $2 per dose. **First pack total unknown.** Visit fee: $0 (included). Shipping: Free shipping. Checked 2026-12-22.
 
 [Affinity Direct · Sildenafil 100 mg, generic Viagra (60 tablets, auto-refill)](https://edmedprices.com/providers/affinity-direct?offer=p8acc&utm_source=github&utm_medium=dataset&utm_campaign=first-packs)  
-FDA-approved generic · $136 every 6 months for 60 doses · about $2.27 a dose. **$136.00 for the first 60 doses.** Visit fee: $0 (included). Shipping: Free discreet shipping. Checked 2026-12-17.
+FDA-approved generic · $136 every 6 months for 60 doses · about $2.27 a dose. **$136.00 for the first 60 doses.** Visit fee: $0 (included). Shipping: Free discreet shipping. Checked 2026-12-30.
 
 ### Pharmacies with your prescription
 
 [Mark Cuban Cost Plus Drug Company · Sildenafil Citrate (Generic for Viagra) 25mg](https://edmedprices.com/providers/cost-plus-drugs?offer=girs3a&utm_source=github&utm_medium=dataset&utm_campaign=first-packs)  
-FDA-approved generic · $7.52 for 90 · about $0.14 a dose with delivery. **$12.77 for the first 90 doses.** Shipping: $5.25 standard shipping. Checked 2026-12-24.
+FDA-approved generic · $7.52 for 90 · about $0.14 a dose with delivery. **$12.77 for the first 90 doses.** Shipping: $5.25 standard shipping. Checked 2026-12-30.
 
 [Pill Pals · Sildenafil 100 mg tablets, generic Viagra (60 count)](https://edmedprices.com/providers/pill-pals?offer=5nv6hz&utm_source=github&utm_medium=dataset&utm_campaign=first-packs)  
 FDA-approved generic · $13.98 for 60 · about $0.23 a dose. **$13.98 for the first 60 doses.** Shipping: Free where available. Checked 2026-12-27.
@@ -122,7 +122,7 @@ Compounded · $2.19 per dose. **First pack total unknown.** Visit fee: $0 (inclu
 Compounded · $199 for 90 · about $2.21 a dose. **$199.00 for the first 90 doses.** Visit fee: $0 (included). Shipping: Not stated. Checked 2026-12-27.
 
 [Affinity Direct · Tadalafil 20 mg, generic Cialis (60 tablets, auto-refill)](https://edmedprices.com/providers/affinity-direct?offer=1v9rh0x&utm_source=github&utm_medium=dataset&utm_campaign=first-packs)  
-FDA-approved generic · $136 every 6 months for 60 doses · about $2.27 a dose. **$136.00 for the first 60 doses.** Visit fee: $0 (included). Shipping: Free discreet shipping. Checked 2026-12-17.
+FDA-approved generic · $136 every 6 months for 60 doses · about $2.27 a dose. **$136.00 for the first 60 doses.** Visit fee: $0 (included). Shipping: Free discreet shipping. Checked 2026-12-30.
 
 [Green Cap Health · Tadalafil (generic Cialis)](https://edmedprices.com/providers/green-cap-health?offer=1dnuob2&utm_source=github&utm_medium=dataset&utm_campaign=first-packs)  
 FDA-approved generic · $34.99/mo for 15 doses · about $2.33 a dose. **$34.99 for the first 15 doses.** Visit fee: $0 (included). Shipping: Free discreet shipping. Checked 2026-12-27.
@@ -151,7 +151,7 @@ Compounded · $2.75 per dose · $2.75 a dose. **First pack total unknown.** Visi
 ### Pharmacies with your prescription
 
 [Mark Cuban Cost Plus Drug Company · Tadalafil (Generic for Cialis) 20mg](https://edmedprices.com/providers/cost-plus-drugs?offer=1bgebnp&utm_source=github&utm_medium=dataset&utm_campaign=first-packs)  
-FDA-approved generic · $10.07 for 90 · about $0.17 a dose with delivery. **$15.32 for the first 90 doses.** Shipping: $5.25 standard shipping. Checked 2026-12-24.
+FDA-approved generic · $10.07 for 90 · about $0.17 a dose with delivery. **$15.32 for the first 90 doses.** Shipping: $5.25 standard shipping. Checked 2026-12-30.
 
 [Pill Pals · Tadalafil 10 mg tablets, generic Cialis (90 count)](https://edmedprices.com/providers/pill-pals?offer=7hwdq5&utm_source=github&utm_medium=dataset&utm_campaign=first-packs)  
 FDA-approved generic · $20.97 for 90 · about $0.23 a dose. **$20.97 for the first 90 doses.** Shipping: Free where available. Checked 2026-12-27.
@@ -174,8 +174,11 @@ FDA-approved generic · $120 for 10 · about $12 a dose. **$120.00 for the first
 
 ### Clinics with prescription review
 
+[RespondWell · RWell Daily Tadalafil 5 mg (1-year plan)](https://edmedprices.com/providers/respondwell?offer=120pjo7&utm_source=github&utm_medium=dataset&utm_campaign=first-packs)  
+FDA-approved generic · $270 every 12 months for 360 doses · $22.50 a month. **$270.00 for the first 360 doses.** Visit fee: $0 (included). Shipping: Free shipping. Checked 2026-12-30.
+
 [Affinity Direct · Tadalafil 5 mg daily, generic Cialis (180-day auto-refill)](https://edmedprices.com/providers/affinity-direct?offer=ld29lg&utm_source=github&utm_medium=dataset&utm_campaign=first-packs)  
-FDA-approved generic · $136 every 6 months for 180 doses · $22.67 a month. **$136.00 for the first 180 doses.** Visit fee: $0 (included). Shipping: Free discreet shipping. Checked 2026-12-17.
+FDA-approved generic · $136 every 6 months for 180 doses · $22.67 a month. **$136.00 for the first 180 doses.** Visit fee: $0 (included). Shipping: Free discreet shipping. Checked 2026-12-30.
 
 [PrideRX · Daily tadalafil (generic Cialis)](https://edmedprices.com/providers/priderx?offer=5w2jkf&utm_source=github&utm_medium=dataset&utm_campaign=first-packs)  
 FDA-approved generic · $69 every 3 months for 90 doses · $23 a month. **$69.00 for the first 90 doses.** Visit fee: $0 (included). Shipping: Free shipping. Checked 2026-12-27.
@@ -225,13 +228,10 @@ Compounded · $57/mo for 30 doses · $57 a month. **$57.00 for the first 30 dose
 [US Quick Health · Daily tadalafil (generic Cialis)](https://edmedprices.com/providers/us-quick-health?offer=tuxcxn&utm_source=github&utm_medium=dataset&utm_campaign=first-packs)  
 FDA-approved generic · $57/mo for 30 doses · $57 a month. **$57.00 for the first 30 doses.** Visit fee: $0 (included). Shipping: Free discreet shipping. Checked 2026-12-28.
 
-[Ecka Health · Daily tadalafil 5 mg](https://edmedprices.com/providers/ecka-health?offer=mim49f&utm_source=github&utm_medium=dataset&utm_campaign=first-packs)  
-FDA-approved generic · $59/mo. **First pack total unknown.** Visit fee: $0 (included). Shipping: Not stated. Checked 2026-12-27.
-
 ### Pharmacies with your prescription
 
 [Mark Cuban Cost Plus Drug Company · Tadalafil (Generic for Cialis) 2.5mg](https://edmedprices.com/providers/cost-plus-drugs?offer=1ic9wyw&utm_source=github&utm_medium=dataset&utm_campaign=first-packs)  
-FDA-approved generic · $7.48 for 90 · $4.24 per 30 days (estimate) with delivery. **$12.73 for the first 90 doses.** Shipping: $5.25 standard shipping. Checked 2026-12-24.
+FDA-approved generic · $7.48 for 90 · $4.24 per 30 days (estimate) with delivery. **$12.73 for the first 90 doses.** Shipping: $5.25 standard shipping. Checked 2026-12-30.
 
 [Amazon Pharmacy · Tadalafil 2.5 mg (generic), 30 tablets](https://edmedprices.com/providers/amazon-pharmacy?offer=ymhs8b&utm_source=github&utm_medium=dataset&utm_campaign=first-packs)  
 FDA-approved generic · $13.40 for 30 with Prime · $13.40 per 30 days (estimate) with Prime. **$13.40 for the first 30 doses.** Shipping: Free shipping. Checked 2026-12-23.

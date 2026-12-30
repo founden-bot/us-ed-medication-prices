@@ -7,9 +7,9 @@
   "markdown_brief": "https://edmedprices.com/data/ed-per-dose-2027.md",
   "json_brief": "https://edmedprices.com/data/ed-per-dose-2027.json",
   "disclosure": "Some of the links are from our partners. We might earn a commission if you click one.",
-  "latest_verified_on": "2026-12-29",
-  "total_sellers_tracked": 186,
-  "total_offers_tracked": 943,
+  "latest_verified_on": "2026-12-30",
+  "total_sellers_tracked": 185,
+  "total_offers_tracked": 961,
   "reader_codes_summary": null,
   "categories": [
     {
@@ -490,7 +490,7 @@
           "reader_code": null,
           "reader_code_note": null,
           "source_read": "Affinity Direct's site",
-          "verified_on": "2026-12-17"
+          "verified_on": "2026-12-30"
         }
       ],
       "pharmacies": [
@@ -518,7 +518,7 @@
           "reader_code": null,
           "reader_code_note": null,
           "source_read": "Cost Plus Drugs' site",
-          "verified_on": "2026-12-24"
+          "verified_on": "2026-12-30"
         },
         {
           "seller": "Pill Pals",
@@ -974,7 +974,7 @@
           "reader_code": null,
           "reader_code_note": null,
           "source_read": "Affinity Direct's site",
-          "verified_on": "2026-12-17"
+          "verified_on": "2026-12-30"
         },
         {
           "seller": "Green Cap Health",
@@ -1210,7 +1210,7 @@
           "reader_code": null,
           "reader_code_note": null,
           "source_read": "Cost Plus Drugs' site",
-          "verified_on": "2026-12-24"
+          "verified_on": "2026-12-30"
         },
         {
           "seller": "Pill Pals",
@@ -1349,13 +1349,39 @@
       "label": "Daily Generic Cialis (Tadalafil 2.5 mg / 5 mg daily)",
       "unit": "per month",
       "page": "https://edmedprices.com/prices/daily-tadalafil",
-      "lowest_clinic_usd": 22.67,
-      "lowest_clinic_seller": "Affinity Direct",
+      "lowest_clinic_usd": 22.5,
+      "lowest_clinic_seller": "RespondWell",
       "lowest_pharmacy_usd": 4.24,
       "lowest_pharmacy_seller": "Mark Cuban Cost Plus Drug Company",
       "visit_plus_pharmacy_summary": "Sesame $39 online ED visit + Mark Cuban Cost Plus Drug Company: The visit and 90 tablets of daily tadalafil 5 mg come to $52.15 (its posted $5.25 standard shipping included).",
-      "seller_count": 53,
+      "seller_count": 54,
       "clinics": [
+        {
+          "seller": "RespondWell",
+          "seller_slug": "respondwell",
+          "seller_page": "https://edmedprices.com/providers/respondwell?offer=120pjo7",
+          "product": "RWell Daily Tadalafil 5 mg (1-year plan)",
+          "strength": "5 mg",
+          "form": "tablet",
+          "kind": "FDA-approved generic",
+          "fda_approved": true,
+          "prescription_included": true,
+          "compared_cost_usd": 22.5,
+          "compared_cost_label": "$22.50 a month",
+          "quoted_price": "$270 every 12 months for 360 doses",
+          "visit_fee": "$0 (included)",
+          "visit_fee_usd": 0,
+          "shipping_fee": "Free shipping",
+          "shipping_fee_usd": 0,
+          "true_first_order_total_usd": 270,
+          "first_order_doses": 360,
+          "true_first_order_per_unit_usd": 22.5,
+          "hsa_fsa": "Accepts HSA/FSA card",
+          "reader_code": null,
+          "reader_code_note": null,
+          "source_read": "RespondWell's site",
+          "verified_on": "2026-12-30"
+        },
         {
           "seller": "Affinity Direct",
           "seller_slug": "affinity-direct",
@@ -1380,7 +1406,7 @@
           "reader_code": null,
           "reader_code_note": null,
           "source_read": "Affinity Direct's site",
-          "verified_on": "2026-12-17"
+          "verified_on": "2026-12-30"
         },
         {
           "seller": "PrideRX",
@@ -1797,32 +1823,6 @@
           "reader_code_note": null,
           "source_read": "US Quick Health's site",
           "verified_on": "2026-12-28"
-        },
-        {
-          "seller": "Ecka Health",
-          "seller_slug": "ecka-health",
-          "seller_page": "https://edmedprices.com/providers/ecka-health?offer=mim49f",
-          "product": "Daily tadalafil 5 mg",
-          "strength": "5mg",
-          "form": "tablet",
-          "kind": "FDA-approved generic",
-          "fda_approved": true,
-          "prescription_included": true,
-          "compared_cost_usd": 59,
-          "compared_cost_label": "$59 a month",
-          "quoted_price": "$59/mo",
-          "visit_fee": "$0 (included)",
-          "visit_fee_usd": 0,
-          "shipping_fee": "Not stated",
-          "shipping_fee_usd": null,
-          "true_first_order_total_usd": null,
-          "first_order_doses": null,
-          "true_first_order_per_unit_usd": null,
-          "hsa_fsa": "Not stated",
-          "reader_code": null,
-          "reader_code_note": null,
-          "source_read": "Ecka Health's site",
-          "verified_on": "2026-12-27"
         }
       ],
       "pharmacies": [
@@ -1850,7 +1850,7 @@
           "reader_code": null,
           "reader_code_note": null,
           "source_read": "Cost Plus Drugs' site",
-          "verified_on": "2026-12-24"
+          "verified_on": "2026-12-30"
         },
         {
           "seller": "Amazon Pharmacy",
