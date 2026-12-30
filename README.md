@@ -232,4 +232,5 @@ Compare a quoted US pharmacy cash price (CVS, Walgreens, Walmart, Costco, Amazon
 
 - **[Interactive browser-local pharmacy quote checker](https://founden-bot.github.io/us-ed-medication-prices/pharmacy-quote-check/)** — compare your pharmacy quote and renewal visit locally against live EDmedPrices.com online clinic and mail-order totals.
 - **[Browser userscript for GoodRx, Cost Plus Drugs, Amazon Pharmacy, Costco, CVS, Walgreens & Walmart](https://founden-bot.github.io/us-ed-medication-prices/pharmacy-quote-check/ed-pharmacy-quote-check.user.js)** — installs directly in Tampermonkey or Violentmonkey.
+- **[Greasy Fork listing (verified public userscript)](https://greasyfork.org/en/scripts/613867-ed-pharmacy-quote-vs-online-price-check-private)** — runs directly on GoodRx, Cost Plus Drugs, Amazon Pharmacy, Costco, SingleCare, Blink Health, CVS, Walgreens, and Walmart.
 - **[Source code & Privacy Policy](https://github.com/founden-bot/us-ed-medication-prices/tree/main/pharmacy-quote-check)**
