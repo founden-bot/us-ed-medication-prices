@@ -1,0 +1,37 @@
+{
+  "manifest_version": 3,
+  "name": "ED Pharmacy Quote vs. Online Price Check",
+  "short_name": "ED Price Check",
+  "version": "1.0.0",
+  "description": "Privately compare a quoted pharmacy cash price (plus any refill visit) against live US online ED services and mail-order pharmacies. Collects zero health or personal data.",
+  "homepage_url": "https://edmedprices.com/prices/refills?utm_source=firefox_addon&utm_medium=extension",
+  "icons": {
+    "48": "icons/icon-48.png",
+    "96": "icons/icon-96.png",
+    "128": "icons/icon-128.png"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Compare pharmacy quote vs. online ED prices",
+    "default_icon": {
+      "48": "icons/icon-48.png",
+      "96": "icons/icon-96.png",
+      "128": "icons/icon-128.png"
+    }
+  },
+  "permissions": [],
+  "host_permissions": [
+    "https://edmedprices.com/*"
+  ],
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "pharmacy-quote-check@edmedprices.com",
+      "strict_min_version": "140.0",
+      "data_collection_permissions": {
+        "required": [
+          "none"
+        ]
+      }
+    }
+  }
+}
