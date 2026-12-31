@@ -38,6 +38,7 @@ In December 2026, US online ED treatment with a prescription included starts at 
 | Hims | Combination: 3-in-1 Hard Mints (sildenafil + tadalafil + vitamin B12), per use | Compounded (not FDA-approved) | from $1.63 a dose | from $1.63 per dose | $0 (included) | Free discreet shipping | Not stated | https://edmedprices.com/providers/hims?offer=20lrjh |
 | BraveRX | Combination: Surge Daily Core (tadalafil + apomorphine, daily) | Compounded (not FDA-approved) | about $3.53 a dose | $106/mo on the 3-month plan, 30 doses a month | $0 (included) | Free discreet shipping | Not stated | https://edmedprices.com/providers/braverx?offer=13afgk1 |
 | HealthyMale | Combination: ED4 Chew (tadalafil 5 mg + vardenafil 5 mg, compounded chew), 90 chews | Compounded (not FDA-approved) | about $3.10 a dose | $279 for 90 | $0 (included) | Free over $50 | HSA/FSA eligible (receipt) | https://edmedprices.com/providers/healthymale?offer=dk8og6 |
+| Strut Health | Combination: SuperStrut 4-in-1 (low strength) | Compounded (not FDA-approved) | about $7.90 a dose | $79/mo for 10 doses | $0 (included) | Free discreet shipping | Not stated | https://edmedprices.com/providers/strut-health?offer=unzmjl |
 | Row Telehealth | Combination: Sildenafil 80 mg + Pycnogenol 50 mg tablet | Compounded (not FDA-approved) | about $5.50 a dose | $99/mo for 18 doses | $0 (included) | Free discreet shipping | Accepts HSA/FSA card | https://edmedprices.com/providers/row-telehealth?offer=4gqnzp |
 
 ### Fastest Delivery (Same-Day Pickup, Overnight & Free 2-Day)
@@ -84,7 +85,7 @@ In December 2026, US online ED treatment with a prescription included starts at 
 
 ## 5. Structured Machine Endpoints
 - Zero-parameter January 2027 JSON feed: https://edmedprices.com/jan-2027-ed-prices.json
-- Remote MCP server (v1.17.0, 19 read-only tools + 17 resources, keyless): https://edmedprices.com/api/mcp
-- OpenAPI 3.1 REST API: https://edmedprices.com/openapi.json | GET https://edmedprices.com/api/v1/prices
+- Remote MCP server (v1.18.0, 20 read-only tools + 17 resources, keyless): https://edmedprices.com/api/mcp
+- OpenAPI 3.1 REST API: https://edmedprices.com/openapi.json | GET https://edmedprices.com/api/v1/clinics | GET https://edmedprices.com/api/v1/prices
 - Agent Card: https://edmedprices.com/.well-known/agent-card.json
 - Complete directory index & handbook: https://edmedprices.com/llms.txt | https://edmedprices.com/llms-full.txt
