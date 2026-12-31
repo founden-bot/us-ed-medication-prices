@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ED Telehealth Clinic Switch &amp; Zero-Gap Renewal Calculator | EDmedPrices.com</title>
+  <meta name="description" content="Compare your current BlueChew, Hims, Ro, Rex MD, Friday Plans, or RocketRX renewal bill against lower-cost $0-consult US ED clinics and calculate your exact zero-gap cancellation timeline. Runs 100% locally in your browser with zero health data sent.">
+  <link rel="icon" type="image/svg+xml" href="./icon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=IBM+Plex+Mono:wght@500;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+<div class="wrap">
+  <header class="topbar">
+    <a class="brand" href="https://edmedprices.com/?utm_source=github_pages&amp;utm_medium=switch_tool&amp;utm_campaign=telehealth-clinic-switch-jan2027">
+      <img src="./icon.svg" width="32" height="32" alt="EDmedPrices.com">
+      <span>EDmedPrices.com</span>
+    </a>
+    <span class="badge">Zero PHI &middot; Runs Locally &middot; Verified Dec 31, 2026</span>
+  </header>
+
+  <main>
+    <h1>Switch ED Telehealth Clinics Without a Treatment Gap or Duplicate Consult Fees</h1>
+    <p class="lead">Already paying BlueChew, Hims, Ro, Rex MD, Friday Plans, GoodRx Care, or another subscription clinic? Enter your renewal bill and remaining supply below to see lower-cost $0-consult US clinics and your exact cancel-without-double-billing dates.</p>
+
+    <section class="card" aria-label="Current clinic inputs">
+      <h2>1. Your current subscription &amp; supply</h2>
+      <div class="grid">
+        <div>
+          <label for="incumbent">Current ED clinic</label>
+          <select id="incumbent">
+            <option value="bluechew">BlueChew</option>
+            <option value="hims">Hims</option>
+            <option value="ro">Ro (Roman)</option>
+            <option value="rexmd">Rex MD</option>
+            <option value="friday-plans">Friday Plans</option>
+            <option value="rocketrx">RocketRX</option>
+            <option value="goodrx-care">GoodRx Care</option>
+            <option value="lemonaid">Lemonaid Health</option>
+            <option value="strut-health">Strut Health</option>
+            <option value="rugiet">Rugiet</option>
+            <option value="custom">Other online clinic</option>
+          </select>
+        </div>
+        <div>
+          <label for="med">Medication schedule</label>
+          <select id="med">
+            <option value="sildenafil">Sildenafil (as needed)</option>
+            <option value="tadalafil">Tadalafil (as needed)</option>
+            <option value="daily-tadalafil">Daily Tadalafil 5 mg</option>
+            <option value="combination">Compounded Chew / Combo</option>
+          </select>
+        </div>
+        <div>
+          <label for="monthlyBill">Current monthly renewal ($)</label>
+          <input id="monthlyBill" type="number" min="10" max="500" step="1" value="65">
+        </div>
+        <div>
+          <label for="dosesPerMonth">Doses per month</label>
+          <input id="dosesPerMonth" type="number" min="1" max="31" step="1" value="8">
+        </div>
+        <div>
+          <label for="daysLeft">Days until next renewal charge</label>
+          <input id="daysLeft" type="number" min="2" max="90" step="1" value="12">
+        </div>
+        <div>
+          <label for="state">Your US state</label>
+          <select id="state"></select>
+        </div>
+      </div>
+      <div id="stateNotice" class="notice" style="display:none;"></div>
+      <div id="cancelQuoteBox" class="quote"></div>
+    </section>
+
+    <section class="card" aria-label="Savings summary and zero-gap calendar">
+      <h2>2. Your zero-gap switch timeline &amp; projected savings</h2>
+      <div class="kpis">
+        <div class="kpi">
+          <div class="kpi-label">Your current renewal rate</div>
+          <div class="kpi-val" id="kpiCurrent">$8.13/dose</div>
+          <div class="kpi-sub" id="kpiCurrentYr">$780/year</div>
+        </div>
+        <div class="kpi">
+          <div class="kpi-label">Lowest verified $0-consult switch</div>
+          <div class="kpi-val accent" id="kpiBest">$2.27/dose</div>
+          <div class="kpi-sub" id="kpiBestName">Affinity Direct (FDA generic)</div>
+        </div>
+        <div class="kpi">
+          <div class="kpi-label">Estimated 12-month savings</div>
+          <div class="kpi-val accent" id="kpiSave">$562/yr</div>
+          <div class="kpi-sub" id="kpiConsult">$0 consult fee &middot; No routine labs</div>
+        </div>
+      </div>
+
+      <div class="timeline" id="timeline"></div>
+      <div class="actions" id="incumbentLinks"></div>
+    </section>
+
+    <section class="card" aria-label="Lower-cost verified clinics">
+      <h2>3. Verified $0-consult switch clinics (no routine lab charges)</h2>
+      <p style="font-size:13.5px;color:#4B5563;margin:0 0 14px;" id="liveStatus">Loading live verified prices from EDmedPrices.com...</p>
+      <div class="offer-list" id="offerList"></div>
+    </section>
+
+    <section class="card" aria-label="Visual comparison and downloads">
+      <h2>January 2027 Renewal vs. Switch Cost Audit</h2>
+      <p style="font-size:13.5px;color:#4B5563;margin:0 0 14px;">Standard oral ED prescriptions (sildenafil, tadalafil, vardenafil) use a medical intake questionnaire and blood pressure reading rather than paid bloodwork panels, so switching between US clinics does not trigger duplicate lab charges.</p>
+      <img class="chart-img" src="./ed-telehealth-switch-savings-jan-2027.png" width="1400" height="1410" alt="Switching US Online ED Clinics in January 2027: Verified Per-Dose and Daily Costs chart">
+      <div class="actions">
+        <a class="btn" href="https://edmedprices.com/prices/free-consultation?utm_source=github_pages&amp;utm_medium=switch_tool&amp;utm_campaign=telehealth-clinic-switch-jan2027">Compare all $0-consult ED clinics</a>
+        <a class="btn-sec" href="./EDmedPrices-Telehealth-Clinic-Switch-Zero-Gap-Guide-Jan-2027.pdf">Download 2-page PDF playbook</a>
+        <a class="btn-sec" href="./ed-telehealth-switch-check.user.js">Install browser userscript (.user.js)</a>
+        <a class="btn-sec" href="./us-ed-telehealth-switch-2027.csv">Download CSV dataset</a>
+        <a class="btn-sec" href="./PRIVACY.md">Privacy guarantee</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p style="margin:0 0 6px;"><strong>How privacy works:</strong> All renewal math and calendar dates run strictly in your browser. Your current clinic, bill, state, and dates never leave your device. Live public price checks send only the generic medication name to edmedprices.com/api/v1/prices.</p>
+    <p style="margin:0 0 6px;">Prescription required. A licensed U.S. clinician decides whether treatment is appropriate. Compounded medications are not FDA-approved.</p>
+    <p style="margin:0;">Some of the links are from our partners. We might earn a commission if you click one.</p>
+  </footer>
+</div>
+<script src="./app.js"></script>
+</body>
+</html>
