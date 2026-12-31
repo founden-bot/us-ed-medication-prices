@@ -238,3 +238,11 @@ Compare a quoted US pharmacy cash price (CVS, Walgreens, Walmart, Costco, Amazon
 ## December 30, 2026 Pre-Payment & Non-Home Delivery Audits
 - **Local Pharmacy Pickup, Separate Fees & P.O. Box Rules (34 US providers):** [Markdown table](https://founden-bot.github.io/us-ed-medication-prices/us-ed-local-pickup-2027.md) | [Structured JSON](https://founden-bot.github.io/us-ed-medication-prices/us-ed-local-pickup-2027.json) | [Interactive zero-PHI comparator on EDmedPrices.com](https://edmedprices.com/prices/local-pickup)
 - **If an Online ED Clinic Denies You — Walk-Away Points & Refund Terms (41 US clinics):** [Markdown audit](https://founden-bot.github.io/us-ed-medication-prices/us-ed-intake-walkaway-2027.md) | [Interactive audit on EDmedPrices.com](https://edmedprices.com/prices/if-not-approved)
+
+
+### January 2027 ED Telehealth Clinic Switch & Zero-Gap Renewal Calculator
+- **Interactive Calculator (100% browser-local, zero PHI):** https://founden-bot.github.io/us-ed-medication-prices/telehealth-switch-check/
+- **Full Audit & Cancellation Cutoffs (Markdown):** [us-ed-telehealth-switch-zero-gap-2027.md](./us-ed-telehealth-switch-zero-gap-2027.md)
+- **2-Page Switch Playbook (PDF):** [EDmedPrices-Telehealth-Clinic-Switch-Zero-Gap-Guide-Jan-2027.pdf](./telehealth-switch-check/EDmedPrices-Telehealth-Clinic-Switch-Zero-Gap-Guide-Jan-2027.pdf)
+- **Zero-PHI Browser Userscript (.user.js):** [ed-telehealth-switch-check.user.js](./telehealth-switch-check/ed-telehealth-switch-check.user.js)
+- **Zenodo DOI (`10.5281/zenodo.25821058`):** https://zenodo.org/records/25821058
