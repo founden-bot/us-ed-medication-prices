@@ -1,0 +1,87 @@
+{
+  "title": "Verified US One-Time (No Auto-Renewal) ED Clinic Offers \u2014 2027",
+  "verified_on": "2026-12-31",
+  "source": "EDmedPrices.com",
+  "license": "CC BY 4.0",
+  "disclosure": "Some of the links are from our partners. We might earn a commission if you click one.",
+  "comparison_url": "https://edmedprices.com/prices/no-subscription?utm_source=github-pages&utm_medium=open-data&utm_campaign=single-order-no-autorenew",
+  "api_url": "https://edmedprices.com/api/v1/prices?medication=sildenafil&prescription_included=true&one_time_only=true",
+  "verified_one_time_clinics": [
+    {
+      "clinic": "HealthyMale",
+      "product": "Sildenafil 25 mg tablets, generic Viagra (20 tablets)",
+      "fda_approved": true,
+      "cash_price_usd": 39.5,
+      "regular_price_usd": 79.0,
+      "doses": 20,
+      "checkout_step": "Every order is one-time: no automatic shipments or subscription to turn off.",
+      "verified_quote": "Order the ED treatment you want, when you need it. No automatic shipments, no surprise charges",
+      "offer_url": "https://edmedprices.com/providers/healthymale?offer=13fkd4y&utm_source=github-pages&utm_medium=open-data&utm_campaign=single-order-no-autorenew"
+    },
+    {
+      "clinic": "Affinity Direct",
+      "product": "Sildenafil 100 mg, generic Viagra (10 tablets, one-time)",
+      "fda_approved": true,
+      "cash_price_usd": 50.0,
+      "doses": 10,
+      "checkout_step": "Choose One-Time at checkout: charged once, never renews (auto-refill is optional).",
+      "offer_url": "https://edmedprices.com/providers/affinity-direct?offer=anjrqg&utm_source=github-pages&utm_medium=open-data&utm_campaign=single-order-no-autorenew"
+    },
+    {
+      "clinic": "Affinity Direct",
+      "product": "Tadalafil 20 mg, generic Cialis (10 tablets, one-time)",
+      "fda_approved": true,
+      "cash_price_usd": 50.0,
+      "doses": 10,
+      "checkout_step": "Choose One-Time at checkout: charged once, never renews (auto-refill is optional).",
+      "offer_url": "https://edmedprices.com/providers/affinity-direct?offer=1rw9stn&utm_source=github-pages&utm_medium=open-data&utm_campaign=single-order-no-autorenew"
+    },
+    {
+      "clinic": "Affinity Direct",
+      "product": "Daily Tadalafil 5 mg, generic Cialis (30 tablets, one-time)",
+      "fda_approved": true,
+      "cash_price_usd": 50.0,
+      "doses": 30,
+      "checkout_step": "Choose One-Time at checkout: charged once, never renews (auto-refill is optional).",
+      "offer_url": "https://edmedprices.com/providers/affinity-direct?offer=1mw9qzp&utm_source=github-pages&utm_medium=open-data&utm_campaign=single-order-no-autorenew"
+    },
+    {
+      "clinic": "HealthRX",
+      "product": "3-Month One-Time Supply (Sildenafil 50/100 mg or Tadalafil 10/20 mg)",
+      "fda_approved": true,
+      "cash_price_usd": 132.0,
+      "doses": 18,
+      "checkout_step": "Switch from Subscribe & Save to One-Time Purchase before checkout ('No Automatic Renewal').",
+      "verified_quote": "How Would You Like To Pay? Subscribe & Save One-Time Purchase ... $132 billed once. No automatic renewal.",
+      "offer_url": "https://edmedprices.com/prices/no-subscription?utm_source=github-pages&utm_medium=open-data&utm_campaign=single-order-no-autorenew#one-time-checkout-toggle"
+    },
+    {
+      "clinic": "Reboost",
+      "product": "Generic Sildenafil or Tadalafil (Buy Once option)",
+      "fda_approved": true,
+      "one_time_rx_fee_usd": 35.0,
+      "checkout_step": "Choose Buy once at checkout: one-time orders add a $35 prescription fee (waived on subscriptions) and do not auto-renew.",
+      "offer_url": "https://edmedprices.com/prices/no-subscription?utm_source=github-pages&utm_medium=open-data&utm_campaign=single-order-no-autorenew#one-time-checkout-toggle"
+    },
+    {
+      "clinic": "ElitePhysiq MD",
+      "product": "Tadalafil 10 mg, generic Cialis (20 tablets, one-time)",
+      "fda_approved": true,
+      "cash_price_usd": 225.0,
+      "exam_fee_usd": 49.0,
+      "shipping_usd": 30.0,
+      "total_usd": 304.0,
+      "doses": 20,
+      "checkout_step": "Choose One-Time Purchase at checkout: adds $49 required telehealth exam + $30 shipping each order.",
+      "offer_url": "https://edmedprices.com/providers/elitephysiqmd?offer=2z7c1h&utm_source=github-pages&utm_medium=open-data&utm_campaign=single-order-no-autorenew"
+    }
+  ],
+  "excluded_auto_renew_clinics": [
+    "bluechew",
+    "hims",
+    "ro",
+    "friday-plans",
+    "maximus",
+    "rugiet"
+  ]
+}
