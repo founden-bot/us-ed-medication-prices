@@ -1,6 +1,6 @@
 # US ED prices by dose and first pack
 
-EDmedPrices.com · Latest price check 2026-12-30 · CC BY 4.0
+EDmedPrices.com · Latest price check 2026-12-31 · CC BY 4.0
 
 The first pack may cover several months. Totals include known fees. Unpublished fees may add to the bill.
 
@@ -51,7 +51,7 @@ Compounded · $1.87 per dose. **First pack total unknown.** Visit fee: $0 (inclu
 FDA-approved generic · $59/mo for 30 doses · about $1.97 a dose. **$59.00 for the first 30 doses.** Visit fee: $0 (included). Shipping: Free discreet shipping. Checked 2026-12-28.
 
 [HealthyMale · Sildenafil 25 mg tablets, generic Viagra (Camber), 20 tablets](https://edmedprices.com/providers/healthymale?offer=13fkd4y&utm_source=github&utm_medium=dataset&utm_campaign=first-packs)  
-FDA-approved generic · $39.50 for 20 on sale · about $1.98 a dose on sale. **$39.50 for the first 20 doses.** Visit fee: $0 (included). Shipping: Free over $50. Checked 2026-12-29.
+FDA-approved generic · $39.50 for 20 on sale · about $1.98 a dose on sale. **$39.50 for the first 20 doses.** Visit fee: $0 (included). Shipping: Free over $50. Checked 2026-12-31.
 
 [Friday Plans · Generic Viagra (sildenafil)](https://edmedprices.com/providers/friday-plans?offer=1yrhsk1&utm_source=github&utm_medium=dataset&utm_campaign=first-packs)  
 FDA-approved generic · $1.99 per dose. **First pack total unknown.** Visit fee: $0 (included). Shipping: Free shipping. Checked 2026-12-22.
@@ -80,7 +80,7 @@ FDA-approved generic · $1.68 for 30 · about $0.42 a dose with delivery. **$12.
 FDA-approved generic · $15.20 for 30 with Prime · about $0.51 a dose with Prime. **$15.20 for the first 30 doses.** Shipping: Free shipping. Checked 2026-12-23.
 
 [Honeybee Health · Sildenafil by Torrent (generic Viagra)](https://edmedprices.com/providers/honeybee-health?offer=loxt2x&utm_source=github&utm_medium=dataset&utm_campaign=first-packs)  
-FDA-approved generic · $31 for 30 · about $1.03 a dose. **$31.00 for the first 30 doses.** Shipping: Free shipping. Checked 2026-12-27.
+FDA-approved generic · $31 for 30 · about $1.03 a dose. **$36.00 for the first 30 doses.** Shipping: $5 under $40 (free $40+). Checked 2026-12-27.
 
 [Blink Health · sildenafil citrate](https://edmedprices.com/providers/blink-health?offer=hhnyjd&utm_source=github&utm_medium=dataset&utm_campaign=first-packs)  
 FDA-approved generic · $62.95 for 30 · about $2.10 a dose. **$62.95 for the first 30 doses.** Shipping: Free shipping. Checked 2026-12-22.
@@ -219,7 +219,7 @@ FDA-approved generic · $149 for 90 · $49.67 per 30 days (estimate). **$149.00 
 [Telean Rx · Tadalafil (generic Cialis)](https://edmedprices.com/providers/telean-rx?offer=rfykry&utm_source=github&utm_medium=dataset&utm_campaign=first-packs)  
 FDA-approved generic · $648 every 12 months for 360 doses · $54 a month. **$648.00 for the first 360 doses.** Visit fee: $0 (included). Shipping: Free shipping. Checked 2026-12-27.
 
-[HealthRX · Tadalafil Daily 2.5mg (3-Month Plan)](https://edmedprices.com/providers/healthrx?offer=1edtdf7&utm_source=github&utm_medium=dataset&utm_campaign=first-packs)  
+[HealthRX · Tadalafil Daily 2.5mg (3-Month Plan)](https://edmedprices.com/providers/healthrx?offer=m8glqk&utm_source=github&utm_medium=dataset&utm_campaign=first-packs)  
 Compounded · $56/mo on the 3-month plan, 30 doses a month · $56 a month. **First pack total unknown.** Visit fee: $0 (included). Shipping: Free shipping. Checked 2026-12-24.
 
 [Pallas Health · Daily tadalafil tablet](https://edmedprices.com/providers/pallas-health?offer=4e1ml3&utm_source=github&utm_medium=dataset&utm_campaign=first-packs)  
@@ -266,9 +266,6 @@ Compounded · from $1.63 per dose. **First pack total unknown.** Visit fee: $0 (
 [MintRx · Tadalafil Melts troche](https://edmedprices.com/providers/mintrx?offer=15p184z&utm_source=github&utm_medium=dataset&utm_campaign=first-packs)  
 Compounded · $129 every 3 months for 60 doses · $2.15 a dose. **$129.00 for the first 60 doses.** Visit fee: Included / varies. Shipping: Discreet (fee not stated). Checked 2026-12-27.
 
-[Doctor Adam · Titan Drive Sildenafil 80mg ODT (sildenafil + Pycnogenol)](https://edmedprices.com/providers/doctoradam?offer=j628lr&utm_source=github&utm_medium=dataset&utm_campaign=first-packs)  
-Compounded · $14/mo for 6 doses · about $2.33 a dose. **$14.00 for the first 6 doses.** Visit fee: $0 (included). Shipping: Not stated. Checked 2026-12-29.
-
 [PlexusDx · Sildenafil + Tadalafil Dissolving Tablet, 3-month plan](https://edmedprices.com/providers/plexusdx?offer=ismqtq&utm_source=github&utm_medium=dataset&utm_campaign=first-packs)  
 Compounded · $147 every 3 months for 54 doses · about $2.72 a dose. **$147.00 for the first 54 doses.** Visit fee: $0 (included). Shipping: Free discreet shipping. Checked 2026-12-26.
 
@@ -288,7 +285,7 @@ Compounded · from $4 per dose. **First pack total unknown.** Visit fee: Not sta
 Compounded · $209/mo for 30 doses · about $6.97 a dose. **$209.00 for the first 30 doses.** Visit fee: $0 (included). Shipping: Free shipping. Checked 2026-12-27.
 
 [Nu Image Medical · Mt. Everest MAX RDT (Tadalafil + Oxytocin + PT-141, 10/mo)](https://edmedprices.com/providers/nu-image-medical?offer=7bkkbm&utm_source=github&utm_medium=dataset&utm_campaign=first-packs)  
-Compounded · $70/mo for 10 doses · about $7 a dose. **$85.00 for the first 10 doses.** Visit fee: Included / varies. Shipping: $15 first-order shipping. Checked 2026-12-18.
+Compounded · $70/mo for 10 doses · about $7 a dose. **$85.00 for the first 10 doses.** Visit fee: Included / varies. Shipping: $15 first order (refills free). Checked 2026-12-18.
 
 [AnthologyRX · After Hours troche (apomorphine + sildenafil + tadalafil)](https://edmedprices.com/providers/anthologyrx?offer=1qmojxh&utm_source=github&utm_medium=dataset&utm_campaign=first-packs)  
 Compounded · $129/mo for 18 doses · about $7.17 a dose. **$129.00 for the first 18 doses.** Visit fee: $0 (included). Shipping: Not stated. Checked 2026-12-27.
