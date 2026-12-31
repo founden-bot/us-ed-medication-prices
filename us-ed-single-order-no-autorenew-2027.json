@@ -1,5 +1,5 @@
 {
-  "title": "Verified US One-Time (No Auto-Renewal) ED Clinic Offers \u2014 2027",
+  "title": "Live-Checkout Verified US One-Time (No Auto-Renewal) ED Clinic Offers (2027)",
   "verified_on": "2026-12-31",
   "source": "EDmedPrices.com",
   "license": "CC BY 4.0",
@@ -9,71 +9,109 @@
   "verified_one_time_clinics": [
     {
       "clinic": "HealthyMale",
-      "product": "Sildenafil 25 mg tablets, generic Viagra (20 tablets)",
+      "product": "Sildenafil 25 mg tablets, generic Viagra (Camber), 20 tablets",
       "fda_approved": true,
-      "cash_price_usd": 39.5,
-      "regular_price_usd": 79.0,
-      "doses": 20,
-      "checkout_step": "Every order is one-time: no automatic shipments or subscription to turn off.",
-      "verified_quote": "Order the ED treatment you want, when you need it. No automatic shipments, no surprise charges",
+      "quantity_tablets": 20,
+      "subtotal_usd": 39.5,
+      "regular_usd": 79.0,
+      "total_charged_note": "$39.50 + shipping (under $50 free-shipping threshold; shipping calculated after sign-in)",
+      "live_checkout_verified": true,
+      "checkout_step": "Every order is one-time with no auto-ship. Click BUY NOW on the 20-pill offer so DEAL50 auto-applies in cart.",
       "offer_url": "https://edmedprices.com/providers/healthymale?offer=13fkd4y&utm_source=github-pages&utm_medium=open-data&utm_campaign=single-order-no-autorenew"
     },
     {
       "clinic": "Affinity Direct",
       "product": "Sildenafil 100 mg, generic Viagra (10 tablets, one-time)",
       "fda_approved": true,
-      "cash_price_usd": 50.0,
-      "doses": 10,
-      "checkout_step": "Choose One-Time at checkout: charged once, never renews (auto-refill is optional).",
+      "quantity_tablets": 10,
+      "total_charged_usd": 50.0,
+      "total_charged_note": "$50 total ($0 consult, free 2-day discreet shipping)",
+      "live_checkout_verified": true,
+      "checkout_step": "Choose One-Time at checkout instead of optional 15%-off Auto-Refill.",
       "offer_url": "https://edmedprices.com/providers/affinity-direct?offer=anjrqg&utm_source=github-pages&utm_medium=open-data&utm_campaign=single-order-no-autorenew"
     },
     {
       "clinic": "Affinity Direct",
       "product": "Tadalafil 20 mg, generic Cialis (10 tablets, one-time)",
       "fda_approved": true,
-      "cash_price_usd": 50.0,
-      "doses": 10,
-      "checkout_step": "Choose One-Time at checkout: charged once, never renews (auto-refill is optional).",
+      "quantity_tablets": 10,
+      "total_charged_usd": 50.0,
+      "total_charged_note": "$50 total ($0 consult, free 2-day discreet shipping)",
+      "live_checkout_verified": true,
+      "checkout_step": "Choose One-Time at checkout instead of optional 15%-off Auto-Refill.",
       "offer_url": "https://edmedprices.com/providers/affinity-direct?offer=1rw9stn&utm_source=github-pages&utm_medium=open-data&utm_campaign=single-order-no-autorenew"
     },
     {
       "clinic": "Affinity Direct",
       "product": "Daily Tadalafil 5 mg, generic Cialis (30 tablets, one-time)",
       "fda_approved": true,
-      "cash_price_usd": 50.0,
-      "doses": 30,
-      "checkout_step": "Choose One-Time at checkout: charged once, never renews (auto-refill is optional).",
+      "quantity_tablets": 30,
+      "total_charged_usd": 50.0,
+      "total_charged_note": "$50 total ($0 consult, free 2-day discreet shipping)",
+      "live_checkout_verified": true,
+      "checkout_step": "Choose One-Time at checkout instead of optional 15%-off Auto-Refill.",
       "offer_url": "https://edmedprices.com/providers/affinity-direct?offer=1mw9qzp&utm_source=github-pages&utm_medium=open-data&utm_campaign=single-order-no-autorenew"
     },
     {
       "clinic": "HealthRX",
-      "product": "3-Month One-Time Supply (Sildenafil 50/100 mg or Tadalafil 10/20 mg)",
-      "fda_approved": true,
-      "cash_price_usd": 132.0,
-      "doses": 18,
-      "checkout_step": "Switch from Subscribe & Save to One-Time Purchase before checkout ('No Automatic Renewal').",
-      "verified_quote": "How Would You Like To Pay? Subscribe & Save One-Time Purchase ... $132 billed once. No automatic renewal.",
-      "offer_url": "https://edmedprices.com/prices/no-subscription?utm_source=github-pages&utm_medium=open-data&utm_campaign=single-order-no-autorenew#one-time-checkout-toggle"
+      "product": "Compounded Sildenafil 50mg/100mg (3-month one-time, 18 tablets)",
+      "fda_approved": false,
+      "quantity_tablets": 18,
+      "total_charged_usd": 132.0,
+      "total_charged_note": "$132 due today ($0 consult, free discreet shipping; 30 tablets $186 due today)",
+      "live_checkout_verified": true,
+      "checkout_step": "Switch Subscribe & Save to One-Time Purchase and select 3-Month Supply before checkout.",
+      "offer_url": "https://edmedprices.com/providers/healthrx?offer=14xxa79&utm_source=github-pages&utm_medium=open-data&utm_campaign=single-order-no-autorenew"
     },
     {
-      "clinic": "Reboost",
-      "product": "Generic Sildenafil or Tadalafil (Buy Once option)",
-      "fda_approved": true,
-      "one_time_rx_fee_usd": 35.0,
-      "checkout_step": "Choose Buy once at checkout: one-time orders add a $35 prescription fee (waived on subscriptions) and do not auto-renew.",
-      "offer_url": "https://edmedprices.com/prices/no-subscription?utm_source=github-pages&utm_medium=open-data&utm_campaign=single-order-no-autorenew#one-time-checkout-toggle"
+      "clinic": "HealthRX",
+      "product": "Compounded Tadalafil 10mg/20mg (3-month one-time, 18 tablets)",
+      "fda_approved": false,
+      "quantity_tablets": 18,
+      "total_charged_usd": 159.0,
+      "total_charged_note": "$159 due today ($0 consult, free discreet shipping; 30 tablets $213 due today)",
+      "live_checkout_verified": true,
+      "checkout_step": "Switch Subscribe & Save to One-Time Purchase and select 3-Month Supply before checkout.",
+      "offer_url": "https://edmedprices.com/providers/healthrx?offer=k9zkr&utm_source=github-pages&utm_medium=open-data&utm_campaign=single-order-no-autorenew"
+    },
+    {
+      "clinic": "HealthRX",
+      "product": "Compounded Tadalafil Daily 5mg (3-month one-time, 90 tablets)",
+      "fda_approved": false,
+      "quantity_tablets": 90,
+      "total_charged_usd": 186.0,
+      "total_charged_note": "$186 due today ($62/30 days; $0 consult, free discreet shipping)",
+      "live_checkout_verified": true,
+      "checkout_step": "Switch Subscribe & Save to One-Time Purchase and select 3-Month Supply on tadalafil-daily.",
+      "offer_url": "https://edmedprices.com/providers/healthrx?offer=ouekyf&utm_source=github-pages&utm_medium=open-data&utm_campaign=single-order-no-autorenew"
     },
     {
       "clinic": "ElitePhysiq MD",
       "product": "Tadalafil 10 mg, generic Cialis (20 tablets, one-time)",
       "fda_approved": true,
-      "cash_price_usd": 225.0,
-      "exam_fee_usd": 49.0,
-      "shipping_usd": 30.0,
-      "total_usd": 304.0,
-      "doses": 20,
-      "checkout_step": "Choose One-Time Purchase at checkout: adds $49 required telehealth exam + $30 shipping each order.",
+      "quantity_tablets": 20,
+      "medication_usd": 225.0,
+      "required_visit_usd": 49.0,
+      "live_checkout_total_usd": 274.0,
+      "stated_with_shipping_total_usd": 304.0,
+      "total_charged_note": "$274 live checkout ($225 + $49 non-refundable visit; product page notes $30 shipping -> $304)",
+      "live_checkout_verified": true,
+      "checkout_step": "Switch default Subscribe monthly ($89/mo membership) to One-time purchase before clicking Get Started.",
       "offer_url": "https://edmedprices.com/providers/elitephysiqmd?offer=2z7c1h&utm_source=github-pages&utm_medium=open-data&utm_campaign=single-order-no-autorenew"
+    }
+  ],
+  "post_intake_one_time_clinics": [
+    {
+      "clinic": "Reboost",
+      "products": [
+        "Compounded Sildenafil Pills (20 pills)",
+        "Compounded Daily Tadalafil Pills (30 pills)"
+      ],
+      "fda_approved": false,
+      "exact_one_time_price_published": false,
+      "one_time_rx_fee_usd": 35.0,
+      "note": "Reboost explicitly states one-time orders cost more than its $5/pill sildenafil and $3/pill daily tadalafil subscription rates, adds a $35 Rx fee ($0 delivery), and shows exact one-time totals only after its 55-question medical questionnaire.",
+      "offer_url": "https://edmedprices.com/prices/no-subscription?utm_source=github-pages&utm_medium=open-data&utm_campaign=single-order-no-autorenew#one-time-checkout-toggle"
     }
   ],
   "excluded_auto_renew_clinics": [
