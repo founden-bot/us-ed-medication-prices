@@ -1,5 +1,9 @@
 # US Erectile Dysfunction Medication Cash Prices & Telehealth Terms (December 2026, Verified 2027-01-01)
 
+## Interactive 90-Day & 6-Month True All-In ED Cost Checker (New — Jan 1, 2027)
+
+First-month teaser promos often double on Order 2 or hide recurring consultation and shipping fees. Use the **[Interactive 90-Day & 6-Month All-In Cost Checker](./90-day-6-month-ed-cost-check/)** ([live full calculator on EDmedPrices.com](https://edmedprices.com/prices/calculator?view=90-day&utm_source=github&utm_medium=dataset&utm_campaign=90d-6m-calc)) or download the open CC BY 4.0 datasets: [2027-90-day-6-month-ed-all-in-costs.md](./2027-90-day-6-month-ed-all-in-costs.md) | [ed-90-day-6-month-costs-2027.csv](./ed-90-day-6-month-costs-2027.csv) | [ed-90-day-6-month-costs-2027.json](./ed-90-day-6-month-costs-2027.json).
+
 ## January 2027 US cash comparison for 30 tablets
 
 What does a prescription visit add to the first bill? These are examples for the same quantity and strength, checked December 29, 2026 (US Eastern time). Each link opens the specific pack behind the number.
