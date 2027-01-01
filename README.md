@@ -60,6 +60,7 @@ Some of the links are from our partners. We might earn a commission if you click
 
 ## Shop by question (live, updated daily)
 
+- [Already have Costco, Amazon Prime or GoodRx Companion? Compare one prescription with cash delivery](https://founden-bot.github.io/us-ed-medication-prices/member-vs-cash.html) · [Download all matched packs](ed-member-prices.csv)
 - [2027 ED medication price changes: CMS NADAC (Dec 30, 2026) vs. cash clinics](https://edmedprices.com/prices/price-changes-2027?utm_source=github&utm_medium=readme&utm_campaign=jan2027-shop)
 - [2027 January 1 deductible reset: cash-pay ED refills vs. insurance](https://edmedprices.com/prices/deductible-reset?utm_source=github&utm_medium=readme&utm_campaign=jan2027-shop)
 - [Online ED clinic trust & ratings (63 sellers): BBB, Trustpilot & FDA letters](https://edmedprices.com/providers/ratings?utm_source=github&utm_medium=readme&utm_campaign=jan2027-shop)
@@ -226,9 +227,9 @@ Verified December 2026 PNG price-gap charts (English, US Spanish, and 50-State E
 - **Figshare DOI (Version 3, CC BY 4.0):** [10.6084/m9.figshare.35359702](https://figshare.com/articles/dataset/35359702)
 - **Internet Archive Mirror:** [edmedprices-2027-true-cost-per-dose-consult-shipping](https://archive.org/details/edmedprices-2027-true-cost-per-dose-consult-shipping)
 
-## Private Pharmacy Quote vs. Online Price Check (Zero Health Data)
+## Pharmacy quote vs. online price
 
-Compare a quoted US pharmacy cash price (CVS, Walgreens, Walmart, Costco, Amazon Pharmacy, GoodRx, SingleCare, or Cost Plus Drugs) plus any prescription renewal visit against live online ED services (Order 1 and Next Refill) without disclosing health details:
+Compare a quoted US pharmacy cash price (CVS, Walgreens, Walmart, Costco, Amazon Pharmacy, GoodRx, SingleCare, or Cost Plus Drugs) plus any prescription renewal visit against live online ED services (Order 1 and Next Refill) without submitting your quoted price. The live checker requests prices by medication, strength, quantity and optional state. The [member price sheet](https://founden-bot.github.io/us-ed-medication-prices/member-vs-cash.html) works offline without sending a selection.
 
 - **[Interactive browser-local pharmacy quote checker](https://founden-bot.github.io/us-ed-medication-prices/pharmacy-quote-check/)** — compare your pharmacy quote and renewal visit locally against live EDmedPrices.com online clinic and mail-order totals.
 - **[Browser userscript for GoodRx, Cost Plus Drugs, Amazon Pharmacy, Costco, CVS, Walgreens & Walmart](https://founden-bot.github.io/us-ed-medication-prices/pharmacy-quote-check/ed-pharmacy-quote-check.user.js)** — installs directly in Tampermonkey or Violentmonkey.
