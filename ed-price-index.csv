@@ -1,8 +1,8 @@
 as_of,medicine_slug,medication,unit,total_sellers,clinic_sellers,pharmacy_sellers,lowest_clinic_usd,lowest_clinic_seller,p25_clinic_usd,median_clinic_usd,p75_clinic_usd,max_clinic_usd,lowest_pharmacy_usd,lowest_pharmacy_seller,median_pharmacy_usd,comparison_page
-2026-12-31,sildenafil,Sildenafil (generic Viagra),dose,101,52,8,0.82,PrideRX,1.8,3.67,5.27,35.07,0.14,Mark Cuban Cost Plus Drug Company,0.47,https://edmedprices.com/prices/sildenafil
-2026-12-31,tadalafil,Tadalafil (generic Cialis),dose,94,52,6,0.82,PrideRX,2.4,3.67,6.9,90,0.17,Mark Cuban Cost Plus Drug Company,0.7,https://edmedprices.com/prices/tadalafil
-2026-12-31,daily-tadalafil,Daily tadalafil (2.5 or 5 mg),month,58,46,8,22.5,RespondWell,38.75,59,88.15,345,4.24,Mark Cuban Cost Plus Drug Company,23.89,https://edmedprices.com/prices/daily-tadalafil
-2026-12-31,vardenafil,Vardenafil (generic Levitra),dose,18,10,4,3,RedBox Rx,22.5,42,50.25,58.5,1.57,Mark Cuban Cost Plus Drug Company,3.36,https://edmedprices.com/prices/vardenafil
-2026-12-31,avanafil,Avanafil (generic Stendra),dose,4,3,1,40,RedBox Rx,49.5,59,60.5,62,56.27,Amazon Pharmacy,56.27,https://edmedprices.com/prices/avanafil
-2026-12-31,viagra,Brand Viagra,dose,10,7,2,90,Ro,102.69,120,130,135,58.58,Costco Pharmacy (Member Value Pricing),76.5,https://edmedprices.com/prices/viagra
-2026-12-31,cialis,Brand Cialis,dose,10,6,1,25.75,US Quick Health,39.25,75,87.5,90,60.81,Amazon Pharmacy,60.81,https://edmedprices.com/prices/cialis
+2027-01-01,sildenafil,Sildenafil (generic Viagra),dose,102,53,8,0.82,PrideRX,1.8,3.67,5.82,35.07,0.14,Mark Cuban Cost Plus Drug Company,0.47,https://edmedprices.com/prices/sildenafil
+2027-01-01,tadalafil,Tadalafil (generic Cialis),dose,95,53,6,0.82,PrideRX,2.42,4.09,7.73,90,0.17,Mark Cuban Cost Plus Drug Company,0.7,https://edmedprices.com/prices/tadalafil
+2027-01-01,daily-tadalafil,Daily tadalafil (2.5 or 5 mg),month,59,47,8,22.5,RespondWell,39.38,59.5,89,345,4.24,Mark Cuban Cost Plus Drug Company,23.89,https://edmedprices.com/prices/daily-tadalafil
+2027-01-01,vardenafil,Vardenafil (generic Levitra),dose,17,9,4,3,RedBox Rx,22.5,42,50.25,58.5,1.57,Mark Cuban Cost Plus Drug Company,3.36,https://edmedprices.com/prices/vardenafil
+2027-01-01,avanafil,Avanafil (generic Stendra),dose,4,3,1,40,RedBox Rx,49.5,59,60.5,62,56.27,Amazon Pharmacy,56.27,https://edmedprices.com/prices/avanafil
+2027-01-01,viagra,Brand Viagra,dose,10,7,2,90,Ro,102.69,120,130,135,58.58,Costco Pharmacy (Member Value Pricing),76.5,https://edmedprices.com/prices/viagra
+2027-01-01,cialis,Brand Cialis,dose,10,6,1,25.75,US Quick Health,39.25,75,87.5,90,60.81,Amazon Pharmacy,60.81,https://edmedprices.com/prices/cialis

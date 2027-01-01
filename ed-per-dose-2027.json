@@ -7,9 +7,9 @@
   "markdown_brief": "https://edmedprices.com/data/ed-per-dose-2027.md",
   "json_brief": "https://edmedprices.com/data/ed-per-dose-2027.json",
   "disclosure": "Some of the links are from our partners. We might earn a commission if you click one.",
-  "latest_verified_on": "2026-12-31",
+  "latest_verified_on": "2027-01-01",
   "total_sellers_tracked": 186,
-  "total_offers_tracked": 982,
+  "total_offers_tracked": 978,
   "reader_codes_summary": null,
   "categories": [
     {
@@ -21,8 +21,8 @@
       "lowest_clinic_seller": "PrideRX",
       "lowest_pharmacy_usd": 0.14,
       "lowest_pharmacy_seller": "Mark Cuban Cost Plus Drug Company",
-      "visit_plus_pharmacy_summary": "Sesame $39 online ED visit + Mark Cuban Cost Plus Drug Company: The visit and 90 tablets of sildenafil 100 mg come to $54.32 (its posted $5.25 standard shipping included).",
-      "seller_count": 60,
+      "visit_plus_pharmacy_summary": "Sesame $47 online ED visit + Mark Cuban Cost Plus Drug Company: The visit and 90 tablets of sildenafil 100 mg come to $62.32 (its posted $5.25 standard shipping included).",
+      "seller_count": 61,
       "clinics": [
         {
           "seller": "PrideRX",
@@ -48,7 +48,7 @@
           "reader_code": null,
           "reader_code_note": null,
           "source_read": "PrideRX's site",
-          "verified_on": "2026-12-27"
+          "verified_on": "2027-01-01"
         },
         {
           "seller": "RocketRX",
@@ -74,7 +74,7 @@
           "reader_code": null,
           "reader_code_note": null,
           "source_read": "RocketRX's site",
-          "verified_on": "2026-12-22"
+          "verified_on": "2027-01-01"
         },
         {
           "seller": "ZipHealth",
@@ -100,7 +100,7 @@
           "reader_code": null,
           "reader_code_note": null,
           "source_read": "ZipHealth's site",
-          "verified_on": "2026-12-22"
+          "verified_on": "2027-01-01"
         },
         {
           "seller": "Strut Health",
@@ -126,7 +126,7 @@
           "reader_code": null,
           "reader_code_note": null,
           "source_read": "Strut Health's site",
-          "verified_on": "2026-12-22"
+          "verified_on": "2027-01-01"
         },
         {
           "seller": "PlexusDx",
@@ -152,7 +152,7 @@
           "reader_code": null,
           "reader_code_note": null,
           "source_read": "PlexusDx's site",
-          "verified_on": "2026-12-26"
+          "verified_on": "2027-01-01"
         },
         {
           "seller": "Surna Health",
@@ -178,7 +178,7 @@
           "reader_code": null,
           "reader_code_note": null,
           "source_read": "Surna Health's site",
-          "verified_on": "2026-12-24"
+          "verified_on": "2027-01-01"
         },
         {
           "seller": "MintRx",
@@ -204,7 +204,7 @@
           "reader_code": null,
           "reader_code_note": null,
           "source_read": "MintRx's site",
-          "verified_on": "2026-12-27"
+          "verified_on": "2027-01-01"
         },
         {
           "seller": "Vyta.co",
@@ -230,7 +230,7 @@
           "reader_code": null,
           "reader_code_note": null,
           "source_read": "Vyta.co's site",
-          "verified_on": "2026-12-27"
+          "verified_on": "2027-01-01"
         },
         {
           "seller": "Invigor Medical",
@@ -256,7 +256,7 @@
           "reader_code": null,
           "reader_code_note": null,
           "source_read": "Invigor Medical's site",
-          "verified_on": "2026-12-27"
+          "verified_on": "2027-01-01"
         },
         {
           "seller": "Yes Clinic",
@@ -282,7 +282,7 @@
           "reader_code": null,
           "reader_code_note": null,
           "source_read": "Yes Clinic's site",
-          "verified_on": "2026-12-27"
+          "verified_on": "2027-01-01"
         },
         {
           "seller": "DOConsultations",
@@ -308,7 +308,7 @@
           "reader_code": null,
           "reader_code_note": null,
           "source_read": "DOConsultations' site",
-          "verified_on": "2026-12-27"
+          "verified_on": "2027-01-01"
         },
         {
           "seller": "Villas Health",
@@ -334,7 +334,7 @@
           "reader_code": null,
           "reader_code_note": null,
           "source_read": "Villas Health's site",
-          "verified_on": "2026-12-27"
+          "verified_on": "2027-01-01"
         },
         {
           "seller": "Maro",
@@ -360,7 +360,7 @@
           "reader_code": null,
           "reader_code_note": null,
           "source_read": "Maro's site",
-          "verified_on": "2026-12-27"
+          "verified_on": "2027-01-01"
         },
         {
           "seller": "US Quick Health",
@@ -386,7 +386,7 @@
           "reader_code": null,
           "reader_code_note": null,
           "source_read": "US Quick Health's site",
-          "verified_on": "2026-12-28"
+          "verified_on": "2027-01-01"
         },
         {
           "seller": "HealthyMale",
@@ -412,7 +412,7 @@
           "reader_code": null,
           "reader_code_note": null,
           "source_read": "HealthyMale's site",
-          "verified_on": "2026-12-31"
+          "verified_on": "2027-01-01"
         },
         {
           "seller": "Friday Plans",
@@ -438,7 +438,7 @@
           "reader_code": null,
           "reader_code_note": null,
           "source_read": "Friday Plans' site",
-          "verified_on": "2026-12-22"
+          "verified_on": "2027-01-01"
         },
         {
           "seller": "Rex MD",
@@ -464,7 +464,7 @@
           "reader_code": null,
           "reader_code_note": null,
           "source_read": "Rex MD's site",
-          "verified_on": "2026-12-22"
+          "verified_on": "2027-01-01"
         },
         {
           "seller": "Affinity Direct",
@@ -490,7 +490,7 @@
           "reader_code": null,
           "reader_code_note": null,
           "source_read": "Affinity Direct's site",
-          "verified_on": "2026-12-30"
+          "verified_on": "2027-01-01"
         }
       ],
       "pharmacies": [
@@ -518,7 +518,7 @@
           "reader_code": null,
           "reader_code_note": null,
           "source_read": "Cost Plus Drugs' site",
-          "verified_on": "2026-12-30"
+          "verified_on": "2027-01-01"
         },
         {
           "seller": "Pill Pals",
@@ -544,7 +544,7 @@
           "reader_code": null,
           "reader_code_note": null,
           "source_read": "Pill Pals' site",
-          "verified_on": "2026-12-27"
+          "verified_on": "2027-01-01"
         },
         {
           "seller": "Costco Pharmacy (Member Value Pricing)",
@@ -570,7 +570,7 @@
           "reader_code": null,
           "reader_code_note": null,
           "source_read": "Costco Pharmacy's site",
-          "verified_on": "2026-12-22"
+          "verified_on": "2027-01-01"
         },
         {
           "seller": "DiRx",
@@ -596,7 +596,7 @@
           "reader_code": null,
           "reader_code_note": null,
           "source_read": "DiRx's site",
-          "verified_on": "2026-12-22"
+          "verified_on": "2027-01-01"
         },
         {
           "seller": "Amazon Pharmacy",
@@ -622,7 +622,7 @@
           "reader_code": null,
           "reader_code_note": null,
           "source_read": "Amazon Pharmacy's site",
-          "verified_on": "2026-12-23"
+          "verified_on": "2027-01-01"
         },
         {
           "seller": "Honeybee Health",
@@ -648,7 +648,7 @@
           "reader_code": null,
           "reader_code_note": null,
           "source_read": "Honeybee Health's site",
-          "verified_on": "2026-12-27"
+          "verified_on": "2027-01-01"
         },
         {
           "seller": "Blink Health",
@@ -700,7 +700,7 @@
           "reader_code": null,
           "reader_code_note": null,
           "source_read": "Marley Drug's site",
-          "verified_on": "2026-12-21"
+          "verified_on": "2027-01-01"
         }
       ]
     },
@@ -713,8 +713,8 @@
       "lowest_clinic_seller": "PrideRX",
       "lowest_pharmacy_usd": 0.17,
       "lowest_pharmacy_seller": "Mark Cuban Cost Plus Drug Company",
-      "visit_plus_pharmacy_summary": "Sesame $39 online ED visit + Mark Cuban Cost Plus Drug Company: The visit and 90 tablets of tadalafil 20 mg come to $54.32 (its posted $5.25 standard shipping included).",
-      "seller_count": 57,
+      "visit_plus_pharmacy_summary": "Sesame $47 online ED visit + Mark Cuban Cost Plus Drug Company: The visit and 90 tablets of tadalafil 20 mg come to $62.32 (its posted $5.25 standard shipping included).",
+      "seller_count": 58,
       "clinics": [
         {
           "seller": "PrideRX",
@@ -740,7 +740,7 @@
           "reader_code": null,
           "reader_code_note": null,
           "source_read": "PrideRX's site",
-          "verified_on": "2026-12-27"
+          "verified_on": "2027-01-01"
         },
         {
           "seller": "Surna Health",
@@ -766,7 +766,7 @@
           "reader_code": null,
           "reader_code_note": null,
           "source_read": "Surna Health's site",
-          "verified_on": "2026-12-24"
+          "verified_on": "2027-01-01"
         },
         {
           "seller": "PlexusDx",
@@ -792,7 +792,7 @@
           "reader_code": null,
           "reader_code_note": null,
           "source_read": "PlexusDx's site",
-          "verified_on": "2026-12-26"
+          "verified_on": "2027-01-01"
         },
         {
           "seller": "Friday Plans",
@@ -818,7 +818,7 @@
           "reader_code": null,
           "reader_code_note": null,
           "source_read": "Friday Plans' site",
-          "verified_on": "2026-12-22"
+          "verified_on": "2027-01-01"
         },
         {
           "seller": "RedBox Rx",
@@ -844,7 +844,7 @@
           "reader_code": null,
           "reader_code_note": null,
           "source_read": "RedBox Rx's site",
-          "verified_on": "2026-12-22"
+          "verified_on": "2027-01-01"
         },
         {
           "seller": "US Quick Health",
@@ -870,7 +870,7 @@
           "reader_code": null,
           "reader_code_note": null,
           "source_read": "US Quick Health's site",
-          "verified_on": "2026-12-28"
+          "verified_on": "2027-01-01"
         },
         {
           "seller": "MintRx",
@@ -896,7 +896,7 @@
           "reader_code": null,
           "reader_code_note": null,
           "source_read": "MintRx's site",
-          "verified_on": "2026-12-27"
+          "verified_on": "2027-01-01"
         },
         {
           "seller": "Maro",
@@ -922,7 +922,7 @@
           "reader_code": null,
           "reader_code_note": null,
           "source_read": "Maro's site",
-          "verified_on": "2026-12-27"
+          "verified_on": "2027-01-01"
         },
         {
           "seller": "Yes Clinic",
@@ -948,7 +948,7 @@
           "reader_code": null,
           "reader_code_note": null,
           "source_read": "Yes Clinic's site",
-          "verified_on": "2026-12-27"
+          "verified_on": "2027-01-01"
         },
         {
           "seller": "Affinity Direct",
@@ -974,7 +974,7 @@
           "reader_code": null,
           "reader_code_note": null,
           "source_read": "Affinity Direct's site",
-          "verified_on": "2026-12-30"
+          "verified_on": "2027-01-01"
         },
         {
           "seller": "Green Cap Health",
@@ -1000,7 +1000,7 @@
           "reader_code": null,
           "reader_code_note": null,
           "source_read": "Green Cap Health's site",
-          "verified_on": "2026-12-27"
+          "verified_on": "2027-01-01"
         },
         {
           "seller": "HealthiCare",
@@ -1026,7 +1026,7 @@
           "reader_code": null,
           "reader_code_note": null,
           "source_read": "HealthiCare's site",
-          "verified_on": "2026-12-27"
+          "verified_on": "2027-01-01"
         },
         {
           "seller": "Strut Health",
@@ -1052,7 +1052,7 @@
           "reader_code": null,
           "reader_code_note": null,
           "source_read": "Strut Health's site",
-          "verified_on": "2026-12-22"
+          "verified_on": "2027-01-01"
         },
         {
           "seller": "RocketRX",
@@ -1078,7 +1078,7 @@
           "reader_code": null,
           "reader_code_note": null,
           "source_read": "RocketRX's site",
-          "verified_on": "2026-12-22"
+          "verified_on": "2027-01-01"
         },
         {
           "seller": "Vyta.co",
@@ -1104,7 +1104,7 @@
           "reader_code": null,
           "reader_code_note": null,
           "source_read": "Vyta.co's site",
-          "verified_on": "2026-12-27"
+          "verified_on": "2027-01-01"
         },
         {
           "seller": "ZipHealth",
@@ -1130,7 +1130,7 @@
           "reader_code": null,
           "reader_code_note": null,
           "source_read": "ZipHealth's site",
-          "verified_on": "2026-12-22"
+          "verified_on": "2027-01-01"
         },
         {
           "seller": "Wellorithm",
@@ -1156,7 +1156,7 @@
           "reader_code": null,
           "reader_code_note": null,
           "source_read": "Wellorithm's site",
-          "verified_on": "2026-12-25"
+          "verified_on": "2027-01-01"
         },
         {
           "seller": "TestDepot",
@@ -1182,7 +1182,7 @@
           "reader_code": null,
           "reader_code_note": null,
           "source_read": "TestDepot's site",
-          "verified_on": "2026-12-27"
+          "verified_on": "2027-01-01"
         }
       ],
       "pharmacies": [
@@ -1210,7 +1210,7 @@
           "reader_code": null,
           "reader_code_note": null,
           "source_read": "Cost Plus Drugs' site",
-          "verified_on": "2026-12-30"
+          "verified_on": "2027-01-01"
         },
         {
           "seller": "Pill Pals",
@@ -1236,7 +1236,7 @@
           "reader_code": null,
           "reader_code_note": null,
           "source_read": "Pill Pals' site",
-          "verified_on": "2026-12-27"
+          "verified_on": "2027-01-01"
         },
         {
           "seller": "Costco Pharmacy (Member Value Pricing)",
@@ -1262,7 +1262,7 @@
           "reader_code": null,
           "reader_code_note": null,
           "source_read": "Costco Pharmacy's site",
-          "verified_on": "2026-12-22"
+          "verified_on": "2027-01-01"
         },
         {
           "seller": "Amazon Pharmacy",
@@ -1288,7 +1288,7 @@
           "reader_code": null,
           "reader_code_note": null,
           "source_read": "Amazon Pharmacy's site",
-          "verified_on": "2026-12-23"
+          "verified_on": "2027-01-01"
         },
         {
           "seller": "Blink Health",
@@ -1340,7 +1340,7 @@
           "reader_code": null,
           "reader_code_note": null,
           "source_read": "Marley Drug's site",
-          "verified_on": "2026-12-21"
+          "verified_on": "2027-01-01"
         }
       ]
     },
@@ -1353,8 +1353,8 @@
       "lowest_clinic_seller": "RespondWell",
       "lowest_pharmacy_usd": 4.24,
       "lowest_pharmacy_seller": "Mark Cuban Cost Plus Drug Company",
-      "visit_plus_pharmacy_summary": "Sesame $39 online ED visit + Mark Cuban Cost Plus Drug Company: The visit and 90 tablets of daily tadalafil 5 mg come to $52.15 (its posted $5.25 standard shipping included).",
-      "seller_count": 54,
+      "visit_plus_pharmacy_summary": "Sesame $47 online ED visit + Mark Cuban Cost Plus Drug Company: The visit and 90 tablets of daily tadalafil 5 mg come to $60.15 (its posted $5.25 standard shipping included).",
+      "seller_count": 55,
       "clinics": [
         {
           "seller": "RespondWell",
@@ -1380,7 +1380,7 @@
           "reader_code": null,
           "reader_code_note": null,
           "source_read": "RespondWell's site",
-          "verified_on": "2026-12-30"
+          "verified_on": "2027-01-01"
         },
         {
           "seller": "Affinity Direct",
@@ -1406,7 +1406,7 @@
           "reader_code": null,
           "reader_code_note": null,
           "source_read": "Affinity Direct's site",
-          "verified_on": "2026-12-30"
+          "verified_on": "2027-01-01"
         },
         {
           "seller": "PrideRX",
@@ -1432,7 +1432,7 @@
           "reader_code": null,
           "reader_code_note": null,
           "source_read": "PrideRX's site",
-          "verified_on": "2026-12-27"
+          "verified_on": "2027-01-01"
         },
         {
           "seller": "PlexusDx",
@@ -1458,7 +1458,7 @@
           "reader_code": null,
           "reader_code_note": null,
           "source_read": "PlexusDx's site",
-          "verified_on": "2026-12-26"
+          "verified_on": "2027-01-01"
         },
         {
           "seller": "RedBox Rx",
@@ -1484,7 +1484,7 @@
           "reader_code": null,
           "reader_code_note": null,
           "source_read": "RedBox Rx's site",
-          "verified_on": "2026-12-22"
+          "verified_on": "2027-01-01"
         },
         {
           "seller": "Hank (MyDrHank)",
@@ -1510,7 +1510,7 @@
           "reader_code": null,
           "reader_code_note": null,
           "source_read": "Hank's site",
-          "verified_on": "2026-12-22"
+          "verified_on": "2027-01-01"
         },
         {
           "seller": "RocketRX",
@@ -1536,7 +1536,7 @@
           "reader_code": null,
           "reader_code_note": null,
           "source_read": "RocketRX's site",
-          "verified_on": "2026-12-22"
+          "verified_on": "2027-01-01"
         },
         {
           "seller": "ZipHealth",
@@ -1562,7 +1562,7 @@
           "reader_code": null,
           "reader_code_note": null,
           "source_read": "ZipHealth's site",
-          "verified_on": "2026-12-22"
+          "verified_on": "2027-01-01"
         },
         {
           "seller": "Hims",
@@ -1588,7 +1588,7 @@
           "reader_code": null,
           "reader_code_note": null,
           "source_read": "Hims' site",
-          "verified_on": "2026-12-22"
+          "verified_on": "2027-01-01"
         },
         {
           "seller": "CLYR Health",
@@ -1614,7 +1614,7 @@
           "reader_code": null,
           "reader_code_note": null,
           "source_read": "CLYR Health's site",
-          "verified_on": "2026-12-27"
+          "verified_on": "2027-01-01"
         },
         {
           "seller": "Helimeds",
@@ -1640,7 +1640,7 @@
           "reader_code": null,
           "reader_code_note": null,
           "source_read": "Helimeds' site",
-          "verified_on": "2026-12-22"
+          "verified_on": "2027-01-01"
         },
         {
           "seller": "MintRx",
@@ -1666,7 +1666,7 @@
           "reader_code": null,
           "reader_code_note": null,
           "source_read": "MintRx's site",
-          "verified_on": "2026-12-27"
+          "verified_on": "2027-01-01"
         },
         {
           "seller": "Surna Health",
@@ -1692,7 +1692,7 @@
           "reader_code": null,
           "reader_code_note": null,
           "source_read": "Surna Health's site",
-          "verified_on": "2026-12-24"
+          "verified_on": "2027-01-01"
         },
         {
           "seller": "Good Life Meds",
@@ -1718,7 +1718,33 @@
           "reader_code": null,
           "reader_code_note": null,
           "source_read": "Good Life Meds' site",
-          "verified_on": "2026-12-27"
+          "verified_on": "2027-01-01"
+        },
+        {
+          "seller": "Harmony Wellness Clinic",
+          "seller_slug": "harmony-wellness-clinic",
+          "seller_page": "https://edmedprices.com/providers/harmony-wellness-clinic?offer=vundn0",
+          "product": "Daily Tadalafil 2.5 mg tablet",
+          "strength": "2.5 mg",
+          "form": null,
+          "kind": "Compounded",
+          "fda_approved": false,
+          "prescription_included": true,
+          "compared_cost_usd": 49.67,
+          "compared_cost_label": "$49.67 a month",
+          "quoted_price": "$149 every 3 months",
+          "visit_fee": "$0 (included)",
+          "visit_fee_usd": 0,
+          "shipping_fee": "Free shipping",
+          "shipping_fee_usd": 0,
+          "true_first_order_total_usd": null,
+          "first_order_doses": null,
+          "true_first_order_per_unit_usd": null,
+          "hsa_fsa": "Not stated",
+          "reader_code": null,
+          "reader_code_note": null,
+          "source_read": "Harmony Wellness Clinic's site",
+          "verified_on": "2027-01-01"
         },
         {
           "seller": "Telean Rx",
@@ -1744,7 +1770,7 @@
           "reader_code": null,
           "reader_code_note": null,
           "source_read": "Telean Rx's site",
-          "verified_on": "2026-12-27"
+          "verified_on": "2027-01-01"
         },
         {
           "seller": "HealthRX",
@@ -1770,7 +1796,7 @@
           "reader_code": null,
           "reader_code_note": null,
           "source_read": "HealthRX's site",
-          "verified_on": "2026-12-24"
+          "verified_on": "2027-01-01"
         },
         {
           "seller": "Pallas Health",
@@ -1796,33 +1822,7 @@
           "reader_code": null,
           "reader_code_note": null,
           "source_read": "Pallas Health's site",
-          "verified_on": "2026-12-27"
-        },
-        {
-          "seller": "US Quick Health",
-          "seller_slug": "us-quick-health",
-          "seller_page": "https://edmedprices.com/providers/us-quick-health?offer=tuxcxn",
-          "product": "Daily tadalafil (generic Cialis)",
-          "strength": "2.5 mg",
-          "form": "tablet",
-          "kind": "FDA-approved generic",
-          "fda_approved": true,
-          "prescription_included": true,
-          "compared_cost_usd": 57,
-          "compared_cost_label": "$57 a month",
-          "quoted_price": "$57/mo for 30 doses",
-          "visit_fee": "$0 (included)",
-          "visit_fee_usd": 0,
-          "shipping_fee": "Free discreet shipping",
-          "shipping_fee_usd": 0,
-          "true_first_order_total_usd": 57,
-          "first_order_doses": 30,
-          "true_first_order_per_unit_usd": 57,
-          "hsa_fsa": "Not stated",
-          "reader_code": null,
-          "reader_code_note": null,
-          "source_read": "US Quick Health's site",
-          "verified_on": "2026-12-28"
+          "verified_on": "2027-01-01"
         }
       ],
       "pharmacies": [
@@ -1850,7 +1850,7 @@
           "reader_code": null,
           "reader_code_note": null,
           "source_read": "Cost Plus Drugs' site",
-          "verified_on": "2026-12-30"
+          "verified_on": "2027-01-01"
         },
         {
           "seller": "Amazon Pharmacy",
@@ -1876,7 +1876,7 @@
           "reader_code": null,
           "reader_code_note": null,
           "source_read": "Amazon Pharmacy's site",
-          "verified_on": "2026-12-23"
+          "verified_on": "2027-01-01"
         },
         {
           "seller": "DiRx",
@@ -1902,7 +1902,7 @@
           "reader_code": null,
           "reader_code_note": null,
           "source_read": "DiRx's site",
-          "verified_on": "2026-12-22"
+          "verified_on": "2027-01-01"
         },
         {
           "seller": "Costco Pharmacy (Member Value Pricing)",
@@ -1928,7 +1928,7 @@
           "reader_code": null,
           "reader_code_note": null,
           "source_read": "Costco Pharmacy's site",
-          "verified_on": "2026-12-22"
+          "verified_on": "2027-01-01"
         },
         {
           "seller": "Pill Pals",
@@ -1954,7 +1954,7 @@
           "reader_code": null,
           "reader_code_note": null,
           "source_read": "Pill Pals' site",
-          "verified_on": "2026-12-27"
+          "verified_on": "2027-01-01"
         },
         {
           "seller": "HealthWarehouse.com",
@@ -1980,7 +1980,7 @@
           "reader_code": null,
           "reader_code_note": null,
           "source_read": "HealthWarehouse.com's site",
-          "verified_on": "2026-12-14"
+          "verified_on": "2027-01-01"
         },
         {
           "seller": "Blink Health",
@@ -2032,7 +2032,7 @@
           "reader_code": null,
           "reader_code_note": null,
           "source_read": "Marley Drug's site",
-          "verified_on": "2026-12-21"
+          "verified_on": "2027-01-01"
         }
       ]
     },
@@ -2046,7 +2046,7 @@
       "lowest_pharmacy_usd": null,
       "lowest_pharmacy_seller": null,
       "visit_plus_pharmacy_summary": null,
-      "seller_count": 44,
+      "seller_count": 43,
       "clinics": [
         {
           "seller": "Hims",
@@ -2072,7 +2072,7 @@
           "reader_code": null,
           "reader_code_note": null,
           "source_read": "Hims' site",
-          "verified_on": "2026-12-22"
+          "verified_on": "2027-01-01"
         },
         {
           "seller": "MintRx",
@@ -2098,7 +2098,7 @@
           "reader_code": null,
           "reader_code_note": null,
           "source_read": "MintRx's site",
-          "verified_on": "2026-12-27"
+          "verified_on": "2027-01-01"
         },
         {
           "seller": "PlexusDx",
@@ -2124,7 +2124,7 @@
           "reader_code": null,
           "reader_code_note": null,
           "source_read": "PlexusDx's site",
-          "verified_on": "2026-12-26"
+          "verified_on": "2027-01-01"
         },
         {
           "seller": "HealthyMale",
@@ -2150,7 +2150,7 @@
           "reader_code": null,
           "reader_code_note": null,
           "source_read": "HealthyMale's site",
-          "verified_on": "2026-12-22"
+          "verified_on": "2027-01-01"
         },
         {
           "seller": "BlueChew",
@@ -2176,7 +2176,7 @@
           "reader_code": null,
           "reader_code_note": null,
           "source_read": "BlueChew's site",
-          "verified_on": "2026-12-22"
+          "verified_on": "2027-01-01"
         },
         {
           "seller": "IAM",
@@ -2202,7 +2202,7 @@
           "reader_code": null,
           "reader_code_note": null,
           "source_read": "IAM's site",
-          "verified_on": "2026-12-27"
+          "verified_on": "2027-01-01"
         },
         {
           "seller": "RocketRX",
@@ -2228,7 +2228,7 @@
           "reader_code": null,
           "reader_code_note": null,
           "source_read": "RocketRX's site",
-          "verified_on": "2026-12-22"
+          "verified_on": "2027-01-01"
         },
         {
           "seller": "WePeptideRx",
@@ -2254,7 +2254,7 @@
           "reader_code": null,
           "reader_code_note": null,
           "source_read": "WePeptideRx's site",
-          "verified_on": "2026-12-27"
+          "verified_on": "2027-01-01"
         },
         {
           "seller": "Nu Image Medical",
@@ -2280,7 +2280,7 @@
           "reader_code": null,
           "reader_code_note": null,
           "source_read": "Nu Image Medical's site",
-          "verified_on": "2026-12-18"
+          "verified_on": "2027-01-01"
         },
         {
           "seller": "AnthologyRX",
@@ -2306,7 +2306,7 @@
           "reader_code": null,
           "reader_code_note": null,
           "source_read": "AnthologyRX's site",
-          "verified_on": "2026-12-27"
+          "verified_on": "2027-01-01"
         },
         {
           "seller": "Rugiet",
@@ -2332,7 +2332,7 @@
           "reader_code": null,
           "reader_code_note": null,
           "source_read": "Rugiet's site",
-          "verified_on": "2026-12-25"
+          "verified_on": "2027-01-01"
         },
         {
           "seller": "BestDaysRx",
@@ -2358,7 +2358,7 @@
           "reader_code": null,
           "reader_code_note": null,
           "source_read": "BestDaysRx's site",
-          "verified_on": "2026-12-27"
+          "verified_on": "2027-01-01"
         },
         {
           "seller": "Gala Health",
@@ -2384,7 +2384,7 @@
           "reader_code": null,
           "reader_code_note": null,
           "source_read": "Gala Health's site",
-          "verified_on": "2026-12-22"
+          "verified_on": "2027-01-01"
         },
         {
           "seller": "Strut Health",
@@ -2410,7 +2410,7 @@
           "reader_code": null,
           "reader_code_note": null,
           "source_read": "Strut Health's site",
-          "verified_on": "2026-12-22"
+          "verified_on": "2027-01-01"
         },
         {
           "seller": "Society",
@@ -2436,7 +2436,7 @@
           "reader_code": null,
           "reader_code_note": null,
           "source_read": "Society's site",
-          "verified_on": "2026-12-29"
+          "verified_on": "2027-01-01"
         },
         {
           "seller": "Rejuvemeds",
@@ -2462,7 +2462,7 @@
           "reader_code": null,
           "reader_code_note": null,
           "source_read": "Rejuvemeds' site",
-          "verified_on": "2026-12-27"
+          "verified_on": "2027-01-01"
         },
         {
           "seller": "Telean Rx",
@@ -2488,7 +2488,7 @@
           "reader_code": null,
           "reader_code_note": null,
           "source_read": "Telean Rx's site",
-          "verified_on": "2026-12-27"
+          "verified_on": "2027-01-01"
         },
         {
           "seller": "BraveRX",
@@ -2514,7 +2514,7 @@
           "reader_code": null,
           "reader_code_note": null,
           "source_read": "BraveRX's site",
-          "verified_on": "2026-12-14"
+          "verified_on": "2027-01-01"
         }
       ],
       "pharmacies": []
