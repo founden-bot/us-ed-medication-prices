@@ -1,4 +1,7 @@
-# US Erectile Dysfunction Medication Cash Prices & Telehealth Terms (December 2026, Verified 2027-01-01)
+# US Erectile Dysfunction Medication Cash Prices & Telehealth Terms (January 2027, Verified 2027-01-01)
+
+- **NEW (Jan 2, 2027): [Interactive 2027 Prescription-Included Online Clinic vs. Cash Pharmacy Break-Even Calculator](https://founden-bot.github.io/us-ed-medication-prices/rx-included-vs-cash-pharmacy-2027/)** ([Markdown brief](https://founden-bot.github.io/us-ed-medication-prices/2027-rx-included-vs-cash-pharmacy-sildenafil-tadalafil.html) · [PDF Report](https://founden-bot.github.io/us-ed-medication-prices/EDmedPrices-2027-Rx-Included-vs-Cash-Pharmacy-Sildenafil-Tadalafil.pdf) · [CSV](https://founden-bot.github.io/us-ed-medication-prices/ed-2027-rx-vs-cash-pharmacy.csv) · [JSON](https://founden-bot.github.io/us-ed-medication-prices/ed-2027-rx-vs-cash-pharmacy.json))
+
 
 ## Interactive 90-Day & 6-Month True All-In ED Cost Checker (New — Jan 1, 2027)
 
